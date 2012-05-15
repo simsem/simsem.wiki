@@ -1,3 +1,7 @@
+## simsem, Version 0.1-6 05/15/12
+
+This version allow change the internal codes to deal with distribution objects differently. By the new method, the problem of using distribution object in hpc is gone. This version also allows users to specify parameter values only and the program will make nonzero values as free parameters (except 1 in symmetric matrix object). 
+
 ## simsem, Version 0.1-5 05/14/12
 
 This version allows users to use the maximal (or minimal) method for the misspecified parameters. That is, users can specify the range of values in misspecified parameters regarding as trivial misspecification. Then, the program will draw multiple sets of misspecified parameters and pick the set that provides the maximum (or minimum) of population misfit. See the help page of the **simResultParam** or **SimMisspec** for further details. A minor bug is also fixed in this version. 
