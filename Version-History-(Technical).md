@@ -1,4 +1,10 @@
-## simsem, Version 0.1-6 No Date
+## simsem, Version 0.1-6 05/15/12
+
+- Change the second argument of the **SimMatrix**, **SimVector**, and **SymMatrix** classes from _param_ to _value_. 
+- Change the second argument of the constructor of those classes to _value_, as well as the **adjust** function.
+- Change the way to save the distribution objects in those classes as a text containing an expression that can be evaluated directly, instead of an object name. By this way, the random distribution object can be built and run in hpc.
+- Add **checkInputValue**, **checkInputValueVector**, and **toFunction** functions to change a distribution object name to an expression
+- Add _suppressWarnings_ to all codes involving with the _cor2cov_ function.
 
 ## simsem, Version 0.1-5 05/14/12
 
