@@ -1,22 +1,24 @@
 # simsem: SIMulated Structural Equation Modeling
 
-This R package has been developed for facilitating analysts to simulate and analyze data within the structural equation modeling (SEM) framework. This package aims to help analysts to create simulated data from their hypotheses or their analytic results from obtained data. The simulated data can be used for different purposes, such as power analysis, model fit evaluation, and planned missing design. The material in this version of the introduction will emphasize on</p>
+This R package has been developed for facilitating analysts to simulate and analyze data within the structural equation modeling (SEM) framework. This package aims to help analysts to create simulated data from their hypotheses or their analytic results from obtained data. The simulated data can be used for different purposes, such as power analysis, model fit evaluation, and planned missing design. This highlights of the current version is
 
-1. _building simulated sampling distribution (SSD) for fit indices._ This will help researchers tailor their fit indices cutoff based on a priori alpha level. We will show how to find SSD for absolute model fit with various model specification.
+1. _building simulated sampling distribution for fit indices._ This package will help researchers tailor their fit indices cutoff based on a priori alpha level and a priori definition of trivial model misspecification. In other words, this package will help researchers simulate data based on their actual model with their defined trivial model misspecification. Then, the fit indices from the simulated data can be used to create empirical sampling distribution and find the fit indices cutoff based on the sampling distribution. The actual parameters can be specified manually or obtained from the result of data analysis. If the actual parameters are obtained from the result of data analysis, this approach may be called parametric bootstrap or Monte Carlo approach. The Bollen-Stine bootstrap approach for data generation is also available, as well as creating nonnormal distribution by Gaussian copula. 
 
-2. _Power analysis._ This package will help analysts find power in their model in both parameter estimates and fit indices. They can find the power by accounting for possible missing data. In addition, this package will allow analysts to estimate power based on planned missing data.
+2. _Power analysis._ This package will help analysts find power of both parameter estimates and model evaluation. This package can find the power by accounting for missing data. The missing data imposed into the simulated data can be 1) missing completely at random, 2) missing at random, 3) missing not at random, and 4) planned missing data (_n_-form design or two-method design). The longitudinal perspective of missing data (i.e., attrition) can be modeled. The sample size and percent missing can be varied continuously and the power plot given values of sample size or percent missing can be built.
 
 ## Developer
-Sunthud Pornprasertmanit
+[Sunthud Pornprasertmanit](http://people.ku.edu/~s044p855/)
 
 Patrick Miller
 
 Alexander Schoemann
 
 ## Program
-The project is still under development. The package can be installed by 
+The project is still under development. The package can be installed by coping this line into the R program:
 
 `install.packages("simsem", repos="http://rweb.quant.ku.edu/kran")`
+
+Note that the R program in your machine should be at least in the version 2.15. The _lavaan_ package should also be installed.
 
 If you are interested in the source code, please click the code tab.
 
