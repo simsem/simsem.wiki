@@ -30,3 +30,11 @@ Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.
 ## Presentation
 
 Schoemann, A., & Pornprasertmanit, S. (February, 2012). _simsem: An R package for the future generation of SEM._ Presentation given at the first CRMDA workgroup symposium series in the Center of Research Methods and Data Analysis, University of Kansas. [Presentation](http://dl.dropbox.com/u/15234014/simsem%20pro%20sem%20120304.pdf), [Example Codes](http://dl.dropbox.com/u/15234014/simsem%20pro%20sem%20120304.R).
+
+## Version History
+
+Click on the _Pages_ tab and see the _Version History_ page.
+
+## Acknowledgement
+
+The development of _simsem_ has been supported by the University of Kansas Center for Research Methods and Data Analysis.
