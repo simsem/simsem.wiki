@@ -33,7 +33,8 @@ Schoemann, A., & Pornprasertmanit, S. (February, 2012). _simsem: An R package fo
 
 ## Version History
 
-Click on the _Pages_ tab and see the _Version History_ page.
+* [Version History](https://github.com/simsem/simsem/wiki/Version-History-%28Official%29)
+* [Version History in Technical Details](https://github.com/simsem/simsem/wiki/Version-History-%28Technical%29)
 
 ## Acknowledgement
 
