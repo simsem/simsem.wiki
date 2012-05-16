@@ -1,6 +1,6 @@
 ## simsem, Version 0.1-6 05/15/12
 
-This version allow change the internal codes to deal with distribution objects differently. By the new method, the problem of using distribution object in hpc is gone. This version also allows users to specify parameter values only and the program will make nonzero values as free parameters (except 1 in symmetric matrix object). See the documentation of the **simMatrix**, **symMatrix**, and **simVector** functions.
+The internal codes of this version are changed in order to deal with distribution objects differently. By the new method, the problem of using distribution object in hpc is fixable. This version also allows users to specify parameter values only and the program will make nonzero values as free parameters (except 1 in symmetric matrix object). See the documentation of the **simMatrix**, **symMatrix**, and **simVector** functions.
 
 ## simsem, Version 0.1-5 05/14/12
 
