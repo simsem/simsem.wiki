@@ -29,9 +29,11 @@ Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.
 * [Simsem Vignette and Examples](http://dl.dropbox.com/u/15234014/simsem%20vignette.pdf)
 * [The simsem R documentaion](http://dl.dropbox.com/u/15234014/simsem-manual.pdf)
 
-## Presentation
+## Presentations
 
-Schoemann, A., & Pornprasertmanit, S. (February, 2012). _simsem: An R package for the future generation of SEM._ Presentation given at the first CRMDA workgroup symposium series in the Center of Research Methods and Data Analysis, University of Kansas. [Presentation](http://dl.dropbox.com/u/15234014/simsem%20pro%20sem%20120304.pdf), [Example Codes](http://dl.dropbox.com/u/15234014/simsem%20pro%20sem%20120304.R).
+Schoemann, A. M., Pornprasertmanit, S., & Miller, P. (2012). _simsem: SIMulated Structural Equation Modeling in R._ Presentation at the International Meeting of the Psychometric Society, Lincoln, NE.
+
+Schoemann, A. M., & Pornprasertmanit, S. (February, 2012). _simsem: An R package for the future generation of SEM._ Presentation given at the first CRMDA workgroup symposium series in the Center of Research Methods and Data Analysis, University of Kansas. [Presentation](http://dl.dropbox.com/u/15234014/simsem%20pro%20sem%20120304.pdf), [Example Codes](http://dl.dropbox.com/u/15234014/simsem%20pro%20sem%20120304.R).
 
 ## Version History
 
