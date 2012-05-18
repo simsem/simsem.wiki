@@ -1,3 +1,7 @@
+## simsem, Version 0.2-0 05/18/12
+
+This version is the first version uploaded into CRAN. Mostly, this version is similar to the previous version. The documentation are changed so that the amount of time running through all examples dramatically reduced. All comments in the package are clean up.
+
 ## simsem, Version 0.1-6 05/15/12
 
 The internal codes of this version are changed in order to deal with distribution objects differently. By the new method, the problem of using distribution object in hpc is fixable. This version also allows users to specify parameter values only and the program will make nonzero values as free parameters (except 1 in symmetric matrix object). See the documentation of the **simMatrix**, **symMatrix**, and **simVector** functions.
