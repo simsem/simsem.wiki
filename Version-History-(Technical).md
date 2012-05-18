@@ -1,3 +1,9 @@
+## simsem, Version 0.2-0 05/18/12
+
+- The version is the first uploaded into CRAN.
+- All examples in the documentations are edited to reduce the amount of time running through all examples. For example, the numbers of replications in most examples are 5.
+- Add _Example 16_ in the vignette and proofread all examples in the vignette
+
 ## simsem, Version 0.1-6 05/15/12
 
 - Change the second argument of the **SimMatrix**, **SimVector**, and **SymMatrix** classes from _param_ to _value_. 
