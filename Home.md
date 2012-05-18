@@ -11,7 +11,7 @@ This R package has been developed for facilitating analysts to simulate and anal
 
 Patrick Miller
 
-Alexander Schoemann
+[Alexander Schoemann] (https://sites.google.com/site/alexandermschoemann/home)
 
 ## Program
 The project is still under development. The package can be installed by coping this line into the R program:
