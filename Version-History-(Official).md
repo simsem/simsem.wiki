@@ -1,6 +1,6 @@
 ## simsem, Version 0.2-0 05/18/12
 
-This version is the first version uploaded into CRAN. Mostly, this version is similar to the previous version. The documentation are changed so that the amount of time running through all examples dramatically reduced. All comments in the package are clean up.
+This version is the first version uploaded into CRAN. Mostly, this version is similar to the previous version. The vignette is updated by adding a new example. The R documentation are changed so that the amount of time running through all examples dramatically reduced. All comments in the package are clean up.
 
 ## simsem, Version 0.1-6 05/15/12
 
