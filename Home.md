@@ -18,8 +18,6 @@ The project is still under development. The package can be installed by copying 
 
 `install.packages("simsem")`
 
-Note that the R program in your machine should be at least in the version 2.15. The _lavaan_ package should also be installed.
-
 If you are interested in the source code, please click the code tab. You may install the testing recently developed version by copying this line into R program:
 
 `install.packages("simsem", repos="http://rweb.quant.ku.edu/kran")`
