@@ -31,9 +31,11 @@ Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.
 
 ## Presentations
 
-Schoemann, A. M., Pornprasertmanit, S., & Miller, P. (2012). _simsem: SIMulated Structural Equation Modeling in R._ Presentation at the International Meeting of the Psychometric Society, Lincoln, NE.
+Schoemann, A. M., Pornprasertmanit, S., & Miller, P. (July, 2012). _simsem: SIMulated Structural Equation Modeling in R._ Presentation at the International Meeting of the Psychometric Society, Lincoln, NE.
 
-Schoemann, A. M., Little, T. D., Rhemtulla, M., & Pornprasertmanit, S. (2012). _From discrete conditions to continuous factors: Rethinking methodological simulations._ Presentation at the Modern Modeling Methods (M3) Conference, Storrs, CT. [Presentation] (https://github.com/simsem/simsem/blob/master/Conference%20presentations/M3.2012.simulation.talk.pdf?raw=true), [Example Code] (https://github.com/simsem/simsem/blob/master/M3.examples.R).
+Schoemann, A. M., Little, T. D., Rhemtulla, M., & Pornprasertmanit, S. (May, 2012). _From discrete conditions to continuous factors: Rethinking methodological simulations._ Presentation at the Modern Modeling Methods (M3) Conference, Storrs, CT. [Presentation] (https://github.com/simsem/simsem/blob/master/Conference%20presentations/M3.2012.simulation.talk.pdf?raw=true), [Example Code] (https://github.com/simsem/simsem/blob/master/M3.examples.R).
+
+<p class="hang">Pornprasertmanit, S., Wu, W., & Little, T. D. (May, 2012). _Monte Carlo Approach to Model Fit Evaluation in Structural Equation Modeling: How to Specify Trivial Misspecification._ Presentation given at the American Psychological Society Annual Convention, Chicago, IL. [Presentation] (http://dl.dropbox.com/u/51983777/Publication/APS%20Paper%20final.pdf"), [Example Code](https://github.com/simsem/simsem/blob/master/Conference%20presentations/APS%20misfit%20example.R).
 
 Schoemann, A. M., & Pornprasertmanit, S. (February, 2012). _simsem: An R package for the future generation of SEM._ Presentation given at the first CRMDA workgroup symposium series in the Center of Research Methods and Data Analysis, University of Kansas. [Presentation](http://dl.dropbox.com/u/15234014/simsem%20pro%20sem%20120304.pdf), [Example Code](http://dl.dropbox.com/u/15234014/simsem%20pro%20sem%20120304.R).
 
@@ -44,4 +46,6 @@ Schoemann, A. M., & Pornprasertmanit, S. (February, 2012). _simsem: An R package
 
 ## Acknowledgement
 
-The development of _simsem_ has been supported by the University of Kansas Center for Research Methods and Data Analysis.
+The development of _simsem_ has been supported by the University of Kansas Center for Research Methods and Data Analysis. 
+
+Partial support for this project was provided by grant NSF 1053160 (Wei Wu & Todd D. Little, co-PIs) and the Center for Research Methods and Data Analysis at the University of Kansas (Todd D. Little, director). Any opinions, findings, and conclusions or recommendations expressed in this material are those of the author(s) and do not necessarily reflect the views of the funding agencies.
