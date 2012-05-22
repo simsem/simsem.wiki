@@ -33,7 +33,7 @@ Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.
 
 Schoemann, A. M., Pornprasertmanit, S., & Miller, P. (2012). _simsem: SIMulated Structural Equation Modeling in R._ Presentation at the International Meeting of the Psychometric Society, Lincoln, NE.
 
-Schoemann, A. M., Little, T. D., Rhemtulla, M., & Pornprasertmanit, S. (2012). _From discrete conditions to continuous factors: Rethinking methodological simulations._ Presentation at the Modern Modeling Methods (M3) Conference, Storrs, CT. [Example Code] (https://github.com/simsem/simsem/blob/master/M3.examples.R).
+Schoemann, A. M., Little, T. D., Rhemtulla, M., & Pornprasertmanit, S. (2012). _From discrete conditions to continuous factors: Rethinking methodological simulations._ Presentation at the Modern Modeling Methods (M3) Conference, Storrs, CT. [Presentation] (https://github.com/simsem/simsem/blob/master/Conference%20presentations/M3.2012.simulation.talk.pdf?raw=true), [Example Code] (https://github.com/simsem/simsem/blob/master/M3.examples.R).
 
 Schoemann, A. M., & Pornprasertmanit, S. (February, 2012). _simsem: An R package for the future generation of SEM._ Presentation given at the first CRMDA workgroup symposium series in the Center of Research Methods and Data Analysis, University of Kansas. [Presentation](http://dl.dropbox.com/u/15234014/simsem%20pro%20sem%20120304.pdf), [Example Code](http://dl.dropbox.com/u/15234014/simsem%20pro%20sem%20120304.R).
 
