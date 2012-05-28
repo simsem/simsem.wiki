@@ -16,11 +16,11 @@ Patrick Miller
 ## Program
 The project is still under development. The package can be installed by copying this line into the R program:
 
-`install.packages("simsem")`
+    install.packages("simsem")
 
 If you are interested in the source code, please click the code tab. You may install the testing recently developed version by copying this line into R program:
 
-`install.packages("simsem", repos="http://rweb.quant.ku.edu/kran")`
+    install.packages("simsem", repos="http://rweb.quant.ku.edu/kran")
 
 Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.edu).
 
