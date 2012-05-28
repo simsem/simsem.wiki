@@ -1,10 +1,15 @@
-## simsem, Version 0.2-1 05/24/12
+## simsem, Version 0.2-1 05/28/12
 
 - Change the names of **getPower** and **plotPower** functions to **getPowerFit** and **plotPowerFit**
-- Change the name of **continuousPower** function to **getPower**
+- Add the _pred_ argument for the **continuousPower** function to take the independent variables' values
 - Add the **getCondQtile** function to find the conditional quantile value
 - Improve the **getCutoff** function to find conditional fit indices
 - Change the **summary** method for the **SimResult** class when the sample size or percent missing is varied: providing conditional fit indices' cutoffs.
+- Fix the bug in the **plotCutoff** function
+- Add the **findPower** and **findTargetPower** functions to give the value of varying parameters that provides the desired power.
+- Add the **getPower** function as the automated function for the **continuousPower** function
+- Add the **plotPower** function to plot the power of parameters against varying parameters
+- Fix the bug in **standardize** function
 
 ## simsem, Version 0.2-0 05/18/12
 
