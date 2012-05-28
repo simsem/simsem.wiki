@@ -10,6 +10,10 @@
 - Add the **getPower** function as the automated function for the **continuousPower** function
 - Add the **plotPower** function to plot the power of parameters against varying parameters
 - Fix the bug in **standardize** function
+- Change the _keepScale_ argument in the **SimDataDist** class to take a vector of logical values instead of a single logical value
+- Change the **run-SimDataDist** and **extract-SimDataDist** methods to handle multiple logical values in the _keepScale_ attribute
+- Add and fix all documentation
+- Add Example 17, 18, and 19 to illustrate the varying parameter simulation in the vignette
 
 ## simsem, Version 0.2-0 05/18/12
 
