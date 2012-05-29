@@ -2,7 +2,7 @@
 
 This example is also a confirmatory factor analysis (CFA) model with three factors and three indicators each. All parameter estimates listed here are similar to the values obtained from the classic Holzinger and Swineford (1939) example (for further details see the lavaan package). All parameter estimates are provided in the Figure below.
 
-![Example 2 Model](a)
+![Example 2 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex2/ex2model.png)
 
 The fixed factor method of scale identification is used in this example such that the first loading of each factor is fixed as 1. All factor variances are free. 
 
@@ -52,9 +52,9 @@ The result object can be examined:
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 2 SSD](a)
+![Example 2 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex2/ex2fit.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex1/ex1.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex2/ex2.R) is the summary of the whole script in this example.
 
 # Remarks
 
