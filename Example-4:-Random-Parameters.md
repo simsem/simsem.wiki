@@ -17,7 +17,7 @@ First, we need to specify the distribution objects corresponding to the populati
     u1 <- simUnif(-0.1, 0.1)
     n31 <- simNorm(0.3, 0.1)
 
-The **simUnif** function is used to make a uniform distribution object. The **simNorm function** is used to make a normal distribution object. The first and second arguments of the **simUnif** function are the lower and the upper bounds, respectively. The first and second arguments of the **simNorm** function are the mean and the standard deviation, respectively.
+The **simUnif** function is used to make a uniform distribution object. The **simNorm** function is used to make a normal distribution object. The first and second arguments of the **simUnif** function are the lower and the upper bounds, respectively. The first and second arguments of the **simNorm** function are the mean and the standard deviation, respectively.
 
 We will need only two matrices in this model: a path matrix and an indicator covariance matrix. The path matrix is specified:
 
