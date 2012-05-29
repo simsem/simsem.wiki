@@ -217,3 +217,16 @@ Details of how they are calculated are available in help file of the **summaryPa
 
     ?summaryParam 
 
+# Function Review
+
+* **simMatrix** Create matrix object
+* **symMatrix** Create symmetric matrix object
+* **simSetCFA** Create set of matrices for CFA
+* **simData** Create data template in order to simulate data
+* **simModel** Create analysis model
+* **run** Run all objects in the simsem package
+* **summary** Summarize all objects in the simsem package
+* **simResult** Create result of simulation
+* **getCutoff** Get the fit indices cutoff with a priori alpha level
+* **plotCutoff** Plot the sampling distribution of fit indices
+* **summaryParam** Summary parameter estimates and standard errors
