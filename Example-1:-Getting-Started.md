@@ -2,7 +2,7 @@
 
 The first example is confirmatory factor analysis (CFA) model with two factors and three indicators each. Factor loadings are .7. Error variances are .51 to make the indicator variances equal to 1. The factor correlation is .5. 
 
-![Example 1 Model](http://dl.dropbox.com/u/15234014/ex1model.png)
+![Example 1 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex1/ex1model.png)
 
 When using simsem, users specify models in a LISREL matrix format. To specify a CFA model, three matrices are required: the factor loading, error covariance, and factor covariance matrices. This package has two options to specify error covariance and factor covariance matrices. First, similar to the LISREL format, matrices can represent covariance matrices. Second, unlike LISREL, covariance matrices can be separated into a correlation matrix and a variance vector. The second option is a useful feature in this package such that standardized parameter values can be directly specified in the code. The second option will be introduced first in this example. Then, the option for specifying the covariance matrix will be introduced in the [second example](https://github.com/simsem/simsem/wiki/_new?wiki[name]=Example%201%3A%20Getting%20Started). 
 
@@ -98,7 +98,7 @@ Results can be summarized with:
 
 The figure below shows the output of the **summary** function:
 
-![Example 1 Model Output of Single Dataset](http://dl.dropbox.com/u/15234014/ex1modelOut.png)
+![Example 1 Model Output of Single Dataset](https://github.com/simsem/simsem/raw/43ca56ec8e42630c74fdcb51c41ab23d7190af17/SupportingDocs/Examples/ex1/ex1modelOut.png)
 
 The simulated data was analyzed by the specified CFA model. All fit indices, parameter estimates, standard errors, and Wald statistics will be printed to the screen. Finally, we need to use the data object and the model object to create many simulated data sets and analyze each one. The result object is used to run a simulation. We can create the result object by the **simResult** function:
 
@@ -116,7 +116,7 @@ The first argument is the result object. The second argument is the alpha level.
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 1 SSD](http://dl.dropbox.com/u/15234014/ex1fit.png)
+![Example 1 SSD](https://github.com/simsem/simsem/raw/43ca56ec8e42630c74fdcb51c41ab23d7190af17/SupportingDocs/Examples/ex1/ex1fit.png)
 
 The result object is set in a specific seed number. Therefore, the SSD is expected to be the same. The seed number could be changed by adding the **seed** argument in the **simResult** function:
 
@@ -136,7 +136,7 @@ The summary of the result object contains common results of interest from the si
 
 The figure below shows the output of the **summary** function:
 
-![Example 1 Result Object Summary](http://dl.dropbox.com/u/15234014/ex1result.png)
+![Example 1 Result Object Summary](https://github.com/simsem/simsem/raw/43ca56ec8e42630c74fdcb51c41ab23d7190af17/SupportingDocs/Examples/ex1/ex1result.png)
 
 The summary on the screen has mainly two sections: the fit indices cutoffs based on each alpha level and the summary of parameter estimates and standard errors. For the cutoffs, note that the larger the alpha level, the more lenient the cutoffs are. For the parameter estimates and the standard errors, there are seven columns provided:
 
@@ -159,7 +159,7 @@ Users can round the number in the **summaryParam** function:
 
     round(summaryParam(Output), 3)
 
-[Here](a) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex1/ex1.R) is the summary of the whole script in this example.
 
 # Remarks
 
