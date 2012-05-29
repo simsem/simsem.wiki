@@ -10,4 +10,4 @@ The figure below shows the graph provided by the **plotCutoff** function:
 
 ![Example 12 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex12/ex12fit.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex5/ex5.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex12/ex12.R) is the summary of the whole script in this example.
