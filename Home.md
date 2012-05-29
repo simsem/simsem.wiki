@@ -13,6 +13,10 @@ Patrick Miller
 
 [Alexander Schoemann] (https://sites.google.com/site/alexandermschoemann/home)
 
+Terry Jorgensen
+
+Scott Drotar
+
 ## Program
 The project is still under development. The package can be installed by copying this line into the R program:
 
