@@ -155,6 +155,10 @@ If users want the parameter estimates and the standard errors of all replication
 
     summaryParam(Output)
 
+The figure below shows the output of the **summaryParam** function:
+
+![Example 1 Result Object Summary Parameter](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex1/ex1summaryparam.png)
+
 Users can round the number in the **summaryParam** function:
 
     round(summaryParam(Output), 3)
@@ -213,6 +217,10 @@ In the **summaryParam** function, relative bias, standardized bias, and relative
 
     summaryParam(Output, detail=TRUE)
 
+The figure below shows the output of the **summaryParam** function with more details:
+
+![Example 1 Result Object Summary Parameter Detail](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex1/ex1summaryparamdetail.png)
+
 Details of how they are calculated are available in help file of the **summaryParam** function:
 
     ?summaryParam 
@@ -224,8 +232,8 @@ Details of how they are calculated are available in help file of the **summaryPa
 * **simSetCFA** Create set of matrices for CFA
 * **simData** Create data template in order to simulate data
 * **simModel** Create analysis model
-* **run** Run all objects in the simsem package
-* **summary** Summarize all objects in the simsem package
+* **run** Run all objects in the _simsem_ package
+* **summary** Summarize all objects in the _simsem_ package
 * **simResult** Create result of simulation
 * **getCutoff** Get the fit indices cutoff with a priori alpha level
 * **plotCutoff** Plot the sampling distribution of fit indices
