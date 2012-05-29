@@ -87,18 +87,26 @@ The figure below shows the graph provided by the **plotCutoff** function:
 # Remarks
 
 ## Plot Data Distribution Object
-1)	The data distribution object can be plotted by the plotDist function. However, the data distribution object can be plotted for only one or two variables. For two variables, the correlation between two variables is 0 by default. We can change the correlation between variables by changing the r argument. For example:
 
-g21 <- simGamma(2, 1)
-n01 <- simNorm(0, 1)
+The data distribution object can be plotted by the plotDist function. However, the data distribution object can be plotted for only one or two variables. For two variables, the correlation between two variables is 0 by default. We can change the correlation between variables by changing the r argument. For example:
 
-object <- simDataDist(g21)
-plotDist(object)
+    g21 <- simGamma(2, 1)
+    n01 <- simNorm(0, 1)
+    object <- simDataDist(g21)
+    plotDist(object)
 
-object2 <- simDataDist(g21, n01)
-plotDist(object2, r=0.5)
+The figure below shows the graph provided by the **plotDist** function with one dimension:
 
-Note that simGamma is the constructor of the random gamma distribution object. If we have the data object distribution with multiple variables already, we can select the variables by setting the var argument:
+![Example 9 Dist One Dimension](a)
+
+    object2 <- simDataDist(g21, n01)
+    plotDist(object2, r=0.5)
+
+The figure below shows the graph provided by the **plotDist** function with two dimensions:
+
+![Example 9 Dist Two Dimensions](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex9/ex9plotdist1.png)
+
+Note that **simGamma** is the constructor of the random gamma distribution object. If we have the data object distribution with multiple variables already, we can select the variables by setting the var argument:
 
 g21 <- simGamma(2, 1)
 n01 <- simNorm(0, 1)
@@ -106,11 +114,15 @@ chi2 <- simChisq(2)
 obj <- simDataDist(g21, n01, chi2)
 plotDist(obj, var=c(2,3))
 
+The figure below shows the graph provided by the **plotDist** function with two dimensions and the **var** argument:
+
+![Example 9 Two Dimensions Var](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex9/ex9plotdist2.png)
+
 ## Retain the Distribution Mean and Variance
 
 If users wish to use the means and variances from the specified distribution instead of the means and variances implied from a specified model, we can specify the keepScale argument as FALSE. For example, change Line 35:
 
-SimDataDist <- simDataDist(t2, t3, t4, t5, chi3, chi4, chi5, chi6, chi3, chi4, chi5, chi6, reverse=c(rep(FALSE, 8), rep(TRUE, 4)), keepScale=FALSE)
+    SimDataDist <- simDataDist(t2, t3, t4, t5, chi3, chi4, chi5, chi6, chi3, chi4, chi5, chi6, reverse=c(rep(FALSE, 8), rep(TRUE, 4)), keepScale=FALSE)
 
 # Function Review
 
