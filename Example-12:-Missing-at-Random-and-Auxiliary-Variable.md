@@ -80,7 +80,7 @@ To generate a dataset, impose missing values, and analyze the generated data. Th
 
 The figure below shows the screen provided by the **summary** function:
 
-![Example 12 summary](a)
+![Example 12 summary modelOut](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex12/ex12summaryModelOut.png)
 
 The first line is to create data. The **dataOnly = FALSE** provides the data, population parameter values and other setups in the data generation as well. The second line imposes missing values on the data. The third line analyzes the data with a specified missing object. The list of auxiliary variables is the **cov** argument in the missing object. The fourth line summarizes the output from data analysis. In multiple imputation, all variables are used in the multiple imputation and the auxiliary variables will be excluded from the data analysis. If full information maximum likelihood is used (not specify the **numImps** argument in the missing object), the auxiliary variables will be included in the model. See Remarks for further details. 
 
@@ -97,7 +97,7 @@ The figure below shows the graph provided by the **plotCutoff** function:
 
 The figure below shows the screen provided by the **summary** function from the result object:
 
-![Example 12 SSD](a)
+![Example 12 Summary Result](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex12/ex12summaryresult.png)
 
 [Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex12/ex12.R) is the summary of the whole script in this example.
 
