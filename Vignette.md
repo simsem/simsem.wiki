@@ -24,5 +24,5 @@
 * [Distribution Objects](https://github.com/simsem/simsem/wiki/Distribution-Objects)
 * [Public Classes and Functions](https://github.com/simsem/simsem/wiki/Public-Classes-and-Functions)
 * [Symbols of Vectors and Matrices](https://github.com/simsem/simsem/wiki/Symbols-of-Vectors-and-Matrices)
-* [Fit Indices Details](a)
+* [Fit Indices Details](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Fit%20Indices%20Details.pdf)
 
