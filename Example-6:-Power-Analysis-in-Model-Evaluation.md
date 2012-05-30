@@ -19,16 +19,20 @@ The correct population model is specified as:
 
     loading.null <- matrix(0, 6, 1)
     loading.null[1:6, 1] <- NA
-    LX.NULL <- simMatrix(loading.null, 0.7)
-    RPH.NULL <- symMatrix(diag(1))
-    RTD <- symMatrix(diag(6))
+    LX.NULL <- simMatrix(loading.null, 0.7)  
+      
+    RPH.NULL <- symMatrix(diag(1))  
+      
+    RTD <- symMatrix(diag(6))  
+      
     CFA.Model.NULL <- simSetCFA(LY = LX.NULL, RPS = RPH.NULL, RTE = RTD)
 
 The misspecification of the correct population model is specified:
 
     error.cor.mis <- matrix(NA, 6, 6)
     diag(error.cor.mis) <- 1
-    RTD.Mis <- symMatrix(error.cor.mis, "n1")
+    RTD.Mis <- symMatrix(error.cor.mis, "n1")  
+      
     CFA.Model.NULL.Mis <- simMisspecCFA(RTD.Mis)
 	
 The result object from the correct population model with trivial misspecification is specified:
@@ -50,17 +54,20 @@ Then we create the other (misspecified) model:
     loading.alt <- matrix(0, 6, 2)
     loading.alt[1:3, 1] <- NA
     loading.alt[4:6, 2] <- NA
-    LX.ALT <- simMatrix(loading.alt, 0.7)
+    LX.ALT <- simMatrix(loading.alt, 0.7)  
+      
     latent.cor.alt <- matrix(NA, 2, 2)
     diag(latent.cor.alt) <- 1
-    RPH.ALT <- symMatrix(latent.cor.alt, "u79")
+    RPH.ALT <- symMatrix(latent.cor.alt, "u79")  
+      
     CFA.Model.ALT <- simSetCFA(LY = LX.ALT, RPS = RPH.ALT, RTE = RTD)
 
 We wish to reject this model. We can add a trivial misspecification in this model; however, we still wish to reject this model. We will add trivial misspecification on top of this model to expand the range of models we wish to reject. The misspecification part is specified:
 
     loading.alt.mis <- matrix(NA, 6, 2)
     loading.alt.mis[is.na(loading.alt)] <- 0
-    LX.alt.mis <- simMatrix(loading.alt.mis, "u2")
+    LX.alt.mis <- simMatrix(loading.alt.mis, "u2")  
+      
     CFA.Model.alt.mis <- simMisspecCFA(LY = LX.alt.mis, RTE=RTD.Mis)
 
 The result object from the other model with trivial misspecification is created:
@@ -104,7 +111,7 @@ The **plotPowerFit** function will plot all fit indices. If you wish to plot onl
 
 The figure below shows the graph provided by the **plotPower** function with specifying **usedFit**:
 
-![Example 6 Power Cutoff2 usedFit](a)
+![Example 6 Power Cutoff2 usedFit](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex6/ex6power2usedFit.png)
 
 [Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex6/ex6.R) is the summary of the whole script in this example.
 
