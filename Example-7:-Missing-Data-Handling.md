@@ -37,7 +37,7 @@ For some users, typing values into a matrix might be easier. Users might conside
 	
 Then, users can edit each element of the loading matrix. The loading matrix should appear as:
 
-![Example 7 Data Entry](a)
+![Example 7 Data Entry](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex7/ex7dataeditor.png)
 
 The syntax of the factor correlation matrix is:
 
@@ -63,11 +63,13 @@ The trivial model misspecification is specified:
 
     error.cor.mis <- matrix(NA, 9, 9)
     diag(error.cor.mis) <- 1
-    RTE.mis <- symMatrix(error.cor.mis, "n1")
+    RTE.mis <- symMatrix(error.cor.mis, "n1")  
+      
     loading.mis <- matrix(NA, 9, 4)
     loading.mis[is.na(loading)] <- 0
     loading.mis[,4] <- 0
-    LY.mis <- simMatrix(loading.mis, "u2")
+    LY.mis <- simMatrix(loading.mis, "u2")  
+      
     mtmm.model.mis <- simMisspecCFA(RTE = RTE.mis, LY=LY.mis)
 
 Next, we need to specify a missing object. This object will indicate both the amount of missingness imposed in the simulated data and the method to handle missing data. The missing object can be made by the **simMissing** function:
@@ -90,7 +92,7 @@ We can create only one dataset, impose missing values, and analyze the data:
 
 The figure below shows the screen provided by the **summary** function:
 
-![Example 7 Summary Model Output](a)
+![Example 7 Summary Model Output](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex7/ex7summarymodelout.png)
 
 The **run** function on the missing object with a dataset as the second argument will impose missing values on the data. Also, we can add the missing object on the third argument of the **run** function. The summary of the result will provide two new columns: **FMI1** and **FMI2**. These are the fraction missing information for each parameter using two different methods.
 
@@ -107,9 +109,12 @@ The figure below shows the graph provided by the **plotCutoff** function:
 
 The figure below shows the screen provided by the **summary** function:
 
-![Example 7 Summary Result](a)
+![Example 7 Summary Result 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex7/ex7summaryresult1.png)
+
+![Example 7 Summary Result 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex7/ex7summaryresult2.png)
 
 Note that the simulation could be slow because we create five copies of a dataset (i.e., multiple imputation) in each replication. Therefore, we need to run the MTMM model for five times in each replication. 
+
 The summary of the **simResult** object will provide four new columns: the means and the standard deviations of **FMI1** and **FMI2** across replications. 
 
 [Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex7/ex7.R) is the summary of the whole script in this example.
