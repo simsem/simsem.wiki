@@ -6,7 +6,7 @@ This R package has been developed for facilitating analysts to simulate and anal
 
 2. _Power analysis._ This package will help analysts find power of both parameter estimates and model evaluation. This package can find the power by accounting for missing data. The missing data imposed into the simulated data can be 1) missing completely at random, 2) missing at random, 3) missing not at random, and 4) planned missing data (_n_-form design or two-method design). The longitudinal perspective of missing data (i.e., attrition) can be modeled. The sample size and percent missing can be varied continuously and the power plot given values of sample size or percent missing can be built.
 
-## Developer
+## Developers
 [Sunthud Pornprasertmanit](http://people.ku.edu/~s044p855/)
 
 Patrick Miller
