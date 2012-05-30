@@ -1,0 +1,3 @@
+This picture shows a map of all objects and their relationships in the package. All solid border boxes indicate the objects in the simsem package. The bold-border boxes shows all objects used in the Example 1, which are required objects for simulation. This is the minimal requirement to run a Monte Carlo simulation without real data. The dashed boxes indicate things that are not the object in this package but can interact with the package. 
+
+![Simsem Flowchart]()
