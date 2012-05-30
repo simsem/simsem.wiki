@@ -33,6 +33,12 @@ The result object can be specified for the varying sample size:
     Output <- simResult(NULL, SimData, SimModel, n=25:500)
     summary(Output)
 
+The figure below shows the screen provided by the **summary** function:
+
+![Example 19 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19summary1.png)
+
+![Example 19 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19summary2.png)
+	
 The cutoffs given the value of sample size can be plotted by the **plotCutoff** function:
 
     plotCutoff(Output, 0.05)
