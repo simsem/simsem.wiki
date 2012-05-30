@@ -14,7 +14,7 @@ When creating matrices for data generation and analysis, _simsem_ will create a 
     loading[1:3, 1] <- NA #specify free paramters with NA
     loading[4:6, 2] <- NA
 
-The second part of the matix object is a marix of population parameter values (for data generation) or starting values (for data analysis) of the free parameters. In data simulation, these population parameters will be used as the data generation model. The elements of this matix can be a number that provides the same population value across replications or a distribution object for a random parameter (which will be clarified in the [third example](a)). In this example, all population parameters/starting values of the factor loading matrix are 0.7. Thus, a new matrix with 6 rows and 2 columns is created and the (1,1), (2,1), (3,1), (4,2), (5,2), and (6,2) elements are specified as 0.7 (the factor loadings). The _R_ script is
+The second part of the matix object is a marix of population parameter values (for data generation) or starting values (for data analysis) of the free parameters. In data simulation, these population parameters will be used as the data generation model. The elements of this matix can be a number that provides the same population value across replications or a distribution object for a random parameter (which will be clarified in the [third example](https://github.com/simsem/simsem/wiki/Example-3:-Model-Misspecification)). In this example, all population parameters/starting values of the factor loading matrix are 0.7. Thus, a new matrix with 6 rows and 2 columns is created and the (1,1), (2,1), (3,1), (4,2), (5,2), and (6,2) elements are specified as 0.7 (the factor loadings). The _R_ script is
 
     loadingValues <- matrix(0, 6, 2)  
     loadingValues[1:3, 1] <- 0.7  
@@ -149,7 +149,7 @@ The summary on the screen has mainly two sections: the fit indices cutoffs based
 (relative bias = (population parameter - average parameter estimate)/ population parameter
 7. _Coverage_: Proportion replication with confidence intervals containing the population parameter values.
 
-Note that columns 5-7 are not provided if users provide a list of data frames instead of data object in the **simResult** function (providing simulated data instead of a **SimData** object). Also, those values in columns 5-7 have different meanings when parameters are treated as random, which are shown in the [Example 4](x).
+Note that columns 5-7 are not provided if users provide a list of data frames instead of data object in the **simResult** function (providing simulated data instead of a **SimData** object). Also, those values in columns 5-7 have different meanings when parameters are treated as random, which are shown in the [Example 4](https://github.com/simsem/simsem/wiki/Example-4:-Random-Parameters).
 
 If users want the parameter estimates and the standard errors of all replications only, the **summaryParam** function can be used:
 
