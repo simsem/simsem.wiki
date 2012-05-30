@@ -115,7 +115,7 @@ The fit indices cutoffs from the simulation results without the trivial misspeci
 
 ## Distribution Objects
 
-Click [here](a) to go to the list of other distribution objects.
+Click [here](https://github.com/simsem/simsem/wiki/Distribution-Objects) to go to the list of other distribution objects.
 
 ## Skewness and Kurtosis
 
