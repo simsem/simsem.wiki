@@ -220,15 +220,15 @@ The figure below shows the graph provided by the **plotCutoff** function from **
 
 The figure below shows the graph provided by the **plotCutoff** function from **Output2**:
 
-![Example 15 SSD 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex10/ex15fit2.png)
+![Example 15 SSD 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15fit2.png)
 
 The figure below shows the graph provided by the **plotCutoff** function from **Output3**:
 
-![Example 15 SSD 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex10/ex15fit3.png)
+![Example 15 SSD 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15fit3.png)
 
 The figure below shows the graph provided by the **plotCutoff** function from **Output4**:
 
-![Example 15 SSD 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex10/ex15fit4.png)
+![Example 15 SSD 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15fit4.png)
 
 [Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex15/ex15.R) is the summary of the whole script in this example.
 
