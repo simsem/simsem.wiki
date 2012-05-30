@@ -32,12 +32,15 @@ The parameter model is specified:
     loading[5:8, 2] <- NA
     loading[9:12, 3] <- NA
     LX <- simMatrix(loading, 0.7)
+      
     latent.cor <- matrix(NA, 3, 3)
     diag(latent.cor) <- 1
     RPH <- symMatrix(latent.cor, "u5")
+      
     error.cor <- matrix(0, 12, 12)
     diag(error.cor) <- 1
     RTD <- symMatrix(error.cor)
+      
     CFA.Model <- simSetCFA(LX = LX, RPH = RPH, RTD = RTD)
 
 The trivial model misspecification is specified:
@@ -45,6 +48,7 @@ The trivial model misspecification is specified:
     loading.mis <- matrix(NA, 12, 3)
     loading.mis[is.na(loading)] <- 0
     LY.mis <- simMatrix(loading.mis, "u2")
+      
     CFA.model.mis <- simMisspecCFA(LY=LY.mis)
 
 Next, we need to specify the distribution of indicators. We will use a data distribution object to model the indicator distribution. The data distribution object can be created by the **simDataDist** function and list the distribution objects as the arguments of the function:
@@ -97,7 +101,7 @@ The data distribution object can be plotted by the **plotDist** function. Howeve
 
 The figure below shows the graph provided by the **plotDist** function with one dimension:
 
-![Example 9 Dist One Dimension](a)
+![Example 9 Dist One Dimension](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex9/ex9plotdistgamma.png)
 
     object2 <- simDataDist(g21, n01)
     plotDist(object2, r=0.5)
