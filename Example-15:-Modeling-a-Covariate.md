@@ -47,7 +47,7 @@ Importantly, the indicator variance (not measurement error variance) is specifie
 
     VY <- simVector(c(rep(NA, 6), 0), rep(1, 7))
 
-Similar to [Example 11](a), the indicator variances of the first six indicators are set as free and have parameter values of 1. This means that the error variances are free and the parameter values of the error variances are the values that make the indicator variances equal 1. The last indicator, the covariate is fixed as 0. For this package, if the total indicator variance is set to 0, it means that error variance is set to 0. This feature allows users to set measurement error of 0 while allowing them to set the total variance of other variables at the same time. 
+Similar to [Example 11](https://github.com/simsem/simsem/wiki/Example-11:-Single-Indicator), the indicator variances of the first six indicators are set as free and have parameter values of 1. This means that the error variances are free and the parameter values of the error variances are the values that make the indicator variances equal 1. The last indicator, the covariate is fixed as 0. For this package, if the total indicator variance is set to 0, it means that error variance is set to 0. This feature allows users to set measurement error of 0 while allowing them to set the total variance of other variables at the same time. 
 	
 The set of SEM objects are specified:
 
@@ -80,12 +80,12 @@ Before building the third analysis model, we need to know how to orthogonalize d
 
     head(attitude)
 
-![Example 15 head attitude](a)
+![Example 15 head attitude](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15headatt.png)
 
     dat <- residualCovariate(attitude, targetVar=2:7, covVar=1)
     head(dat)
 
-![Example 15 head dat](a)
+![Example 15 head dat](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15headdat.png)
 
 The first argument of the residualCovariate function is the target dataset. The second argument, targetVar, is the variables for orthogonalization. The third argument, covVar, is the covariate. Note that covariate can be more than one variable. The head function is to view only a first few rows of a dataset. Note that the second to seventh variables have been orthogonalized.
 
@@ -98,7 +98,7 @@ This function object can be run on the target data as
     dat <- run(fun, attitude)
     head(dat)
 
-![Example 15 head dat2](a)
+![Example 15 head dat2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15headdat2.png)
 
 When running the function object, the first following argument can be anything that we usually put as the first argument when we call the function. For the residualCovariate function, a dataset should follow the function object name.
 
@@ -136,24 +136,49 @@ If we summarize the result objects from the Analysis Model 1, 3, and 4 (which ar
 
     summaryPopulation(Output1)
 
+The figure below shows the screen provided by the **summaryPopulation** function from **Output1**:
+
+![Example 15 sumPop](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summarypop.png)
+
 We can also extract the population model underlying each replication by the getPopulation function as
 
     param <- getPopulation(Output1)
 
 The population underlying the data generation model includes the covariate. If we exclude the covariate from the population set, the population underlying the data generation model should be able to compare with the results from the simulation study. That is, we will exclude the population model that involves with Indicator 7 and Factor 3 and put it back into the result object. The modification of parameter model can be done with the extract function:
 
-param <- extract(param, y=1:6, e=1:2)
+    param <- extract(param, y=1:6, e=1:2)
 
 The y argument is the index of indictors to be kept. The e, which is stand for eta, is the index of factors to be kept. These modified parameter values can be put back in the result object with the setPopulation function:
 
     Output1 <- setPopulation(Output1, param) 
     summary(Output1)
 
-The first argument of the setPopulation function is the target result object. The second argument is the parameter values to be input. Now, the summary function will provide bias in parameter estimates and standard errors. This procedure can also be implemented on the result object from the third analysis model:
+The figure below shows the screen provided by the **summary** function from **Output1**:
+
+![Example 15 summary 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary1.png)
+
+The first argument of the setPopulation function is the target result object. The second argument is the parameter values to be input. Now, the summary function will provide bias in parameter estimates and standard errors. 
+
+The result from the second method can be summarized:
+
+    summary(Output2)
+
+The figure below shows the screen provided by the **summary** function from **Output2**:
+
+![Example 15 summary 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary21.png)
+
+![Example 15 summary 22](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary22.png)
+
+This procedure from the first method can also be implemented on the result object from the third analysis model:
 
     param <- getPopulation(Output3)
     param <- extract(param, y=1:6, e=1:2)
     Output3 <- setPopulation(Output3, param)
+    summary(Output3)
+
+The figure below shows the screen provided by the **summary** function from **Output3**:
+
+![Example 15 summary 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary3.png)
 
 The same procedure cannot implement on the fourth analysis model because the analysis model is not nested in the data generation model (we have extra parameters in controlling the covariate in the factor level). We can input the appropriate parameter model instead: 
 
@@ -177,6 +202,13 @@ The same procedure cannot implement on the fourth analysis model because the ana
       
     Fac.Cov.Model.Full <- simSetSEM(LY=LY, PS=PS, BE=BE, TE=TE)
     Output4 <- setPopulation(Output4, Fac.Cov.Model.Full)
+    summary(Output4)
+
+The figure below shows the screen provided by the **summary** function from **Output4**:
+
+![Example 15 summary 4](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex15/ex15summary41.png)
+
+![Example 15 summary 42](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary42.png)
 
 We input the set of matrices object as the second argument. Then the appropriate population model is input into the result object.
 
@@ -184,7 +216,7 @@ We may use **getCutoff** and **plotCutoff** to find the fit indices cutoff.
 
 The figure below shows the graph provided by the **plotCutoff** function from **Output1**:
 
-![Example 15 SSD 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex10/ex15fit1.png)
+![Example 15 SSD 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15fit1.png)
 
 The figure below shows the graph provided by the **plotCutoff** function from **Output2**:
 
