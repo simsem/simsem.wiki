@@ -149,6 +149,8 @@ The figure below shows the graph provided by the **plotPower** function:
 
 The power can be plotted in a three-dimensional graph by specifying the **useContour** argument as **FALSE**:
 
+    plotPower(Output, powerParam=c("BE2_1", "BE3_1"), useContour=FALSE)
+
 The figure below shows the graph provided by the **plotPower** function by specifying **useContour** as **FALSE**:
 
 ![Example 18 plotpower2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18plotpower2.png)
