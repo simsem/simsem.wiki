@@ -25,7 +25,7 @@ The target variables used for the analysis are **x1** to **x9**. Thus, the model
 
     SimModel <- simModel(model, indLab=paste("x", 1:9, sep=""))
 
-The indLab argument is used to select a subset of variables for data analysis. The **paste("x", 1:9, sep=""))** is used to get a vector of **x1**, **x2**, **…**, **x9**. The model object will search for these variable names and select for data analysis. The order of the names must be the same as the order of indicators in the analysis model. The data is analyzed:
+The **indLab** argument is used to select a subset of variables for data analysis. The **paste("x", 1:9, sep=""))** is used to get a vector of **x1**, **x2**, **…**, **x9**. The model object will search for these variable names and select for data analysis. The order of the names must be the same as the order of indicators in the analysis model. The data is analyzed:
 
     out <- run(SimModel, HolzingerSwineford1939)
     summary(out)
