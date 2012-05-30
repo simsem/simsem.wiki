@@ -172,9 +172,11 @@ Users can round the number in the **summaryParam** function:
 Users may want to explicitly specify the error variances and the factor variances. This can be done by changing Lines 15-16 to:
 
     error.var <- rep(NA, 6)
-    VTD <- simVector(error.var, 0.51)
+    VTD <- simVector(error.var, 0.51)  
+      
     factor.var <- rep(1, 2)
-    VPH <- simVector(factor.var)
+    VPH <- simVector(factor.var)  
+      
     CFA.Model <- simSetCFA(LX = LX, RPH = RPH, RTD = RTD, VTD = VTD, VPH = VPH)
 
 where **VTD** (or **VTE**) is the vector of the error variance and **VPH** (or **VPS**) is the vector of the factor variance
@@ -184,9 +186,11 @@ where **VTD** (or **VTE**) is the vector of the error variance and **VPH** (or *
 Users may want to include the indicators intercepts or the factor intercepts (or means) by changing Lines 15-16 to
 
     intercept <- rep(NA, 6)
-    TX <- simVector(intercept, 0)
+    TX <- simVector(intercept, 0)  
+      
     factor.mean <- rep(0, 2)
-    KA <- simVector(factor.mean)
+    KA <- simVector(factor.mean)  
+      
     CFA.Model <- simSetCFA(LX = LX, RPH = RPH, RTD = RTD, TX = TX, KA = KA)
 
 where **TX** (or **TY**) is the vector of the indicator intercepts and **KA** (or **AL**) is the vector of the factor intercepts
@@ -196,7 +200,8 @@ where **TX** (or **TY**) is the vector of the indicator intercepts and **KA** (o
 _simsem_ can directly specify the indicator variances (instead of the error variances) by
 
     indicator.var <- rep(NA, 6)
-    VX <- simVector(indicator.var, 1)
+    VX <- simVector(indicator.var, 1)  
+      
     CFA.Model <- simSetCFA(LX = LX, RPH = RPH, RTD = RTD, VX = VX)
 
 where **VX** (or **VY**) is the vector of the indicator variances. You cannot specify the error variances of indicators and the overall indicators variances at the same time.
@@ -206,7 +211,8 @@ where **VX** (or **VY**) is the vector of the indicator variances. You cannot sp
 _simsem_ can directly specify indicator means (instead of measurement intercepts) by
 
     indicator.mean <- rep(NA, 6)
-    MX <- simVector(indicator.mean, 0)
+    MX <- simVector(indicator.mean, 0)  
+      
     CFA.Model <- simSetCFA(LX = LX, RPH = RPH, RTD = RTD, MX = MX)
 
 where **MX** (or **MY**) is the vector of indicator means. Users cannot specify indicator intercepts and the overall indicators means at the same time. 
