@@ -30,8 +30,8 @@ Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.
 
 ## Materials
 
-* [Simsem Vignette and Examples](http://dl.dropbox.com/u/15234014/simsem%20vignette.pdf)
-* [The simsem R documentaion](http://dl.dropbox.com/u/15234014/simsem-manual.pdf)
+* [Simsem Vignette and Examples](https://github.com/simsem/simsem/raw/master/simsem%20vignette.pdf)
+* [The simsem R documentaion](https://github.com/simsem/simsem/raw/master/simsem.Rcheck/simsem-manual.pdf)
 
 ## Presentations
 
