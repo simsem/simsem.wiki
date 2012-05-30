@@ -116,18 +116,24 @@ This program can analyze models with both X and Y sides at the same time. The sc
 
     path.GA <- matrix(0, 2, 2)
     path.GA[1, 1:2] <- NA
-    GA <- simMatrix(path.GA, "u35")
+    GA <- simMatrix(path.GA, "u35")  
+      
     path.BE <- matrix(0, 2, 2)
     path.BE[2, 1] <- NA
-    BE <- simMatrix(path.BE, "u57")
+    BE <- simMatrix(path.BE, "u57")  
+      
     exo.cor <- matrix(NA, 2, 2)
     diag(exo.cor) <- 1
-    RPH <- symMatrix(exo.cor, "n31")
-    RPS <- symMatrix(diag(2))
-    Path.Model <- simSetPath(RPS = RPS, BE = BE, RPH = RPH, GA = GA, exo=TRUE)
+    RPH <- symMatrix(exo.cor, "n31")  
+      
+    RPS <- symMatrix(diag(2))  
+      
+    Path.Model <- simSetPath(RPS = RPS, BE = BE, RPH = RPH, GA = GA, exo=TRUE)  
+      
     mis.path.GA <- matrix(0, 2, 2)
     mis.path.GA[2, 1:2] <- NA
-    mis.GA <- simMatrix(mis.path.GA, "u1")
+    mis.GA <- simMatrix(mis.path.GA, "u1")  
+      
     Path.Mis.Model <- simMisspecPath(GA = mis.GA, exo=TRUE)
 
 Similar to LISREL notation, we use **GA** for the effects from exogenous indicators to endogenous indicators, **RPH** for the correlations (instead of covariance) among exogenous indicators, **BE** for the directional effects among endogenous indicators, and **RPS** for the correlations among endogenous residuals.
