@@ -20,10 +20,13 @@ The parameter model is specified:
     loading[25:36, 3] <- NA
     loading[37:48, 4] <- NA
     LY <- simMatrix(loading, "u49")
+      
     faccor <- matrix(NA, 4, 4)
     diag(faccor) <- 1
     RPS <- symMatrix(faccor, "u16")
+      
     RTE <- symMatrix(diag(48))
+      
     CFA.model <- simSetCFA(LY=LY, RPS=RPS, RTE=RTE)
 
 The trivial model misspecification is specified:
@@ -31,6 +34,7 @@ The trivial model misspecification is specified:
     loading.mis <- matrix(NA, 48, 4)
     loading.mis[is.na(loading)] <- 0
     LY.mis <- simMatrix(loading.mis, "u2")
+      
     CFA.model.mis <- simMisspecCFA(LY=LY.mis)
 
 Next, we need to specify a missing object specifying the three-form design. We need to make a group of variables in Set X (variables without any missing values), Set 1, Set 2, and Set 3. Subjects with Form 1 will answer the variables in Set X, Set 1 and Set 2. Subjects with Form 2 will answer the variables in Set X, Set 1 and Set 3. Subjects with Form 3 will answer the variables in Set X, Set 2 and Set 3. After we specify the sets of variables, we group them together in a list and make a missing object:
@@ -55,7 +59,7 @@ The data, model, and result objects are made and investigated:
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 8 SSD](a)
+![Example 8 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex8/ex8fit.png)
 
 Again, the simulation could be slow because we use five copies of a dataset (multiple imputation) in each replication. 
 
