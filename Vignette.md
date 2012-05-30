@@ -19,7 +19,7 @@
 * [Example 17: Simulation with Varying Sample Size](https://github.com/simsem/simsem/wiki/Example-17:-Simulation-with-Varying-Sample-Size)
 * [Example 18: Simulation with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/wiki/Example-18:-Simulation-with-Varying-Sample-Size-and-Percent-Missing)
 * [Example 19: Simulation with Varying Sample Size and Parameters](https://github.com/simsem/simsem/wiki/Example-19:-Simulation-with-Varying-Sample-Size-and-Parameters)
-* [Summary of Model Specification]()
+* [Summary of Model Specification](https://github.com/simsem/simsem/wiki/Summary-of-Model-Specification)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 * [Distribution Objects](https://github.com/simsem/simsem/wiki/Distribution-Objects)
 * [Public Classes and Functions](https://github.com/simsem/simsem/wiki/Public-Classes-and-Functions)
