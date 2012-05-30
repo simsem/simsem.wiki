@@ -86,7 +86,15 @@ The result object can be specified:
 
     Output <- simResult(NULL, datTemplate, model, n=seq(50, 500, 5), pmMCAR=seq(0, 0.4, 0.1))
 	
-The **pmMCAR** argument is the values of percent completely missing at random. Notice that both sample size and percent completely missing at random are vectors. The total number of replications is the product of the length of both vectors. That is, the function will run the replications of all factorial combination of sample size and percent missing completely at random. 
+The **pmMCAR** argument is the values of percent completely missing at random. Notice that both sample size and percent completely missing at random are vectors. The total number of replications is the product of the length of both vectors. That is, the function will run the replications of all factorial combination of sample size and percent missing completely at random. The result object can be summarized:
+
+    summary(Output)
+
+The figure below shows the screen provided by the **summary** function:
+
+![Example 18 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18summary1.png)
+
+![Example 18 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18summary2.png)
 	
 The cutoffs given the value of sample size and percent completely missing at random can be plotted by the **plotCutoff** function:
 
