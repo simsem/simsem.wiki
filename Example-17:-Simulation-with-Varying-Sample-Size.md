@@ -30,6 +30,10 @@ Note that the specified sample size in the data object is arbitrary. When we bui
     Output <- simResult(NULL, SimData, SimModel, n=50:1000)
     summary(Output)
 
+The figure below shows the screen provided by the **summary** function:
+
+![Example 17 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex17/ex17summary.png)
+
 The first element, the number of replications, is specified as **NULL** because the number of replications will depend on the number of elements of the vectors given the n argument. The n argument is the varying sample size, which is specified as the sequence of 50 to 1000, increasing by 1. If you call the summary function from the Output object, you will find the note that the sample size is varying. Note that the resulting summary of fit indices cutoffs is based on each value of sample size.
 	
 We can plot the fit indices cutoff by the **plotCutoff** function as usual:
