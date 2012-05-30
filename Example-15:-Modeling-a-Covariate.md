@@ -206,7 +206,7 @@ The same procedure cannot implement on the fourth analysis model because the ana
 
 The figure below shows the screen provided by the **summary** function from **Output4**:
 
-![Example 15 summary 4](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex15/ex15summary41.png)
+![Example 15 summary 41](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary41.png)
 
 ![Example 15 summary 42](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary42.png)
 
