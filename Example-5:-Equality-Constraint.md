@@ -55,10 +55,12 @@ Now, all matrices are set up. The **simSetSEM** function will be used to create 
 
     loading.trivial <- matrix(NA, 8, 3)
     loading.trivial[is.na(loading)] <- 0
-    LY.trivial <- simMatrix(loading.trivial, "u2")
+    LY.trivial <- simMatrix(loading.trivial, "u2")  
+      
     error.cor.trivial <- matrix(NA, 8, 8)
     diag(error.cor.trivial) <- 1
-    RTE.trivial <- symMatrix(error.cor.trivial, "n1")
+    RTE.trivial <- symMatrix(error.cor.trivial, "n1")  
+      
     SEM.Mis.Model <- simMisspecSEM(LY = LY.trivial RTE = RTE.trivial)
 
 Now, we will create the equality constraint object to equate the two factor loadings. In a single group model as in this example, a matrix is needed for each equality constraint. The number of rows in this matrix is the number of constrained parameters in each equality constraint. The number of columns is two representing the row and the column of the target matrices. The row name represents the name of the target matrices. In this example, the equality constraint matrix should be
@@ -120,13 +122,16 @@ To make this change, Lines 44-48 can be changed:
 
     constraint1 <- matrix(1, 3, 2)
     constraint1[,1] <- 1:3
-    rownames(constraint1) <- rep("LY", 3)
+    rownames(constraint1) <- rep("LY", 3)  
+      
     constraint2 <- matrix(2, 3, 2)
     constraint2[,1] <- 4:6
-    rownames(constraint2) <- rep("LY", 3)
+    rownames(constraint2) <- rep("LY", 3)  
+      
     constraint3 <- matrix(3, 2, 2)
     constraint3[,1] <- 7:8
-    rownames(constraint3) <- rep("LY", 2)
+    rownames(constraint3) <- rep("LY", 2)  
+      
     equal.loading <- simEqualCon(constraint1, constraint2, constraint3, modelType="SEM")
 
 The first three arguments of the **simEqualCon** function is each equality constraint. The equality constraint object can be examined:
@@ -144,35 +149,50 @@ Users may wish to use both X and Y sides by changing Lines 9-48:
     loading.X <- matrix(0, 6, 2)
     loading.X[1:3, 1] <- NA
     loading.X[4:6, 2] <- NA
-    LX <- simMatrix(loading.X, 0.7)
+    LX <- simMatrix(loading.X, 0.7)  
+      
     loading.Y <- matrix(NA, 2, 1)
-    LY <- simMatrix(loading.Y, "u68")
-    RTD <- symMatrix(diag(6))
-    RTE <- symMatrix(diag(2))
+    LY <- simMatrix(loading.Y, "u68")  
+      
+    RTD <- symMatrix(diag(6))  
+      
+    RTE <- symMatrix(diag(2))  
+      
     factor.K.cor <- matrix(NA, 2, 2)
     diag(factor.K.cor) <- 1
-    RPH <- symMatrix(factor.K.cor, 0.5)
-    RPS <- symMatrix(as.matrix(1))
+    RPH <- symMatrix(factor.K.cor, 0.5)  
+      
+    RPS <- symMatrix(as.matrix(1))  
+      
     path.GA <- matrix(NA, 1, 2)
     path.GA.start <- matrix(c("n65", "u35"), ncol=2)
-    GA <- simMatrix(path.GA, path.GA.start)
-    BE <- simMatrix(as.matrix(0))
-    SEM.model <- simSetSEM(GA=GA, BE=BE, LX=LX, LY=LY, RPH=RPH, RPS=RPS, RTD=RTD, RTE=RTE, exo=TRUE)
+    GA <- simMatrix(path.GA, path.GA.start)  
+      
+    BE <- simMatrix(as.matrix(0))  
+      
+    SEM.model <- simSetSEM(GA=GA, BE=BE, LX=LX, LY=LY, RPH=RPH, RPS=RPS, RTD=RTD, RTE=RTE, exo=TRUE)  
+      
     loading.X.trivial <- matrix(NA, 6, 2)
     loading.X.trivial[is.na(loading.X)] <- 0
-    LX.trivial <- simMatrix(loading.X.trivial, "u2")
+    LX.trivial <- simMatrix(loading.X.trivial, "u2")  
+      
     error.cor.X.trivial <- matrix(NA, 6, 6)
     diag(error.cor.X.trivial) <- 1
-    RTD.trivial <- symMatrix(error.cor.X.trivial, "n1")
+    RTD.trivial <- symMatrix(error.cor.X.trivial, "n1")  
+      
     error.cor.Y.trivial <- matrix(NA, 2, 2)
     diag(error.cor.Y.trivial) <- 1
-    RTE.trivial <- symMatrix(error.cor.Y.trivial, "n1")
-    RTH.trivial <- simMatrix(matrix(NA, 6, 2), "n1")
-    SEM.Mis.Model <- simMisspecSEM(LX = LX.trivial, RTE = RTE.trivial, RTD = RTD.trivial, RTH = RTH.trivial, exo=TRUE)
+    RTE.trivial <- symMatrix(error.cor.Y.trivial, "n1")  
+      
+    RTH.trivial <- simMatrix(matrix(NA, 6, 2), "n1")  
+      
+    SEM.Mis.Model <- simMisspecSEM(LX = LX.trivial, RTE = RTE.trivial, RTD = RTD.trivial, RTH = RTH.trivial, exo=TRUE)  
+      
     constraint <- matrix(0, 2, 2)
     constraint[1,] <- c(1, 1)
     constraint[2,] <- c(2, 1)
-    rownames(constraint) <- rep("LY", 2)
+    rownames(constraint) <- rep("LY", 2)  
+      
     equal.loading <- simEqualCon(constraint, modelType="SEM.exo")
 
 **LX** is the factor loading matrix of the exogenous factors. **LY** is the factor loading matrix of the endogenous factors. **RTD** is the correlation matrix of the measurement errors among exogenous indicators. **RTE** is the correlation matrix of the measurement errors among endogenous indicators. **RTH** is the correlation matrix across the measurement errors of indicators in both exogenous side (representing rows) and endogenous side (representing columns). **RPH** is the correlation matrix among the exogenous factors. **PS** is correlation matrix among residuals of endogenous factors. **GA** is the regression coefficient matrix from exogenous factors to endogenous factors. **BE** is the regression coefficient matrix among endogenous factors. If there is only one element in a matrix (1 x 1 dimension), make sure to put the **as.matrix** function on that element so that the program recognizes the element as a matrix.
