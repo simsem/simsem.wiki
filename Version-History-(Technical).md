@@ -1,3 +1,10 @@
+## simsem, Version 0.2-2 06/05/12
+
+- Change the **simMissing** function and **SimMissing** class to save the additional arguments to be passed to _Amelia_ package.
+- Change the **runMI** function to take additional arguments to be passed to _Amelia_ package
+- Change the **simResult** function to create L'Ecuyer method of random number seed and pass to **runRep** function. Then, the **runRep** function will change the seed based on the L'Ecuyer random number.
+- (To be released) The functions in **bind.R** and **parTable.R** files will be used for the new design of _simsem_ 
+
 ## simsem, Version 0.2-1 05/28/12
 
 - Change the names of **getPower** and **plotPower** functions to **getPowerFit** and **plotPowerFit**
