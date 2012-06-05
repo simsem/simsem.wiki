@@ -1,3 +1,7 @@
+## simsem, Version 0.2-2 06/05/12
+
+This version is only available in KRAN. We implemented the L'Ecuyer (1999) of random number generation to make sure that the simulated datasets in each replication are completely nonoverlapping. We also change the simMissing function to take additional arguments to be passed to _Amelia_ for imputation. 
+
 ## simsem, Version 0.2-1 05/28/12
 
 This version is only available in KRAN. We added more functions used for the simulation with varying parameters (e.g., sample size or percent missing completely at random), such as finding fit indices cutoffs, getting power of each parameter estimate, finding the values of varying parameters (e.g., sample size) that provides a specified power, or plot the powers of each parameter against varying parameter. We also added the Example 17 to 19 that shows how _simsem_ deals with the simulation with varying parameters. 
