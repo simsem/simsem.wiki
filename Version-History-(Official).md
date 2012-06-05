@@ -1,6 +1,6 @@
 ## simsem, Version 0.2-2 06/05/12
 
-This version is only available in KRAN. We implemented the L'Ecuyer (1999) of random number generation to make sure that the simulated datasets in each replication are completely nonoverlapping. We also change the simMissing function to take additional arguments to be passed to _Amelia_ for imputation. 
+This version is only available in KRAN. We implemented the L'Ecuyer (1999) of random number generation to make sure that the simulated datasets in each replication are completely nonoverlapping. We also change the **simMissing** function to take additional arguments to be passed to _Amelia_ for imputation. 
 
 ## simsem, Version 0.2-1 05/28/12
 
