@@ -1,3 +1,10 @@
+## simsem, Version 0.2-3 06/06/12
+
+- Fix the **runRep** method to assign the random seed to the appropriate environment
+- Fix the **writeLavaanConstraint** function to account for mean constraints
+- Rewrite the **summary** method for the **SimResult** class by calling **summaryFit** function
+- Add the **summaryFit** function to directly provide the information about fit indices 
+
 ## simsem, Version 0.2-2 06/05/12
 
 - Change the **simMissing** function and **SimMissing** class to save the additional arguments to be passed to _Amelia_ package.
