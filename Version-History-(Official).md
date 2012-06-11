@@ -1,3 +1,7 @@
+## simsem, Version 0.2-4 06/11/12
+
+This version is only available in KRAN. This version allows users to find the statistical power in rejecting a misspecified model with varying parameters (such as varying sample size or percent missing). Please see the documentation of **getPowerFit** and **plotPowerFit** functions for further details. The **anova** function is also accounted for the varying parameters. This version also allows users to find the fit indices cutoffs in nested model comparison. For example, find the cutoff of the difference in CFI when trivial misspecification is added to the datasets created from the nested model (e.g., if CFI drops less than .004, retain the nested model). Please see the documentation of **getCutoffNested** and **plotCutoffNested** for further details. We also add **getPowerFitNested** and **plotPowerFitNested** functions to find the power in nested model comparison. All functions in nested model comparison are also accounted for the varying parameters.
+
 ## simsem, Version 0.2-3 06/06/12
 
 This version is only available in KRAN. We add the **summaryFit** function to directly obtain the fit indices information that is provided in the **summary** function. We also fix some minor bugs in the package. 
