@@ -1,3 +1,12 @@
+## simsem, Version 0.2-4 06/06/12
+
+- Add the **pMiss** slot in the **SimModelOut** class to save the percent missing of each variable
+- Change the **clean** function to extract multiple result objects by simultaneously convergent replications.
+- Change the output style of the **anova** method and adding the result when a varying parameter exists.
+- Improve the **getPowerFit** and **plotPowerFit** functions to account for a varying parameter.
+- Add the **getCutoffNested** and **plotCutoffNested** functions to find the cutoffs in nested model comparison
+- Add the **getPowerFitNested** and **plotPowerFitNested** functions to find the power in rejecting nested model when the nested model is not true.
+
 ## simsem, Version 0.2-3 06/06/12
 
 - Fix the **runRep** method to assign the random seed to the appropriate environment
