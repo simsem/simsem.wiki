@@ -77,19 +77,19 @@ The result object from the other model with trivial misspecification is created:
 
 Note that the same model object is used and we wish that the result of the analysis will provide a bad fit index. We expect the fit indices obtained from the data from the misspecified model indicate worse fit than the fit indices from the correct model with trivial misspecification. Then, as previous examples, we can find the fit indices cutoffs from the correct model:
 
-    cutoff <- getCutoff(Output.NULL, 0.05)
+    cutoff <- getCutoff(Output.NULL, alpha=0.05)
 
 Now, we save the cutoff in order to find power.
 
 We can find the proportion of samples from the other model that was rejected by the cutoffs by the **getPowerFit** function as
 
-    getPowerFit(Output.ALT, cutoff)
+    getPowerFit(Output.ALT, cutoff=cutoff)
 
-The first argument is the result object based on the alternative model or the model we wish to reject. The second argument is the cutoffs saved from the correct model.
+The first argument is the result object based on the alternative model or the model we wish to reject. The second argument, **cutoff**, is the cutoffs saved from the correct model.
 
 The cutoffs can be plot on a figure of overlapping histograms from the samples from both populations by the **plotPowerFit** function as
 
-    plotPowerFit(Output.ALT, Output.NULL, 0.05)
+    plotPowerFit(Output.ALT, Output.NULL, alpha=0.05)
 
 The figure below shows the graph provided by the **plotPower** function:
 
@@ -98,8 +98,8 @@ The figure below shows the graph provided by the **plotPower** function:
 The first argument is the alternative model or the model we wish to reject. The second argument is the null model or the correct model. The third argument is the alpha level. We may set a priori cutoffs, such as RMSEA < .05, CFI > .95, TLI > .95, and SRMR < .06, and use these cutoffs to find the power:
 
     cutoff2 <- c(RMSEA = 0.05, CFI = 0.95, TLI = 0.95, SRMR = 0.06)
-    getPowerFit(Output.ALT, cutoff2)
-    plotPowerFit(Output.ALT, cutoff2)
+    getPowerFit(Output.ALT, cutoff=cutoff2)
+    plotPowerFit(Output.ALT, cutoff=cutoff2)
 
 The figure below shows the graph provided by the **plotPower** function with **cutoff2**:
 
@@ -107,7 +107,7 @@ The figure below shows the graph provided by the **plotPower** function with **c
 
 The **plotPowerFit** function will plot all fit indices. If you wish to plot only some of fit indices, you can use a **usedFit** argument:
 
-    plotPowerFit(Output.ALT, cutoff2, usedFit=c("RMSEA", "CFI"))
+    plotPowerFit(Output.ALT, cutoff=cutoff2, usedFit=c("RMSEA", "CFI"))
 
 The figure below shows the graph provided by the **plotPower** function with specifying **usedFit**:
 
