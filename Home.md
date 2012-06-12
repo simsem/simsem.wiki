@@ -6,6 +6,12 @@ This R package has been developed for facilitating analysts to simulate and anal
 
 2. _Power analysis._ This package will help analysts find power of both parameter estimates and model evaluation. This package can find the power by accounting for missing data. The missing data imposed into the simulated data can be 1) missing completely at random, 2) missing at random, 3) missing not at random, and 4) planned missing data (_n_-form design or two-method design). The longitudinal perspective of missing data (i.e., attrition) can be modeled. The sample size and percent missing can be varied continuously and the power plot given values of sample size or percent missing can be built.
 
+## Announcement
+
+### [June 11, 2012] Latest Update: simsem, Version 0.2-4 
+
+This version is only available in KRAN. This version allows users to find the statistical power in rejecting a misspecified model with varying parameters (such as varying sample size or percent missing). Please see the documentation of getPowerFit and plotPowerFit functions for further details. The anova function is also accounted for the varying parameters. This version also allows users to find the fit indices cutoffs in nested model comparison. For example, find the cutoff of the difference in CFI when trivial misspecification is added to the datasets created from the nested model (e.g., if CFI drops less than .004, retain the nested model). Please see the documentation of getCutoffNested and plotCutoffNested for further details. We also add getPowerFitNested and plotPowerFitNested functions to find the power in nested model comparison. All functions in nested model comparison are also accounted for the varying parameters.
+
 ## Developers
 [Sunthud Pornprasertmanit](http://people.ku.edu/~s044p855/)
 
