@@ -71,11 +71,24 @@ We can find the proportion of samples from the alternative model that was reject
 
     getPowerFit(Output.ALT, nullObject=Output.NULL, alpha=0.05, nVal=250)
 
-The first argument is the result object based on the alternative model or the model we wish to reject. The **nullObject** argument is the result object based on the null model or the correct model. The **alpha** argument is the alpha level. The **nVal** argument is the value of sample size that we wish to find the power.
+The first argument is the result object based on the alternative model or the model we wish to reject. The **nullObject** argument is the result object based on the null model or the correct model. The **alpha** argument is the alpha level. The **nVal** argument is the value of sample size that we wish to find the power. This basic idea behind this function is to find the fit indices cutoffs for all values of sample size, create a variable to indicate whether each replication is significant (based on a fit index cutoff for each sample size), and use logistic regression to predict the proportion of significance (power) given a specific sample size.
 
 The figure below shows the graph provided by the **getPowerFit** function:
 
 ![Example 20 Power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20getPower1.png)
+
+If the fit indices cutoffs are known, we can find the power by
+
+    getPowerFit(Output.ALT, cutoff=cutoff, nVal=250, condCutoff=TRUE)
+
+The **cutoff** argument is the vector of fit indices cutoffs. The **condCutoff** means whether the given cutoffs are sample size specific. The given cutoffs are calculated above based on a specific sample size so **condCutoff=TRUE**. When **condCutoff=TRUE**, the power is estimated by the quantile regression.
+
+The figure below shows the graph provided by the **getPowerFit** function when the cutoffs are specified:
+
+XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+
+![Example 20 Power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20getPower1.png)
+
 
 The cutoffs can be plot on a figure of overlapping histograms from the samples from both populations by the **plotPowerFit** function as
 
