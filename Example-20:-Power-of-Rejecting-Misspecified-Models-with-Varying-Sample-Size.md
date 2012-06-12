@@ -6,7 +6,7 @@ All previous examples have shown how to find a cutoff in order to discriminate b
 In this example, the correct population is the one-factor model with six indicators. All factor loadings are 0.7. All error variances are calculated so that all indicator variances are 1. The trivial misspecification of the correct model includes all possible small error correlations. The other population model is a two-factor model with three indicators each. The factor correlation of the other model ranges from 0.7 to 0.8 in a uniform distribution. We assume that the two factors are not correlated enough to be considered as one factor, thus the model is misspecified and we wish to reject the null hypothesis of good model fit . Thus, we hope that a high proportion of the replications from the two-factor model are rejected (high power). 
 
 
-![Example 6 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20model.png)
+![Example 20 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20model.png)
 
 # Syntax
 
