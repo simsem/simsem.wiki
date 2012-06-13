@@ -1,4 +1,13 @@
-## simsem, Version 0.2-4 06/06/12
+## simsem, Version 0.2-5 06/13/12
+
+- Make the **getPowerFit** and **plotPowerFit** function to be much quicker
+- The _xval_ argument in the getCondQtile can be specified as _"all"_ in order to find the conditional quantiles of all independent variables values.
+- Fix the bug in the **summaryFit** function
+- Fix the bug in the **runRep** and **simResult** when a list of **data.frame** is passed in the _objData_ argument.
+- Provide an error message when a result object has no converged replication. 
+- Add two examples about power in rejecting misspecified models
+
+## simsem, Version 0.2-4 06/11/12
 
 - Add the **pMiss** slot in the **SimModelOut** class to save the percent missing of each variable
 - Change the **clean** function to extract multiple result objects by simultaneously convergent replications.
