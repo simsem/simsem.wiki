@@ -51,7 +51,7 @@ The data objects with trivial misspecification are specified:
 	
 The model object used to fit the datasets created from both data objects is specified:
 
-SimModel <- simModel(CFA.Model.NULL)
+    SimModel <- simModel(CFA.Model.NULL)
 
 The result object with varying sample size is specified:
 
@@ -81,44 +81,50 @@ If the fit indices cutoffs are known, we can find the power by
 
     getPowerFit(Output.ALT, cutoff=cutoff, nVal=250, condCutoff=TRUE)
 
-The **cutoff** argument is the vector of fit indices cutoffs. The **condCutoff** means whether the given cutoffs are sample size specific. The given cutoffs are calculated above based on a specific sample size so **condCutoff=TRUE**. When **condCutoff=TRUE**, the power is estimated by the quantile regression.
+The **cutoff** argument is the vector of fit indices cutoffs. The **condCutoff** means whether the given cutoffs are sample size specific, which is **TRUE** by default. The given cutoffs are calculated above based on a specific sample size so **condCutoff=TRUE**. When **condCutoff=TRUE**, the power is estimated by the quantile regression that finds the quantile rank in a given sample size that provides a given cutoff.
 
 The figure below shows the graph provided by the **getPowerFit** function when the cutoffs are specified:
 
-XXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXXX
+![Example 20 Power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20getPower12.png)
 
-![Example 20 Power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20getPower1.png)
-
-
-The cutoffs can be plot on a figure of overlapping histograms from the samples from both populations by the **plotPowerFit** function as
+The power can be plotted against the sample size, which is the only varying parameter:
 
     plotPowerFit(Output.ALT, Output.NULL, alpha=0.05)
 
+The resulting plot is a logistic curve predicting the significance result by the varying parameter, sample size, given the alpha level is .05. 
+
 The figure below shows the graph provided by the **plotPower** function:
 
-![Example 6 Power](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex6/ex6power1.png)
+![Example 20 Power Plot 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20power1.png)
 
-The first argument is the alternative model or the model we wish to reject. The second argument is the null model or the correct model. The third argument is the alpha level. We may set a priori cutoffs, such as RMSEA < .05, CFI > .95, TLI > .95, and SRMR < .06, and use these cutoffs to find the power:
+Users may plot overlapping scatterplots to investigate the actual distributions of fit indices in both models given sample size values by specifying **logistic** argument as **FALSE** in the **plotPowerFit** function.
+
+    plotPowerFit(Output.ALT, Output.NULL, alpha=0.05, logistic=FALSE)
+
+The figure below shows the graph provided by the **plotPower** function when **logistic=FALSE**:
+
+![Example 20 Power Plot 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20power2.png)
+
+We may set a priori cutoffs, such as RMSEA < .05, CFI > .95, TLI > .95, and SRMR < .06, and use these cutoffs to find the power:
 
     cutoff2 <- c(RMSEA = 0.05, CFI = 0.95, TLI = 0.95, SRMR = 0.06)
-    getPowerFit(Output.ALT, cutoff=cutoff2)
+    getPowerFit(Output.ALT, cutoff=cutoff2, nVal=250, condCutoff=FALSE)
+
+The figure below shows the graph provided by the **getPowerFit** function when the a priori cutoffs are specified:
+
+![Example 20 Power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20getPower2.png)
+
+The power using a priori cutoffs can be plotted:
+
     plotPowerFit(Output.ALT, cutoff=cutoff2)
+    plotPowerFit(Output.ALT, cutoff=cutoff2, logistic=FALSE)
 
-The figure below shows the graph provided by the **plotPower** function with **cutoff2**:
+The figure below shows the logistic plot provided by the **plotPower** function with **cutoff2**:
 
-![Example 6 Power Cutoff2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex6/ex6power2.png)
+![Example 20 Power Plot 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20power3.png)
 
-The **plotPowerFit** function will plot all fit indices. If you wish to plot only some of fit indices, you can use a **usedFit** argument:
+The figure below shows the overlapping scatterplots provided by the **plotPower** function with **cutoff2**:
 
-    plotPowerFit(Output.ALT, cutoff=cutoff2, usedFit=c("RMSEA", "CFI"))
+![Example 20 Power Plot 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20power4.png)
 
-The figure below shows the graph provided by the **plotPower** function with specifying **usedFit**:
-
-![Example 6 Power Cutoff2 usedFit](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex6/ex6power2usedFit.png)
-
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex6/ex6.R) is the summary of the whole script in this example.
-
-# Function Review
-
-* **getPowerFit** Get the power given cutoffs
-* **plotPowerFit** Visualize the power of rejection in sampling distribution
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex20/ex20.R) is the summary of the whole script in this example.
