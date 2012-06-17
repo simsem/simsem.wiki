@@ -1,3 +1,18 @@
+## simsem, Version 0.2-6 06/16/12
+
+- Make the **anova** method comparing **SimModelOut** to report difference in AIC and BIC.
+- Add the **pValueNested** to provide the _p_-value for nested model comparison using Monte Carlo approach
+- Add the **runFitParam** method to create **SimResultParam** directly from the data analysis
+- Add the **summaryMisspec** function to report the misspecification containing in the parameter result object
+- Fix the **summary** and **summaryFit** method for a bug in printing fit indices cutoffs
+- Make the **simResultParam** function to be less time-consuming
+- Fix the bug in **getCondQtile** function when multiple values of _xval_ is passed
+- Fix a bug in **cov2corMod** when sometimes it reads the target matrix as a vector
+- Make **getPowerFitNested** function to be much quicker
+- Add **getCutoffNonNested**, **plotCutoffNonNested**, **getPowerFitNonNested**, and **plotPowerFitNonNested** for non-nested model comparison. The varying parameter feature are not implemented in these functions yet.
+- Add **pValueNonNested** and **logLikFit** for non-nested model comparison based on two analysis results
+- Fix the bug involving **all.equal** functions that does not provide a FALSE value
+
 ## simsem, Version 0.2-5 06/13/12
 
 - Make the **getPowerFit** and **plotPowerFit** function to be much quicker
