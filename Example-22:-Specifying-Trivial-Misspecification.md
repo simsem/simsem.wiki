@@ -1,16 +1,34 @@
 # Model Description
 
-Description
+This example shows how to use the program to put different types of trivial misspecification. In almost all previous examples, the specified trivial misspecification settings are _random_ (e.g., all cross loadings are uniformly distributed from -0.2 to 0.2). Three other methods of misspecification are introduced in this example: _fixed_, _maximal_, and _ranged_ methods. 
+
+Like the [Example 13](https://github.com/simsem/simsem/wiki/Example-13:-Analyzing-Real-Data-and-Monte-Carlo-Approach-for-Model-Fit-Evaluation), the Monte Carlo approach in model fit evaluation will be used. The target dataset is the the Holzinger and Swineford (1939) data that have three factors with three indicators each. The data will be analyzed by confirmatory factor analysis with three factors with three indicators each. The resulting standardized parameter estimates will be used for data generation. 
 
 ![Example 22 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22model.png)
 
+Before doing the Monte Carlo simulation for model fit evaluation, different methods for imposing trivial misspecification can be used. We will implement the different examples using different methods for imposing trivial misspecification here. The first example is to not put any trivial misspecification. The second and third examples are to put a fixed method of misspecification. The fixed method is to find an exemplar of maximally acceptable misspecifications (e.g., a misspecified cross loading of size .3). In the second example, the cross loadings from Factor 2 to Indicator 1 and Factor 3 to Indicator 4 with the magnitude of 0.3 are imposed on top of the estimated standardized parameters.
+
 ![Example 22 Misspecification 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22misspec1.png)
+
+In the third example, the cross loadings from Factor 1 to Indicator 6 and Factor 2 to Indicator 9 with the magnitude of 0.3 are imposed on top of the estimated standardized parameters.
 
 ![Example 22 Misspecification 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22misspec2.png)
 
+The fourth and the fifth examples shows how to impose the trivial misspecification by the random method. The random method treats a model misspecification as random and it has a distribution. Thus, the random method can account for a wide range of possible misspecified models. The fourth example is to make all cross-loadings as uniform distribution from -0.3 to 0.3. The fifth example is to make all cross-loadings as normal distribution with the mean of 0 and the standard deviation of 0.15. See the figures below of all possible cross-loadings (red lines).
+
 ![Example 22 Misspecification 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22misspec3.png)
 
+The sixth example shows how to impose the trivial misspecification by the maximal method. The maximal method also accommodates the fact that there could be a range of trivial misspecifications. However, instead of using a random value within the range, the maximal method selects the misspecification that provides maximum misfit and uses it to define the population. In the sixth example, several sets of different cross-loadings are drawn from uniform distribution from -0.3 to 0.3. Then, the set providing the largest population misfit (quantified by RMSEA) is picked and impose on the real parameters. 
+
+The seventh example shows how to impose the trivial misspecification by the ranged method. The ranged method will keep drawing a set of trivial misspecification and pick one that has a desired population misfit (e.g., RMSEA ranges from .02 to .05). The seventh example draws different sets of cross-loadings from uniform distribution from -0.3 to 0.3 and pick the set of cross-loadings that has population RMSEA between .02 and .05.
+
+From these different trivial misspecification, we will find the _p_ value whether the obtained fit indices from the real data are in the ranged of simulated sampling distributions using different methods of trivial misspecification. We will also show the power of the Monte Carlo method in rejecting minimally unacceptable misfit. In this severely misspecified model, we will add three cross-loadings (i.e., Factor 1 to Indicator 4, Factor 2 to Indicator 7, and Factor 3 to Indicator 1; See Figure below) having uniform distribution from 0.6 to 0.9. Again, we will draw multiple sets of severely cross-loadings and pick the set providing the minimum misfit. We will be referred this method as the _minimal_ method.
+
+![Example 22 Misspecification 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22misspec4.png)
+
 # Syntax
+
+Similar to the [Example 13](https://github.com/simsem/simsem/wiki/Example-13:-Analyzing-Real-Data-and-Monte-Carlo-Approach-for-Model-Fit-Evaluation), the target dataset can be analyzed:
 
     loading <- matrix(0, 9, 3)
     loading[1:3, 1] <- NA
@@ -24,6 +42,8 @@ Description
 The figure below shows the graph provided by the **summary** function: 
 
 ![Example 22 summaryOut](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22summaryOut.png)
+
+The data and the model objects can also be used to build a simulation study based on the parameter estimates obtained from the output by the **runFit** function. If trivial misspecification is not specified, the simulation can be obtained:
       
     simOut1 <- runFit(model=analyzeModel, data=HolzingerSwineford1939, nRep=1000)
     getCutoff(simOut1, alpha=0.05)
@@ -37,6 +57,8 @@ The figure below shows the graph provided by the **pValue** function when there 
 
 ![Example 22 pvalue 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22pvalue1.png)
 
+In the second example, the trivial misspecification is specified as fixed. The cross loadings from Factor 2 to Indicator 1 and Factor 3 to Indicator 4 with the magnitude of 0.3 are specified as trivial misspecification and are added to the **runFit** function:
+
     loadingMis2 <- matrix(0, 9, 3)
     loadingMis2[1,2] <- NA
     loadingMis2[4,3] <- NA
@@ -46,6 +68,8 @@ The figure below shows the graph provided by the **pValue** function when there 
     getCutoff(simOut2, alpha=0.05)
     pValue(out, simOut2)
 
+Note that in the **simMisspecCFA** function, the **misBeforeFill** argument is used to specify whether adding model misspecification before calculating and filling the error variance (and other parameters that have not specified). In this case, the misspecification is added after the error variances are calculated.
+
 The figure below shows the graph provided by the **getCutoff** function with the fixed misspecification:
 
 ![Example 22 cutoff 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22cutoff2.png)
@@ -53,6 +77,8 @@ The figure below shows the graph provided by the **getCutoff** function with the
 The figure below shows the graph provided by the **pValue** function with the fixed misspecification:
 
 ![Example 22 pvalue 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22pvalue2.png)
+
+In the third example, the trivial misspecification is specified as fixed. The cross loadings from Factor 1 to Indicator 6 and Factor 2 to Indicator 9 with the magnitude of 0.3 are specified as trivial misspecification and are added to the **runFit** function:
 
     loadingMis3 <- matrix(0, 9, 3)
     loadingMis3[6,1] <- NA
@@ -70,6 +96,8 @@ The figure below shows the graph provided by the **getCutoff** function with the
 The figure below shows the graph provided by the **pValue** function with the second fixed misspecification:
 
 ![Example 22 pvalue 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22pvalue3.png)
+
+In the fourth example, the trivial misspecification is specified as random. All possible cross loadings are specified as uniform distribution from -0.3 to 0.3 and are added to the **runFit** function:
 
     u3 <- simUnif(-0.3, 0.3)
     loadingMis4 <- matrix(0, 9, 3)
@@ -90,6 +118,8 @@ The figure below shows the graph provided by the **pValue** function with the ra
 
 ![Example 22 pvalue 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22pvalue4.png)
 
+In the fifth example, the trivial misspecification is specified as random. All possible cross loadings are specified as normal distribution with the mean of 0 and the standard deviation of 0.15 and are added to the **runFit** function:
+
     n3 <- simNorm(0, 0.15)
     loadingMis5 <- matrix(0, 9, 3)
     loadingMis5[4:9, 1] <- NA
@@ -109,6 +139,8 @@ The figure below shows the graph provided by the **pValue** function with the se
 
 ![Example 22 pvalue 5](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22pvalue5.png)
 
+In the sixth example, the trivial misspecification is specified as maximal. Several sets of different cross-loadings are drawn from uniform distribution from -0.3 to 0.3. Then, the set providing the largest population misfit (quantified by RMSEA) is picked and impose on the real parameters. The maximal method of trivial misspecification can be specified:
+
     u3 <- simUnif(-0.3, 0.3)
     loadingMis6 <- matrix(0, 9, 3)
     loadingMis6[4:9, 1] <- NA
@@ -119,6 +151,8 @@ The figure below shows the graph provided by the **pValue** function with the se
     simOut6 <- runFit(model=analyzeModel, data=HolzingerSwineford1939, nRep=1000, misspec=misspec6) 
     getCutoff(simOut6, alpha=0.05)
     pValue(out, simOut6)
+
+In the **simMisspecCFA**, the **optMisfit** is specified as "max" to find the set of parameters with the _maximum_ trivial misspecification. The **numIter** is the number of draws used to find the maximum misfit.
 
 The figure below shows the graph provided by the **getCutoff** function with the maximal misspecification:
 
