@@ -152,7 +152,7 @@ In the sixth example, the trivial misspecification is specified as maximal. Seve
     getCutoff(simOut6, alpha=0.05)
     pValue(out, simOut6)
 
-In the **simMisspecCFA**, the **optMisfit** is specified as "max" to find the set of parameters with the _maximum_ trivial misspecification. The **numIter** is the number of draws used to find the maximum misfit.
+In the **simMisspecCFA** function, the **optMisfit** is specified as "max" to find the set of parameters with the _maximum_ trivial misspecification. The **numIter** is the number of draws used to find the maximum misfit.
 
 The figure below shows the graph provided by the **getCutoff** function with the maximal misspecification:
 
@@ -161,6 +161,8 @@ The figure below shows the graph provided by the **getCutoff** function with the
 The figure below shows the graph provided by the **pValue** function with the maximal misspecification:
 
 ![Example 22 pvalue 6](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22pvalue6.png)
+
+In the seventh example, the trivial misspecification is specified as ranged. Several sets of different cross-loadings are drawn from uniform distribution from -0.3 to 0.3. Then, the set providing the population misfit (quantified by RMSEA) between 0.2 and 0.5 is picked and impose on the real parameters. The ranged method of trivial misspecification can be specified:
 
     u1 <- simUnif(-0.1, 0.1)
     loadingMis7 <- matrix(0, 9, 3)
@@ -173,6 +175,8 @@ The figure below shows the graph provided by the **pValue** function with the ma
     getCutoff(simOut7, alpha=0.05)
     pValue(out, simOut7)
 
+In the **simMisspecCFA** function, the **misfitBound** is specified as a vector of the minimum and maximum values of the population misfit to be retained. 
+
 The figure below shows the graph provided by the **getCutoff** function with the specified range of misspecification:
 
 ![Example 22 cutoff 7](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22cutoff7.png)
@@ -180,6 +184,8 @@ The figure below shows the graph provided by the **getCutoff** function with the
 The figure below shows the graph provided by the **pValue** function with the specified range of misspecification:
 
 ![Example 22 pvalue 7](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22pvalue7.png)
+
+From above, we can calculate the _p_ value based on different specification of trivial misspecification. Currently, we will find the power of each method of trivial misspecification. First, the alternative model with severe misspecification is created by the minimal method. That is, three cross-loadings (Factor 1 to Indicator 4, Factor 2 to Indicator 7, and Factor 3 to Indicator 1) are uniformly distributed from 0.6 and 0.9. Next, those cross-loadings are drawn multiple times and the set that provides the minimal population misfit is picked. The minimally severe misspecification can be specified:
 
     u69 <- simUnif(0.6, 0.9)
     loadingMisAlt <- matrix(0, 9, 3)
@@ -189,6 +195,9 @@ The figure below shows the graph provided by the **pValue** function with the sp
     LYMisAlt <- simMatrix(loadingMisAlt, "u69")
     misspecAlt <- simMisspecCFA(LY=LYMisAlt, optMisfit="min", numIter=100, misBeforeFill=FALSE)
     simOutAlt <- runFit(model=analyzeModel, data=HolzingerSwineford1939, nRep=1000, misspec=misspecAlt) 
+
+In the **simMisspecCFA** function, the **optMisfit** argument is specified as "min" in order to pick the minimum value of population misfit. The **numIter** is the number of draws used to find the maximum misfit. The power of rejecting the minimally severe misspecified model can be calculated by the **getPowerFit** function:
+
     getPowerFit(simOutAlt, nullObject=simOut1) 
     getPowerFit(simOutAlt, nullObject=simOut2) 
     getPowerFit(simOutAlt, nullObject=simOut3) 
@@ -196,6 +205,8 @@ The figure below shows the graph provided by the **pValue** function with the sp
     getPowerFit(simOutAlt, nullObject=simOut5) 
     getPowerFit(simOutAlt, nullObject=simOut6) 
     getPowerFit(simOutAlt, nullObject=simOut7) 
+
+The first argument is the simulation from the severely misspecified model (alternative model) and the second argument is the simulation from the no or trivially misspecified model (null model).
 
 The figure below shows the graph provided by the **getPowerFit** function when the null model has no misspecification: 
 
@@ -225,6 +236,8 @@ The figure below shows the graph provided by the **getPowerFit** function when t
 
 ![Example 22 getPower 7](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22power7.png)
 
+We can investigate the actual trivial misspecification values (e.g., the actual values of cross loadings imposed) by drawing the population values only (not generate data and not analyze data). The function used to create the population values are **runFitParam**. The result object is called parameter result object:
+
     param1 <- runFitParam(analyzeModel, data=HolzingerSwineford1939)
     param2 <- runFitParam(analyzeModel, data=HolzingerSwineford1939, misspec=misspec2)
     param3 <- runFitParam(analyzeModel, data=HolzingerSwineford1939, misspec=misspec3)
@@ -236,6 +249,8 @@ The figure below shows the graph provided by the **getPowerFit** function when t
 
     summary(param4)
 
+The first argument is the model object to analyze the data. The **data** argument is the real data used to be analyzed. The **misspec** argument is the (trivial) misspecification adding on the real parameter.
+
 The figure below shows the graph provided by the **summary** function on the parameter result object: 
 
 ![Example 22 summaryParam 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22summaryParam1.png)
@@ -244,13 +259,26 @@ The figure below shows the graph provided by the **summary** function on the par
 
 ![Example 22 summaryParam 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22summaryParam3.png)
  
+We can use **summaryParam**, **summaryMisspec**, and **summaryFit** to extract the information about real parameter, misspecified parameter, and fit indices:
+
     summaryParam(param4)
     summaryMisspec(param4)
     summaryFit(param4)
+
+We can also use **plotMisfit** function to investigate the relationship between the value of misspecification (e.g., cross loadings) with the population fit index:
+
     plotMisfit(param4, misParam="LY9_1")
+
+The first argument is the parameter result object. The second argument is the target misspecified parameter.
 
 The figure below shows the graph provided by the **plotMisfit** function:
 
 ![Example 22 plot misfit](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex22/ex22plotMisfit1.png)
 
 [Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex22/ex22.R) is the summary of the whole script in this example.
+
+# Function Review
+
+* **runFitParam** Find the real and misspecified parameter values as well as population fit indices using multiple replications
+* **summaryMisspec** Summarize misspecified parameters
+* **plotMisfit** Plot the misspecified parameters against the population fit indices
