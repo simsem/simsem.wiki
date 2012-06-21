@@ -21,6 +21,8 @@
 * [Example 19: Simulation with Varying Sample Size and Parameters](https://github.com/simsem/simsem/wiki/Example-19:-Simulation-with-Varying-Sample-Size-and-Parameters)
 * [Example 20: Power of Rejecting Misspecified Models with Varying Sample Size](https://github.com/simsem/simsem/wiki/Example-20:-Power-of-Rejecting-Misspecified-Models-with-Varying-Sample-Size)
 * [Example 21: Power of Rejecting Misspecified Models with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/wiki/Example-21:-Power-of-Rejecting-Misspecified-Models-with-Varying-Sample-Size-and-Percent-Missing)
+* [Example 22: Specifying Trivial Misspecification](https://github.com/simsem/simsem/wiki/Example-22:-Specifying-Trivial-Misspecification)
+* [Example 23: Nested Model Comparison](https://github.com/simsem/simsem/wiki/Example-23:-Nested-Model-Comparison)
 * [Summary of Model Specification](https://github.com/simsem/simsem/wiki/Summary-of-Model-Specification)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 * [Distribution Objects](https://github.com/simsem/simsem/wiki/Distribution-Objects)
