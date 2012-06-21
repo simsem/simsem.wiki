@@ -151,19 +151,25 @@ The figure below shows the graph provided by the **getPowerFitNested** function 
 
 ![Example 23 get power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23getpower2.png)
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+We can plot the sampling distributions of the differences in fit indices when the datasets are from both the nested and the parent models by the **plotPowerFitNested** function:
 
     plotPowerFitNested(outDatParentModNested, outDatParentModParent, nullNested=outDatNestedModNested, nullParent=outDatNestedModParent)
+
+The first argument is the simulation fitting the nested model on the datasets from the parent model. The second argument is the simulation fitting the parent model on the datasets from the parent model. The **nullNested** argument is the simulation fitting the nested model on the datasets from the nested model. The **nullParent** argument is the simulation fitting the parent model on the datasets from the nested model. 
 
 The figure below shows the graph provided by the **plotPowerFitNested** function when the simulation results of the datasets from both parent and nested models are specified: 
 
 ![Example 23 plot power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23plotpower1.png)
+
+We can select only the plot of the difference in RMSEA in the **plotPowerFitNested** function:
 
     plotPowerFitNested(outDatParentModNested, outDatParentModParent, nullNested=outDatNestedModNested, nullParent=outDatNestedModParent, usedFit="RMSEA")
 
 The figure below shows the graph provided by the **plotPowerFitNested** function when the simulation results of the datasets from both parent and nested models are specified and the only RMSEA plot is selected: 
 
 ![Example 23 plot power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23plotpower2.png)
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
     cutoff2 <- c(Chi=3.84, CFI=-0.01)
     getPowerFitNested(outDatParentModNested, outDatParentModParent, cutoff=cutoff2)
