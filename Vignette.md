@@ -23,6 +23,7 @@
 * [Example 21: Power of Rejecting Misspecified Models with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/wiki/Example-21:-Power-of-Rejecting-Misspecified-Models-with-Varying-Sample-Size-and-Percent-Missing)
 * [Example 22: Specifying Trivial Misspecification](https://github.com/simsem/simsem/wiki/Example-22:-Specifying-Trivial-Misspecification)
 * [Example 23: Nested Model Comparison](https://github.com/simsem/simsem/wiki/Example-23:-Nested-Model-Comparison)
+* [Example 24: Nested Model Comparison with Varying Sample Size](https://github.com/simsem/simsem/wiki/Example-24:-Nested-Model-Comparison-with-Varying-Sample-Size)
 * [Summary of Model Specification](https://github.com/simsem/simsem/wiki/Summary-of-Model-Specification)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 * [Distribution Objects](https://github.com/simsem/simsem/wiki/Distribution-Objects)
