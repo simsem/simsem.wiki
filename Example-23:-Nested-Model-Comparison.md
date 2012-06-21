@@ -88,47 +88,70 @@ The result objects fitting the nested and parent models onto the datasets create
     outDatNestedModNested <- simResult(1000, datNested, modNested)
     outDatNestedModParent <- simResult(1000, datNested, modParent)
 
-For a regular nested model comparison, 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+For nested model comparison, we would like to compare the simulation results from the same sets of datasets using two nested models. If the datasets are created from the nested model, the fit indices results from using the nested and parent models should not be high. On the other hand, if the datasets are created from the parent model, the fit indices results from the nested model should be worse than the fit indices results from the parent model. Currently, we have the simulation results fitting two nested models on the datasets from the nested model. We can find the average difference in fit indices, as well as the proportion of replications that provides significant chi-square difference test (power), by the **anova** function:
 
     anova(outDatNestedModNested, outDatNestedModParent)
+
+The first argument is the output using the nested model and the second argument is the output using the parent model. Because the data object is from the nested model, the power should be low.
 
 The figure below shows the graph provided by the **anova** function when datasets are from the nested model: 
 
 ![Example 23 anova null](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23anovanull.png)
 
+To find the cutoff of the difference in fit indices using the Monte Carlo approach, the **getCutoffNested** function can be used:
+
     cutoff <- getCutoffNested(outDatNestedModNested, outDatNestedModParent)
+
+This first argument is the simulation result using the nested model and the second argument is the simulation result using the parent model. The data object used in these two result objects must be the same in order to create the same datasets, which will be analyzed different model objects. In the function, the fit indices from the nested model will be subtracted by the fit indices from the parent model. Then, the cutoffs based on a priori alpha level are provided from the sampling distribution of the difference between fit indices from the nested and parent models.
 
 The figure below shows the graph provided by the **getCutoffNested** function: 
 
 ![Example 23 get cutoff](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23cutoff.png)
 
+The sampling distribution of the difference between fit indices from the nested and parent models can be plotted by the **plotCutoffNested** function:
+
     plotCutoffNested(outDatNestedModNested, outDatNestedModParent, alpha=0.05)
+
+This first argument is the simulation result using the nested model and the second argument is the simulation result using the parent model. The **alpha** argument is the a priori alpha level. Again, the data object used in these two result objects must be the same.
 
 The figure below shows the graph provided by the **plotCutoffNested** function: 
 
 ![Example 23 fit](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23fit.png)
 
+The previous two result objects used the data object from the nested model, which provides the sampling distribution of the difference in fit indices if the nested model is true. Alternatively, we can find the sampling distribution of the difference in fit indices if the nested model is false (the parent model is true). The data object from the parent model is used instead: 
+
     outDatParentModNested <- simResult(1000, datParent, modNested)
     outDatParentModParent <- simResult(1000, datParent, modParent)
 
+We can also use the **anova** function to compare two simulation results of fitting nested and parent models on the datasets from the parent model: 
+
     anova(outDatParentModNested, outDatParentModParent)
+
+Because the data object is from the parent model, the power should be high.
 
 The figure below shows the graph provided by the **anova** function when datasets are from the parent model: 
 
 ![Example 23 anova null](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23anovaalt.png)
 
+We can also find the statistical power of the Monte Carlo approach for the nested model comparison. That is, we will investigate the proportion of the replications from the simulation with datasets from parent models indicating worse fit than the derived cutoffs from the Monte Carlo approach. We can use the **getPowerFitNested** function to find the power: 
+
     getPowerFitNested(outDatParentModNested, outDatParentModParent, nullNested=outDatNestedModNested, nullParent=outDatNestedModParent)
+
+The first argument is the simulation fitting the nested model on the datasets from the parent model. The second argument is the simulation fitting the parent model on the datasets from the parent model. The **nullNested** argument is the simulation fitting the nested model on the datasets from the nested model. The **nullParent** argument is the simulation fitting the parent model on the datasets from the nested model. 
 
 The figure below shows the graph provided by the **getPowerFitNested** function when datasets from the nested model are specified: 
 
 ![Example 23 get power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23getpower1.png)
+
+Instead of providing the simulation results using the datasets from the nested model, we can specify a vector of the fit indices cutoff to find the statistical power by the **getPowerFitNested** function:
 
     getPowerFitNested(outDatParentModNested, outDatParentModParent, cutoff=cutoff)
 
 The figure below shows the graph provided by the **getPowerFitNested** function when the derived cutoffs are specified: 
 
 ![Example 23 get power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23getpower2.png)
+
+%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
 
     plotPowerFitNested(outDatParentModNested, outDatParentModParent, nullNested=outDatNestedModNested, nullParent=outDatNestedModParent)
 
