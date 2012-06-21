@@ -169,7 +169,7 @@ The figure below shows the graph provided by the **plotPowerFitNested** function
 
 ![Example 23 plot power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23plotpower2.png)
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+We can also use our theoretical cutoffs as the cutoff to retain or reject the nested model. For example, when the chi-square value is greater than 3.84 (chi-square cutoff when df = 1 and alpha = .05) or the difference in CFI is greater than 0.1, the nested model will be rejected. This cutoff can be used to find the power in the **getPowerFitNested** function:
 
     cutoff2 <- c(Chi=3.84, CFI=-0.01)
     getPowerFitNested(outDatParentModNested, outDatParentModParent, cutoff=cutoff2)
@@ -178,11 +178,15 @@ The figure below shows the graph provided by the **getPowerFitNested** function 
 
 ![Example 23 get power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23getpower3.png)
 
+The cutoff can be imposed in the sampling distribution of the difference in fit indices to visualize the power by the **plotPowerFitNested** function:
+
     plotPowerFitNested(outDatParentModNested, outDatParentModParent, cutoff=cutoff2)
 
 The figure below shows the graph provided by the **plotPowerFitNested** function when the a priori cutoff is specified: 
 
 ![Example 23 plot power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23plotpower3.png)
+
+The cutoff can be imposed in the sampling distributions of the differences in fit indices of the datasets from both nested and parent models to visualize the power and type I error by the **plotPowerFitNested** function:
 
     plotPowerFitNested(outDatParentModNested, outDatParentModParent, nullNested=outDatNestedModNested, nullParent=outDatNestedModParent, cutoff=cutoff2)
 
