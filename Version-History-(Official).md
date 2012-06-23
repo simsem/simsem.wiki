@@ -1,3 +1,7 @@
+## simsem, Version 0.2-7 06/22/12
+
+This version is only available in KRAN. We have fixed some minor bugs in the program. We also add three new examples about nested model comparison.
+
 ## simsem, Version 0.2-6 06/17/12
 
 This version is only available in KRAN. This version allows users to compare nested or nonnested models using the Monte Carlo approach (see the **pValueNested** and **pValueNonNested** functions), as well as comparing nonnested model based on likelihood-ratio test (see the **likRatioFit** function). The functions to find and plot the fit indices cutoff and power in nonnested model comparison are also available (see the **getCutoffNonNested**, **plotCutoffNonNested**, **getPowerFitNonNested**, and **plotPowerFitNonNested** functions). The varying parameter feature (e.g., continuous sample size) for the nonnested model comparison, however, is not ready yet. We also fixed some minor bugs we found in the program and change the output styles of some functions.  
