@@ -1,3 +1,8 @@
+## simsem, Version 0.2-7 06/17/12
+
+- Fix bugs in the **cov2corMod**, **writeLavaanCode**, **runLavaan**, and **likRatioFit**
+- Add three new examples on nested model comparison
+
 ## simsem, Version 0.2-6 06/17/12
 
 - Make the **anova** method comparing **SimModelOut** to report difference in AIC and BIC.
