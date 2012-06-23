@@ -54,13 +54,17 @@ The result objects fitting the nested and parent models onto the datasets create
     outDatNestedModNested <- simResult(NULL, datNested, modNested, n=50:500, pmMCAR=seq(0, 0.3, 0.1))
     outDatNestedModParent <- simResult(NULL, datNested, modParent, n=50:500, pmMCAR=seq(0, 0.3, 0.1))
 
-%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%%
+We can find the average difference in fit indices, as well as the proportion of replications that provides significant chi-square difference test (power), by the **anova** function:
       
     anova(outDatNestedModNested, outDatNestedModParent)
+
+Notice that the results contain the information of the power of using chi-square difference test in multiple combinations of sample size and percent missing. Because both result objects are based on the datasets from the nested model, the power should be low.
 
 The figure below shows the graph provided by the **anova** function when datasets are from the nested model (Note that the first 25 rows in the **varyParam** elements are shown): 
 
 ![Example 25 anova null](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex25/ex25anovanull.png)
+
+To find the cutoff of the difference in fit indices using the Monte Carlo approach given a combination of sample size, **nVal**, and percent missing completely at random, **pmMCARval**, the **getCutoffNested** function can be used:
 
     cutoff <- getCutoffNested(outDatNestedModNested, outDatNestedModParent, nVal=250, pmMCARval=0.2)
 
@@ -68,20 +72,30 @@ The figure below shows the graph provided by the **getCutoffNested** function:
 
 ![Example 25 get cutoff](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex25/ex25cutoff.png)
 
+The sampling distribution of the difference between fit indices from the nested and parent models given each value of sample size can be plotted by the **plotCutoffNested** function:
+
     plotCutoffNested(outDatNestedModNested, outDatNestedModParent, alpha=0.05)
 
 The figure below shows the graph provided by the **plotCutoffNested** function: 
 
 ![Example 25 fit](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex25/ex25fit.png)
 
+We can find the sampling distribution of the difference in fit indices if the nested model is false (the parent model is true) by specifying the data object from the parent model: 
+
     outDatParentModNested <- simResult(NULL, datParent, modNested, n=50:500, pmMCAR=seq(0, 0.3, 0.1))
     outDatParentModParent <- simResult(NULL, datParent, modParent, n=50:500, pmMCAR=seq(0, 0.3, 0.1))
+
+We can also use the **anova** function to compare two simulation results of fitting nested and parent models on the datasets from the parent model: 
       
     anova(outDatParentModNested, outDatParentModParent)
+
+The output will provide the power of using chi-square difference test in multiple combinations of sample size and percent missing. Because both result objects are based on the datasets from the parent model, the power should be high.
 
 The figure below shows the graph provided by the **anova** function when datasets are from the parent model: 
 
 ![Example 25 anova alt](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex25/ex25anovaalt.png)
+
+We can also find the statistical power of the Monte Carlo approach for the nested model comparison given a combination of sample size and percent missing by the **getPowerFitNested** function: 
 
     getPowerFitNested(outDatParentModNested, outDatParentModParent, nullNested=outDatNestedModNested, nullParent=outDatNestedModParent, nVal=250, pmMCARval=0.2)
 
@@ -89,11 +103,15 @@ The figure below shows the graph provided by the **getPowerFitNested** function 
 
 ![Example 25 get power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex25/ex25getpower1.png)
 
+We can also find the statistical power of the Monte Carlo approach for the nested model comparison given a priori cutoffs in the **getPowerFitNested** function: 
+
     getPowerFitNested(outDatParentModNested, outDatParentModParent, cutoff=cutoff, nVal=250, pmMCARval=0.2)
 
 The figure below shows the graph provided by the **getPowerFitNested** function when the derived cutoffs are specified: 
 
 ![Example 25 get power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex25/ex25getpower2.png)
+
+We can plot the statistical power given different values of sample size and percent missing by logistic curves in contour plot using the **plotPowerFitNested** function:
 
     plotPowerFitNested(outDatParentModNested, outDatParentModParent, nullNested=outDatNestedModNested, nullParent=outDatNestedModParent)
 
@@ -101,11 +119,15 @@ The figure below shows the graph provided by the **plotPowerFitNested** function
 
 ![Example 25 plot power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex25/ex25plotpower1.png)
 
+We can select only the logistic plot of the difference in RMSEA in the **plotPowerFitNested** function:
+
     plotPowerFitNested(outDatParentModNested, outDatParentModParent, nullNested=outDatNestedModNested, nullParent=outDatNestedModParent, usedFit="RMSEA")
 
 The figure below shows the graph provided by the **plotPowerFitNested** function when the simulation results of the datasets from both parent and nested models are specified and the only RMSEA plot is selected: 
 
 ![Example 25 plot power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex25/ex25plotpower2.png)
+
+We can make a perspective plot to visualize the logistic curve by specifying the **useContour** argument as **FALSE** in the **plotPowerFitNested** function:
 
     plotPowerFitNested(outDatParentModNested, outDatParentModParent, nullNested=outDatNestedModNested, nullParent=outDatNestedModParent, useContour=FALSE)
 
@@ -113,18 +135,26 @@ The figure below shows the perspective plots provided by the **plotPowerFitNeste
 
 ![Example 25 plot power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex25/ex25plotpower3.png)
 
+We can also use our theoretical cutoffs as the cutoff to retain or reject the nested model. For example, when the chi-square value is greater than 3.84 (chi-square cutoff when df = 1 and alpha = .05) or the difference in CFI is greater than 0.1, the nested model will be rejected. This cutoff can be used to find the power in a specific combination of sample size and percent missing by the **getPowerFitNested** function:
+
     cutoff2 <- c(Chi=3.84, CFI=-0.01)
     getPowerFitNested(outDatParentModNested, outDatParentModParent, cutoff=cutoff2, nVal=250, pmMCARval=0.2, condCutoff=FALSE)
+
+The **condCutoff** is specified as **FALSE** because the input cutoffs are applicable on any values of sample size and percent missing.
 
 The figure below shows the graph provided by the **getPowerFitNested** function when the a priori cutoffs are specified: 
 
 ![Example 25 get power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex25/ex25getpower3.png)
+
+The cutoff can be used to find the statistical power given each combination of sample size and percent missing and plot a logistic curve by the **plotPowerFitNested** function:
 
     plotPowerFitNested(outDatParentModNested, outDatParentModParent, cutoff=cutoff2)
 
 The figure below shows the logistic contour plots provided by the **plotPowerFitNested** function when the a priori cutoff is specified: 
 
 ![Example 25 plot power 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex25/ex25plotpower4.png)
+
+We can use the perspective plot to visualize the logistic curve:
 
     plotPowerFitNested(outDatParentModNested, outDatParentModParent, cutoff=cutoff2, useContour=FALSE)
 
