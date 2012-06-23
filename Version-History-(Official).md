@@ -1,6 +1,6 @@
 ## simsem, Version 0.2-7 06/22/12
 
-This version is only available in KRAN. We have fixed some minor bugs in the program. We also add three new examples about nested model comparison.
+This version is only available in KRAN. We have fixed some minor bugs in the program. We also add four new examples about how to specify trivial misspecification (Example 22) and nested model comparison (Example 23, 24, and 25).
 
 ## simsem, Version 0.2-6 06/17/12
 
