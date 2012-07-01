@@ -45,11 +45,15 @@ Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.
 
 ## Presentations
 
+Pornprasertmanit, S., Wu, W., & Little, T. D. (October, 2012). _Taking into account sampling variability of model selection indices: A parametric bootstrap approach._ Proposal submitted for the Tenth Annual Society of Multivariate Experimental Psychology Graduate Student Pre-conference, Vancouver, Canada. [Abstract] (https://github.com/simsem/simsem/raw/master/Conference%20presentations/Nonnested%20model%20comparison%20abstract%20for%20SMEP%20with%20authors%20name.pdf), [Example Code] (https://github.com/simsem/simsem/blob/master/Conference%20presentations/SMEPexample.R).
+
+Pornprasertmanit, S., Wu, W., & Little, T. D. (July, 2012). _Using a parametric bootstrap approach for nested model comparisons in structural equation modeling._ Presentation at the International Meeting of the Psychometric Society, Lincoln, NE. [Presentation] (), [Abstract] (), [Example Code] ().
+
 Schoemann, A. M., Pornprasertmanit, S., & Miller, P. (July, 2012). _simsem: SIMulated Structural Equation Modeling in R._ Presentation at the International Meeting of the Psychometric Society, Lincoln, NE.
 
 Schoemann, A. M., Little, T. D., Rhemtulla, M., & Pornprasertmanit, S. (May, 2012). _From discrete conditions to continuous factors: Rethinking methodological simulations._ Presentation at the Modern Modeling Methods (M3) Conference, Storrs, CT. [Presentation] (https://github.com/simsem/simsem/blob/master/Conference%20presentations/M3.2012.simulation.talk.pdf?raw=true), [Example Code] (https://github.com/simsem/simsem/blob/master/M3.examples.R).
 
-<p class="hang">Pornprasertmanit, S., Wu, W., & Little, T. D. (May, 2012). _Monte Carlo Approach to Model Fit Evaluation in Structural Equation Modeling: How to Specify Trivial Misspecification._ Presentation given at the American Psychological Society Annual Convention, Chicago, IL. [Presentation] (http://dl.dropbox.com/u/51983777/Publication/APS%20Paper%20final.pdf"), [Example Code](https://github.com/simsem/simsem/blob/master/Conference%20presentations/APS%20misfit%20example.R).
+Pornprasertmanit, S., Wu, W., & Little, T. D. (May, 2012). _Monte Carlo Approach to Model Fit Evaluation in Structural Equation Modeling: How to Specify Trivial Misspecification._ Presentation given at the American Psychological Society Annual Convention, Chicago, IL. [Presentation] (http://dl.dropbox.com/u/51983777/Publication/APS%20Paper%20final.pdf"), [Example Code](https://github.com/simsem/simsem/blob/master/Conference%20presentations/APS%20misfit%20example.R).
 
 Schoemann, A. M., & Pornprasertmanit, S. (February, 2012). _simsem: An R package for the future generation of SEM._ Presentation given at the first CRMDA workgroup symposium series in the Center of Research Methods and Data Analysis, University of Kansas. [Presentation](http://dl.dropbox.com/u/15234014/simsem%20pro%20sem%20120304.pdf), [Example Code](http://dl.dropbox.com/u/15234014/simsem%20pro%20sem%20120304.R).
 
