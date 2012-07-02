@@ -47,7 +47,7 @@ Please report any bugs or give me any suggestions by [email](mailto:psunthud@ku.
 
 Pornprasertmanit, S., Wu, W., & Little, T. D. (October, 2012). _Taking into account sampling variability of model selection indices: A parametric bootstrap approach._ Proposal submitted for the Tenth Annual Society of Multivariate Experimental Psychology Graduate Student Pre-conference, Vancouver, Canada. [Abstract] (https://github.com/simsem/simsem/raw/master/Conference%20presentations/Nonnested%20model%20comparison%20abstract%20for%20SMEP%20with%20authors%20name.pdf), [Example Code] (https://github.com/simsem/simsem/blob/master/Conference%20presentations/SMEPexample.R).
 
-Pornprasertmanit, S., Wu, W., & Little, T. D. (July, 2012). _Using a parametric bootstrap approach for nested model comparisons in structural equation modeling._ Presentation at the International Meeting of the Psychometric Society, Lincoln, NE. [Presentation] (), [Abstract] (), [Example Code] ().
+Pornprasertmanit, S., Wu, W., & Little, T. D. (July, 2012). _Using a parametric bootstrap approach for nested model comparisons in structural equation modeling._ Presentation at the International Meeting of the Psychometric Society, Lincoln, NE. [Presentation] (https://github.com/simsem/simsem/raw/master/Conference%20presentations/IMPS%20nested%20model%20comparison.pdf), [Abstract] (), [Example Code] (https://github.com/simsem/simsem/blob/master/Conference%20presentations/IMPSexample.R).
 
 Schoemann, A. M., Pornprasertmanit, S., & Miller, P. (July, 2012). _simsem: SIMulated Structural Equation Modeling in R._ Presentation at the International Meeting of the Psychometric Society, Lincoln, NE.
 
