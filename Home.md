@@ -49,7 +49,7 @@ Pornprasertmanit, S., Wu, W., & Little, T. D. (October, 2012). _Taking into acco
 
 Pornprasertmanit, S., Wu, W., & Little, T. D. (July, 2012). _Using a parametric bootstrap approach for nested model comparisons in structural equation modeling._ Presentation at the International Meeting of the Psychometric Society, Lincoln, NE. [Presentation] (https://github.com/simsem/simsem/raw/master/Conference%20presentations/IMPS%20nested%20model%20comparison.pdf), [Example Code] (https://github.com/simsem/simsem/blob/master/Conference%20presentations/IMPS%20nested%20model%20comparison%20example.R).
 
-Schoemann, A. M., Pornprasertmanit, S., & Miller, P. (July, 2012). _simsem: SIMulated Structural Equation Modeling in R._ Presentation at the International Meeting of the Psychometric Society, Lincoln, NE.
+Schoemann, A. M., Pornprasertmanit, S., & Miller, P. (July, 2012). _simsem: SIMulated Structural Equation Modeling in R._ Presentation at the International Meeting of the Psychometric Society, Lincoln, NE. [Presentation] (https://github.com/simsem/simsem/blob/master/Conference%20presentations/IMPS_simsem.pdf?raw=true),  [Example Code] (https://github.com/simsem/simsem/blob/master/Conference%20presentations/IMPS_simsem.R).
 
 Schoemann, A. M., Little, T. D., Rhemtulla, M., & Pornprasertmanit, S. (May, 2012). _From discrete conditions to continuous factors: Rethinking methodological simulations._ Presentation at the Modern Modeling Methods (M3) Conference, Storrs, CT. [Presentation] (https://github.com/simsem/simsem/blob/master/Conference%20presentations/M3.2012.simulation.talk.pdf?raw=true), [Example Code] (https://github.com/simsem/simsem/blob/master/M3.examples.R).
 
