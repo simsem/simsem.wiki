@@ -1,6 +1,6 @@
 ## simsem, Version 0.2-8 07/06/12
 
-This version is available in both CRAN and KRAN. We have fixed some minor bugs in the program and move **indProd** and **residualCovariate** functions to the **semTools** package. Hopefully, this is the last version in the 0.2 family. Please look forward to see the huge update soon.
+This version is available in both CRAN and KRAN. We have fixed some minor bugs in the program and move **indProd** and **residualCovariate** functions to the **semTools** package. Hopefully, this is the last version in the 0.2 family. Please look forward to see the huge update soon. The simsem wiki page can also be accessed directly from http://www.simsem.org 
 
 ## simsem, Version 0.2-7 06/22/12
 
