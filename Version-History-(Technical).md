@@ -1,3 +1,8 @@
+## simsem, Version 0.2-8 07/16/12
+
+- Fix bugs in the **validatePath** function
+- Delete the **indProd** and **residualCovariate** functions from the package (move to the semTools package)
+
 ## simsem, Version 0.2-7 06/17/12
 
 - Fix bugs in the **cov2corMod**, **writeLavaanCode**, **runLavaan**, and **likRatioFit**
