@@ -1,4 +1,4 @@
-## simsem, Version 0.2-8 07/16/12
+## simsem, Version 0.2-8 07/06/12
 
 - Fix bugs in the **validatePath** function
 - Delete the **indProd** and **residualCovariate** functions from the package (move to the semTools package)
