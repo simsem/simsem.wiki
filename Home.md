@@ -10,7 +10,7 @@ This R package has been developed for facilitating analysts to simulate and anal
 
 ### [July 06, 2012] Latest Update: simsem, Version 0.2-8
 
-This version is available in both CRAN and KRAN. We have fixed some minor bugs in the program and move **indProd** and **residualCovariate** functions to the **semTools** package. Hopefully, this is the last version in the 0.2 family. Please look forward to see the huge update soon.
+This version is available in both CRAN and KRAN. We have fixed some minor bugs in the program and move **indProd** and **residualCovariate** functions to the **semTools** package. Hopefully, this is the last version in the 0.2 family. Please look forward to see the huge update soon. The simsem wiki page can also be accessed directly from http://www.simsem.org 
 
 ### [June 22, 2012] Latest Update: simsem, Version 0.2-7
 
