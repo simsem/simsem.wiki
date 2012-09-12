@@ -5,6 +5,7 @@
 * [Example 1: Getting Started](https://github.com/simsem/simsem/wiki/Example-1:-Getting-Started)
 * [Example 2: Covariance Matrix Specification](https://github.com/simsem/simsem/wiki/Example-2:-Covariance-Matrix-Specification)
 * [Example 3: Model Misspecification](https://github.com/simsem/simsem/wiki/Example-3:-Model-Misspecification)
+* [Example 4: Random Parameters](https://github.com/simsem/simsem/wiki/Example-4:-Random-Parameters)
 
 ## Version 0.2
 
