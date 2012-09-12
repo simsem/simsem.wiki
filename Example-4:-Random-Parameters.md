@@ -38,7 +38,7 @@ The matrix set of the path analysis model object can be specified by the **model
 
     Path.Model <- model(RPS = RPS, BE = BE, modelType="Path")
 
-where **PS** is the indicator correlation matrix and **BE** is the matrix of regression coefficients.
+where **PS** is the indicator correlation matrix and **BE** is the matrix of regression coefficients. The _modelType_ is "Path" to indicate that this model template is a-path analysis model.
 
 The **model.path** function can be used as a shortcut for building path-analysis model template:
 
