@@ -97,7 +97,7 @@ The first attribute is the number of replications. The second attribute is the s
 
 The figure below shows the output of the **summary** function:
 
-![Example 1 Result Object Summary]()
+![Example 1 Result Object Summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex1/ex1result.png)
 
 The summary on the screen has mainly three sections: the fit indices cutoffs based on each alpha level, the summary of parameter estimates and standard errors, and the correlation among fit indices. For the cutoffs, note that the larger the alpha level, the more lenient the cutoffs are. For the parameter estimates and the standard errors, there are seven columns provided:
 
@@ -118,7 +118,7 @@ If users want the fit indices cutoffs, the **summaryFit** function can be used:
 
 The figure below shows the output of the **summaryFit** function:
 
-![Example 1 Result Object Summary Parameter]()
+![Example 1 Result Object Summary Fit](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex1/ex1summaryFit.png)
 
 If users want the parameter estimates and the standard errors of all replications only, the **summaryParam** function can be used:
 
@@ -126,7 +126,7 @@ If users want the parameter estimates and the standard errors of all replication
 
 The figure below shows the output of the **summaryParam** function:
 
-![Example 1 Result Object Summary Parameter](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex1/ex1summaryparam.png)
+![Example 1 Result Object Summary Parameter](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex1/ex1summaryparam.png)
 
 The result object are ready for creating the sampling distribution of fit indices. You can find a fit indices cutoff based on the percentile point of the sampling distribution of fit indices. For example, we wish to find the 95th percentile (alpha level = .05). The **getCutoff** function can be used:
 
@@ -138,7 +138,7 @@ The first argument is the result object. The second argument is the alpha level.
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 1 SSD]()
+![Example 1 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex1/ex1fit.png)
 
 The result object is set in a specific seed number (i.e., 123321). Therefore, the result should be replicated. The seed number could be changed by adding the **seed** argument in the **sim** function:
 
@@ -228,7 +228,7 @@ In the **summaryParam** function, relative bias, standardized bias, and relative
 
 The figure below shows the output of the **summaryParam** function with more details:
 
-![Example 1 Result Object Summary Parameter Detail]()
+![Example 1 Result Object Summary Parameter Detail](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex1/ex1summaryparamdetail.png)
 
 Details of how they are calculated are available in help file of the **summaryParam** function:
 
