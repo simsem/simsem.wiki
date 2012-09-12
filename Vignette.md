@@ -1,10 +1,10 @@
 # Contents
 
-## Version 0.3
+## Version 0.3 or higher
 
 * [Example 1: Getting Started](https://github.com/simsem/simsem/wiki/Example-1:-Getting-Started)
 
-## Version 0.2.
+## Version 0.2
 
 * [Example 1: Getting Started](https://github.com/simsem/simsem/wiki/Example-1:-Getting-Started-%28Version-0.2%29)
 * [Example 2: Covariance Matrix Specification](https://github.com/simsem/simsem/wiki/Example-2:-Covariance-Matrix-Specification)
