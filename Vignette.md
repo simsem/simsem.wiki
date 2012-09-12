@@ -3,14 +3,15 @@
 ## Version 0.3 or higher
 
 * [Example 1: Getting Started](https://github.com/simsem/simsem/wiki/Example-1:-Getting-Started)
+* [Example 2: Covariance Matrix Specification](https://github.com/simsem/simsem/wiki/Example-2:-Covariance-Matrix-Specification)
 
 ## Version 0.2
 
 * [Example 1: Getting Started](https://github.com/simsem/simsem/wiki/Example-1:-Getting-Started-%28Version-0.2%29)
-* [Example 2: Covariance Matrix Specification](https://github.com/simsem/simsem/wiki/Example-2:-Covariance-Matrix-Specification)
-* [Example 3: Model Misspecification](https://github.com/simsem/simsem/wiki/Example-3:-Model-Misspecification)
-* [Example 4: Random Parameters](https://github.com/simsem/simsem/wiki/Example-4:-Random-Parameters)
-* [Example 5: Equality Constraint](https://github.com/simsem/simsem/wiki/Example-5:-Equality-Constraint)
+* [Example 2: Covariance Matrix Specification](https://github.com/simsem/simsem/wiki/Example-2:-Covariance-Matrix-Specification-%28Version-0.2%29)
+* [Example 3: Model Misspecification](https://github.com/simsem/simsem/wiki/Example-3:-Model-Misspecification-%28Version-0.2%29)
+* [Example 4: Random Parameters](https://github.com/simsem/simsem/wiki/Example-4:-Random-Parameters-%28Version-0.2%29)
+* [Example 5: Equality Constraint](https://github.com/simsem/simsem/wiki/Example-5:-Equality-Constraint-%28Version-0.2%29)
 * [Example 6: Power Analysis in Model Evaluation](https://github.com/simsem/simsem/wiki/Example-6:-Power-Analysis-in-Model-Evaluation)
 * [Example 7: Missing Data Handling](https://github.com/simsem/simsem/wiki/Example-7:-Missing-Data-Handling)
 * [Example 8: Planned Missing Design](https://github.com/simsem/simsem/wiki/Example-8:-Planned-Missing-Design)
