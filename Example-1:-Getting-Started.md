@@ -257,3 +257,4 @@ Most methods listed in the help file will be introduced in later examples. Curre
 * **getCutoff** Get the fit indices cutoff with a priori alpha level
 * **plotCutoff** Plot the sampling distribution of fit indices
 * **summaryShort** Provide a brief description of all objects in the _simsem_ package
+* **model.cfa** A shortcut for the **model** function where CFA is the type of model.
