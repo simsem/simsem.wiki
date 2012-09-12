@@ -1,6 +1,11 @@
 # Contents
 
+## The following pages have been edited for Version 0.3
+
 * [Example 1: Getting Started](https://github.com/simsem/simsem/wiki/Example-1:-Getting-Started)
+
+## The following pages have not been edited for Version 0.3 yet. They work with Version 0.2.
+
 * [Example 2: Covariance Matrix Specification](https://github.com/simsem/simsem/wiki/Example-2:-Covariance-Matrix-Specification)
 * [Example 3: Model Misspecification](https://github.com/simsem/simsem/wiki/Example-3:-Model-Misspecification)
 * [Example 4: Random Parameters](https://github.com/simsem/simsem/wiki/Example-4:-Random-Parameters)
@@ -31,4 +36,8 @@
 * [Public Classes and Functions](https://github.com/simsem/simsem/wiki/Public-Classes-and-Functions)
 * [Symbols of Vectors and Matrices](https://github.com/simsem/simsem/wiki/Symbols-of-Vectors-and-Matrices)
 * [Fit Indices Details](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Fit%20Indices%20Details.pdf)
+
+## Archive for Version 0.2
+
+* [Example 1: Getting Started](https://github.com/simsem/simsem/wiki/Example-1:-Getting-Started-%28Version-0.2%29)
 
