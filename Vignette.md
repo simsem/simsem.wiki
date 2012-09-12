@@ -6,6 +6,8 @@
 * [Example 2: Covariance Matrix Specification](https://github.com/simsem/simsem/wiki/Example-2:-Covariance-Matrix-Specification)
 * [Example 3: Model Misspecification](https://github.com/simsem/simsem/wiki/Example-3:-Model-Misspecification)
 * [Example 4: Random Parameters](https://github.com/simsem/simsem/wiki/Example-4:-Random-Parameters)
+* [Example 5: Equality Constraint](https://github.com/simsem/simsem/wiki/Example-5:-Equality-Constraint)
+* [Example 6: Multiple Groups](https://github.com/simsem/simsem/wiki/Example-6:-Multiple-Groups)
 
 ## Version 0.2
 
