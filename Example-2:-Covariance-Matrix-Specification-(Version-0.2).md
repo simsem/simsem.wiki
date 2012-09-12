@@ -4,7 +4,7 @@ This example is also a confirmatory factor analysis (CFA) model with three facto
 
 ![Example 2 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex2/ex2model.png)
 
-The fixed factor method of scale identification is used in this example such that the first loading of each factor is fixed as 1. All factor variances are free. 
+The manifest-variable method of scale identification is used in this example such that the first loading of each factor is fixed as 1. All factor variances are free. 
 
 # Syntax
 
