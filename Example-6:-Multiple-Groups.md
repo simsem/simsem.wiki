@@ -1,6 +1,7 @@
 
-
 # Factorial Noninvariance 
+
+![Example 6 model A](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex6/ex6modelA.png)
 
 ## Syntax 
 
@@ -45,6 +46,9 @@ The figure below shows the graph provided by the **plotCutoff** function:
 
 # Configural Invariance
 
+![Example 6 model B](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex6/ex6modelB.png)
+
+## Syntax 
 
     loading.b <- matrix(0, 6, 2)
     loading.b[1:3, 1] <- NA
@@ -78,6 +82,10 @@ The figure below shows the graph provided by the **plotCutoff** function:
 ![Example 6 SSD B](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex6/ex6fitB.png)
 
 # Weak Invariance
+
+![Example 6 model C](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex6/ex6modelC.png)
+
+## Syntax 
 
     loading.c <- matrix(0, 6, 2)
     loading.c[1:3, 1] <- c("load1", "load2", "load3")
@@ -115,6 +123,9 @@ The figure below shows the graph provided by the **plotCutoff** function:
 
 # Strong Invariance
 
+![Example 6 model D](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex6/ex6modelD.png)
+
+## Syntax 
 
     loading.d <- matrix(0, 6, 2)
     loading.d[1:3, 1] <- paste0("load", 1:3)
