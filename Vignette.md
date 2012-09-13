@@ -8,6 +8,7 @@
 * [Example 4: Random Parameters](https://github.com/simsem/simsem/wiki/Example-4:-Random-Parameters)
 * [Example 5: Equality Constraint](https://github.com/simsem/simsem/wiki/Example-5:-Equality-Constraint)
 * [Example 6: Multiple Groups](https://github.com/simsem/simsem/wiki/Example-6:-Multiple-Groups)
+* [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## simsemClassic or simsem version 0.2-*
 
