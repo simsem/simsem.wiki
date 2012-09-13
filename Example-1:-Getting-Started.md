@@ -111,7 +111,7 @@ The summary on the screen has mainly three sections: the fit indices cutoffs bas
 (relative bias = (population parameter - average parameter estimate)/ population parameter
 7. _Coverage_: Proportion replication with confidence intervals containing the population parameter values.
 
-Those values in columns 5-7 have different meanings when parameters are treated as random, which are shown in the [Example 4](https://github.com/simsem/simsem/wiki/Example-4:-Random-Parameters). Note that we use the _lavaan_-style parameter names: `=~` is loading, `~~` is covariance, `~` is regression, and `~1` is intercept. By default, the indicator names are _y1_, _y2_, ... and the factor names are _f1_, _f2_, ... . Please see the remark below for how to change the indicator and factor labels.
+Those values in columns 5-7 have different meanings when parameters are treated as random, which are shown in the [Example 4](https://github.com/simsem/simsem/wiki/Example-4:-Random-Parameters). Note that we use the _lavaan_-style parameter names: `=~` is loading, `~~` is covariance, `~` is regression, and `~1` is intercept. By default, the indicator names are _y1_, _y2_, ... and the factor names are _f1_, _f2_, ... . Please see the remark below for how to change the indicator and factor labels. The number preceding all parameter names are the group numbers.
 
 If users want the fit indices cutoffs, the **summaryFit** function can be used:
 
