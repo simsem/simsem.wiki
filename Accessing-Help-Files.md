@@ -8,14 +8,14 @@ Users can access help file in each function with:
 	
 Users can access help file in each class with:
 
-    class?SimMatrix
+    class?SimResult
 
 # Methods in each class
 	
 Users can access help file for a method that uses in multiple classes with:
 
-    method?run
+    method?getCutoff
 	
 To see  the help file of a method used in a specific class:
 
-    method?run("SimMatrix")
+    method?getCutoff("SimResult")
