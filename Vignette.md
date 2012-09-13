@@ -1,6 +1,6 @@
 # Contents
 
-## Version 0.3 or higher
+## simsem version 0.3 or higher
 
 * [Example 1: Getting Started](https://github.com/simsem/simsem/wiki/Example-1:-Getting-Started)
 * [Example 2: Covariance Matrix Specification](https://github.com/simsem/simsem/wiki/Example-2:-Covariance-Matrix-Specification)
@@ -9,7 +9,7 @@
 * [Example 5: Equality Constraint](https://github.com/simsem/simsem/wiki/Example-5:-Equality-Constraint)
 * [Example 6: Multiple Groups](https://github.com/simsem/simsem/wiki/Example-6:-Multiple-Groups)
 
-## Version 0.2
+## simsemClassic or simsem version 0.2-*
 
 * [Example 1: Getting Started](https://github.com/simsem/simsem/wiki/Example-1:-Getting-Started-%28Version-0.2%29)
 * [Example 2: Covariance Matrix Specification](https://github.com/simsem/simsem/wiki/Example-2:-Covariance-Matrix-Specification-%28Version-0.2%29)
