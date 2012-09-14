@@ -105,6 +105,15 @@ TBA
 
 TBA
 
+## Additional arguments in multiple imputation
+
+TBA
+
+
+## Additional arguments
+
+`chi` and `convergentCutoff`
+
 # Function Review
 
 * **miss** Create a missing object
