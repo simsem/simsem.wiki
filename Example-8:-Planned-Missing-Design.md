@@ -34,11 +34,11 @@ Next, we need to specify a missing object specifying the three-form design. We n
     itemGroups <- list(setx, set1, set2, set3)
     missModel <- miss(nforms=3, itemGroups=itemGroups, m=5)
 
-The **nforms** argument means the number of forms in the planned missing data design. The **itemGroups** argument means the list representing sets of variables. The number of sets must be greater than the number of forms by 1. Then, the **numImps** argument is the number of imputations. 
+The **nforms** argument means the number of forms in the planned missing data design. The **itemGroups** argument means the list representing sets of variables. The number of sets must be greater than the number of forms by 1. Then, the **m** argument is the number of imputations. 
 
 The data, model, and result objects are made and investigated:
 
-    Output <- sim(5, n=1000, CFA.model, miss=missModel)
+    Output <- sim(1000, n=1000, CFA.model, miss=missModel)
     getCutoff(Output, 0.05)
     plotCutoff(Output, 0.05)
     summary(Output)
@@ -55,8 +55,8 @@ Again, the simulation could be slow because we use five copies of a dataset (mul
 
 ## Two-Method Design
 
-Users may implement a two-method design. For example, Indicators 1 is an expensive measurement and users wish to measure it for only 50% of all subjects. The missing object in Line 33 can be changed to:
+Users may implement a two-method design. For example, Indicators 1 is an expensive measurement and users wish to measure it for only 50% of all subjects. The missing object in Line 26 can be changed to:
 
-    missModel <- miss(twoMethod=c(1, 0.5), numImps=5)
+    missModel <- miss(twoMethod=c(1, 0.5), m=5)
 
 where the **twoMethod** argument is the specification of the two-method design. It takes a vector with two arguments: the index of variable that researchers wish to impose missing values and the proportion of missing values.
