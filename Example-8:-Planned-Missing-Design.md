@@ -36,7 +36,7 @@ Next, we need to specify a missing object specifying the three-form design. We n
 
 The **nforms** argument means the number of forms in the planned missing data design. The **itemGroups** argument means the list representing sets of variables. The number of sets must be greater than the number of forms by 1. Then, the **m** argument is the number of imputations. 
 
-The data, model, and result objects are made and investigated:
+A Monte Carlo simulation can be run:
 
     Output <- sim(1000, n=1000, CFA.model, miss=missModel)
     getCutoff(Output, 0.05)
