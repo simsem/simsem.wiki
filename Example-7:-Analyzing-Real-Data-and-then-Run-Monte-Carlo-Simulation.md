@@ -27,52 +27,54 @@ The `loading` matrix shows which elements are freely estimated and which element
 
 `out` is a lavaan object. We need to translate the lavaan object to model template in this package. The **model.lavaan** is used as a translator:
 
-    datamodel <- model.lavaan(out, std=TRUE)
+    datamodel.nomis <- model.lavaan(out, std=TRUE)
 
+The first argument is the lavaan object. The **std** argument is set as TRUE to use standardized coefficients from the output as the data generation model. The standardized coefficients are used here for convenience in specifying the trivial misspecification (as shown later) because the cross loadings will be in standardized scale (note that some models are not standardized, e.g., growth curve model). A Monte Carlo simulation can be run by the **sim** function:
 
-The data and the model object can also be used to build a simulation study based on the parameter estimates obtained from the output. The default of this package is to use standardized parameter estimates so that the trivial model misspecification can be added in a meaningful way (note that some models are not standardized, e.g., growth curve model). The simulation study is specified by the **runFit** function:
+    output.nomis <- sim(1000, n=nrow(HolzingerSwineford1939), datamodel.nomis)
+    summary(output.nomis)
 
-    output <- sim(200, n=nrow(HolzingerSwineford1939), datamodel)
+Note that this result object does not contain any trivial misspecification. The fit index cutoff using the alpha level of .05 can be visualized by the **plotCutoff** function:
 
-The result of the **runFit** function is a result object. The fit index cutoff using the alpha level of .05 can be visualized by the **plotCutoff** function:
-
-    plotCutoff(output, 0.05)
+    plotCutoff(output.nomis, 0.05)
 
 The figure below shows the graph provided by the **plotCutoff** function without trivial misspecification:
 
-![Example 13 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex13/ex13fitnomisspec.png)
+![Example 7 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex7/ex7fitnomisspec.png)
 
 Because we have the analysis output from the real data, we can compare the fit indices obtained by the real data analysis and the fit indices from the simulation study by the **pValue** function:
 
-    pValue(out, output)
+    pValue(out, output.nomis)
 
 The figure below shows the screen provided by the **pValue** function without trivial misspecification:
 
-![Example 13 pValue](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex13/ex13pvaluenomisspec.png)
+![Example 7 pValue](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex7/ex7pvaluenomisspec.png)
 
-The first argument of the **pValue** function is the analysis output from the real data. The second argument is the result object from the simulation study. The **usedFit** argument can be used to select desired fit indices. The result provides two extra values: **andRule** and **orRule**. The **andRule** is based on the principle that the model is retained only when all fit indices provide good fit. The proportion is calculated from the number of replications that have all fit indices indicating a better model than the observed data. The proportion from the **andRule** is the most stringent rule in retaining a hypothesized model. The **orRule** is based on the principle that the model is retained only when at least one fit index provides good fit. The proportion is calculated from the number of replications that have at least one fit index indicating a better model than the observed data. The proportion from the **orRule** is the most lenient rule in retaining a hypothesized model. Both rules are based on only selected fit indices. The default uses seven fit indices: Chi-square, AIC, BIC, RMSEA, CFI, TLI, and SRMR.
+The first argument of the **pValue** function is the lavaan output from the real data. The second argument is the result object from the simulation study. The **usedFit** argument can be used to select desired fit indices. If _p_ < .05, the hypothesized model is rejected because the fit indices of the real data does not in the range of fit indices when the population model is true. The result provides two extra values: **andRule** and **orRule**. The **andRule** is based on the principle that the model is retained only when all fit indices provide good fit. The proportion is calculated from the number of replications that have all fit indices indicating a better model than the observed data. The proportion from the **andRule** is the most stringent rule in retaining a hypothesized model. The **orRule** is based on the principle that the model is retained only when at least one fit index provides good fit. The proportion is calculated from the number of replications that have at least one fit index indicating a better model than the observed data. The proportion from the **orRule** is the most lenient rule in retaining a hypothesized model. Both rules are based on only selected fit indices. The default uses seven fit indices: Chi-square, AIC, BIC, RMSEA, CFI, TLI, and SRMR.
 
-The previous code does not account for trivial model misspecification yet. The simulated data are generated from the observed results only. Trivial model misspecification can be added by creating the misspecification object first and putting the object in the **misspec** argument of the **runFit** function:
+The previous code does not account for trivial model misspecification yet. The simulated data are generated from the observed parameter estimates only. Trivial model misspecification can be added by adding trivial misspecification in the **model.lavaan** function:
 
-    u2 <- simUnif(-0.2, 0.2)
-    loading.mis <- matrix(NA, 9, 3)
+    loading.mis <- matrix("runif(1, -0.2, 0.2)", 9, 3)
     loading.mis[is.na(loading)] <- 0
-    LY.mis <- simMatrix(loading.mis, "u2")
-    misspec <- simMisspecCFA(LY=LY.mis)
-    output2 <- runFit(SimModel, HolzingerSwineford1939, 1000, misspec=misspec)
-    pValue(out, output2)
+    datamodel.mis <- model.lavaan(out, std=TRUE, LY=loading.mis)
+
+As shown above, the trivial misspecification in cross loadings are added into the model. A Monte Carlo simulation can be run. The fit indices can be plotted and the _p_ value can be investigated:
+
+    output.mis <- sim(1000, n=nrow(HolzingerSwineford1939), datamodel.mis)
+    plotCutoff(output.mis, 0.05)
+    pValue(out, output.mis)
 
 The figure below shows the graph provided by the **plotCutoff** function with trivial misspecification:
 
-![Example 13 SSD 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex13/ex13fit.png)
+![Example 7 SSD 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex7/ex7fit.png)
 
 The figure below shows the screen provided by the **pValue** function with trivial misspecification:
 
-![Example 13 pValue 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex13/ex13pvalue.png)
+![Example 7 pValue 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex7/ex7pvalue.png)
 
 From here, the **pValue** from the model with trivial misspecification will be larger than the model without trivial misspecification. Therefore, the chance to retain the hypothesized model is higher when accounting for trivial model misspecification.
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex13/ex13.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version03/ex7/ex7.R) is the summary of the whole script in this example.
 
 # Remarks
 
@@ -85,24 +87,30 @@ All parameters can be explicitly specified in the **simParamCFA** function by ch
     errorCov <- diag(NA, 9)
     intercept <- rep(NA, 9)
     facMean <- rep(0, 3)
-    model <- simParamCFA(LY=loading, PS=facCov, TE=errorCov, TY=intercept, AL=facMean)
+    cfamodel <- estmodel(LY=loading, PS=facCov, TE=errorCov, TY=intercept, AL=facMean, modelType="CFA")
 
 ## Use Unstandardized Parameters
 
-The simulated data can be generated by unstandardized parameters. The **usedStd** argument in the **runFit** function can be specified as **FALSE** to use standardized parameters for data generation. The Line 20 can be changed to :
+The simulated data can be generated by unstandardized parameters. The **std** argument in the **model.lavaan** function can be specified as **FALSE** to use unstandardized parameters for data generation. The Line 11 can be changed to:
 
-    output2 <- runFit(SimModel, HolzingerSwineford1939, 1000, misspec=misspec, usedStd=FALSE)
+    datamodel.nomis <- model.lavaan(out, std=FALSE)
 
-## Find the Help Page of the runFit Function
-
-Most of arguments in the **runFit** function are similar to the **simData** function or the **simResult** function. The help page can be found by:
-
-    method?runFit
-
-The useful arguments are **sequential** (for the sequential method for data generation) and **multicore** (for parallelization across processors).
+Line 18 can be changed similarly.
 
 ## Select Desired Fit Indices
 
-The **usedFit** argument in the **pValue** function can be specified so the function will find and calculate all p values based on only interested fit indices. For example, if we are interested in only RMSEA and CFI, Line 21 can be changed:
+The **usedFit** argument in the **pValue** function can be specified so the function will find and calculate all p values based on only interested fit indices. For example, if we are interested in only RMSEA and CFI, Line 14 can be changed:
 
-    pValue(out, output2, usedFit=c("RMSEA", "CFI"))
+    pValue(out, output.nomis, usedFit=c("RMSEA", "CFI"))
+
+Line 22 can be changed similarly.
+
+# Function Review
+
+* **estmodel** Create a model template for data analysis only
+* **estmodel.cfa** The shortcut for the **estmodel** function where CFA is the type of model.
+* **estmodel.path** The shortcut for the **estmodel** function where Path is the type of model.
+* **estmodel.sem** The shortcut for the **estmodel** function where SEM is the type of model.
+* **model.lavaan** Create a model template from the lavaan output
+* **pValue** Find the proportion of the fit indices values across replications that indicates equal or worse fit than the real-data fit indices.
+
