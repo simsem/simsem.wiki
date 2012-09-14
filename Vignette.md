@@ -9,6 +9,8 @@
 * [Example 5: Equality Constraint](https://github.com/simsem/simsem/wiki/Example-5:-Equality-Constraint)
 * [Example 6: Multiple Groups](https://github.com/simsem/simsem/wiki/Example-6:-Multiple-Groups)
 * [Example 7: Missing Data Handling](https://github.com/simsem/simsem/wiki/Example-7:-Missing-Data-Handling)
+* [Example 8: Planned Missing Design](https://github.com/simsem/simsem/wiki/Example-8:-Planned-Missing-Design)
+* [Example 9: Power Analysis in Model Evaluation](https://github.com/simsem/simsem/wiki/Example-6:-Power-Analysis-in-Model-Evaluation)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## simsemClassic or simsem version 0.2-*
