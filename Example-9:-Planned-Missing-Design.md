@@ -2,7 +2,7 @@
 
 This example will show how to implement a planned missing data. The model of this example is confirmatory factor analysis model with 4 factors and 12 indicators in each factor. We will make a three-form design such that the Indicators 1-3 in each factor are observed in all form, Indicators 4-6 are missing in Form 1, Indicators 7-9 are missing in Form 2, and Indicators 10-12 are missing in Form 3. The factor loading of all indicators are uniformly distributed from 0.4 to 0.9. The factor correlations are uniformly distributed from 0.1 to 0.6. The error variances are constrained such that the indicators variances will be equal to 1. The trivial model misspecification is specified in cross-loadings only, which is uniformly distributed from -0.2 to 0.2.
 
-![Example 8 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex8/ex8model.png)
+![Example 9 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex9/ex9model.png)
 
 # Syntax
 
@@ -45,11 +45,11 @@ A Monte Carlo simulation can be run:
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 8 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex8/ex8fit.png)
+![Example 9 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex9/ex9fit.png)
 
 Again, the simulation could be slow because we use five copies of a dataset (multiple imputation) in each replication. 
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version03/ex8/ex8.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version03/ex9/ex9.R) is the summary of the whole script in this example.
 
 # Remark
 
