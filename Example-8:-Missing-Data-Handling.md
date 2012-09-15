@@ -2,7 +2,7 @@
 
 This example will show how to impose missing values into datasets. The model of this example is the Multi-Trait, Multi-Method (MTMM) model. There are three traits in this model. Y1, Y4, and Y7 are measured by a common method. The model is shown below. The trivial model misspecification is specified in cross-loadings and error correlations. Note that the cross-loadings in the construct side are only specified because the cross-loadings in the method side do not make sense. We specify that the percentage of missing data will be approximately 20% in all variables.  
 
-![Example 7 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex7/ex7model.png)
+![Example 8 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex8/ex8model.png)
 
 # Syntax
 
@@ -30,7 +30,7 @@ For some users, typing values into a matrix might be easier. Users might conside
 	
 Then, users can edit each element of the loading matrix. The loading matrix should appear as:
 
-![Example 7 Data Entry](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex7/ex7dataeditor.png)
+![Example 8 Data Entry](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex8/ex8dataeditor.png)
 
 The syntax of the factor correlation matrix is:
 
@@ -58,7 +58,7 @@ Next, we need to specify a missing object. This object will indicate both the am
 
     miss.model <- miss(pmMCAR=0.2, ignoreCols="group", m=5)
 
-The **pmMCAR** argument indicates the proportion of values in each variable that will be missing completely at random. The **ignoreCols** argument is the column which missing values are not imposed. When the **analyze** or **sim** function is used, the grouping variable is automatically put in the ignored variable list. The **m** argument is the number of imputations run on each simulated data set, which implies using the multiple imputation method in missing data handling. If the **m** argument is not specified (or set to 0), the missing data handling method will be full information maximum likelihood.
+The **pmMCAR** argument indicates the proportion of values in each variable that will be missing completely at random. The **ignoreCols** argument is the column which missing values are not imposed. When the **analyze** or **sim** function is used, the grouping variable is automatically put in the ignored variable list. The **m** argument is the number of imputations run on each simulated data set, which implies using the multiple imputation method in missing data handling. If the **m** argument is not specified (or set to 0), the missing data handling method will be full information maximum likelihood. Note that users may check the **runMI** function in the [semTools](https://github.com/simsem/semTools/wiki) package to analyze data with missing values by multiple imputation.
 
 We can create only one dataset, impose missing values, and analyze the data:
 
@@ -77,42 +77,52 @@ The result object can be specified and investigated:
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 7 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex7/ex7fit.png)
+![Example 8 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex8/ex8fit.png)
 
 The figure below shows the screen provided by the **summary** function:
 
-![Example 7 Summary Result 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex7/ex7summaryresult1.png)
+![Example 8 Summary Result 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex8/ex8summaryresult1.png)
 
-![Example 7 Summary Result 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex7/ex7summaryresult2.png)
+![Example 8 Summary Result 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex8/ex8summaryresult2.png)
 
 Note that the simulation could be slow because we create five copies of a dataset (i.e., multiple imputation) in each replication. Therefore, we need to run the MTMM model for five times in each replication. 
 
 The summary of the **simResult** object will provide four new columns: the means and the standard deviations of **FMI1** and **FMI2** across replications. 
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version03/ex7/ex7.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version03/ex8/ex8.R) is the summary of the whole script in this example.
 
 # Remarks
 
-## No Missing Columns
-
-TBA
-
-## Missing at random
-
-TBA
-
 ## Alternative imputation package
 
-TBA
+The default multiple imputation package is _Amelia_. The _mice_ package is also supported in the current package. The package argument can be used to specify a desired multiple-imputation package:
+
+    miss.model <- miss(pmMCAR=0.2, ignoreCols="group", m=5, package="mice")
 
 ## Additional arguments in multiple imputation
 
-TBA
+Users may specify additional arguments from the main multiple-imputation function of each package. For example, the users may investigate additional arguments in the _Amelia_ package by
 
+    library(Amelia)
+    ?amelia
 
-## Additional arguments
+Assume that this example has multiple groups and some subjects have missing values on the group variable. The _noms_ argument in the _Amelia_ package is needed. The _noms_ argument can be specified in the **miss** function:
 
-`chi` and `convergentCutoff`
+    miss.model <- miss(pmMCAR=0.2, m=5, package="mice", noms="group")
+
+The _noms_ argument will be saved in the missing object and pass to the _amelia_ function.
+
+## Methods to combine chi-square values
+
+There are three available methods to combine chi-square values, which can be specified in the _chi_ argument in the **miss** function: "MR" for the method proposed for Meng & Rubin (1992), "Mplus" for the method used in Mplus (Asparouhov & Muthen, 2010), and "LMRR" for the method proposed by Li, Meng, Raghunathan, & Rubin (1991). The default is "all" in order to calculate all three methods in the output. The fit indices in the result object is based on the Mplus method. Here is the example of setting chi-square values to the Li, Meng, Raghunathan, & Rubin's method:
+
+    miss.model <- miss(pmMCAR=0.2, ignoreCols="group", m=5, package="mice", chi="LMRR")
+
+## Multiple-imputation convergence cutoff
+
+Sometimes, all data analyses on multiply-imputed datasets are not converged. Users need to decide how large the convergence rate is to determine that the overall analysis is converged. The default of this package is that if the convergence rate of the data analyses on the multiply-imputed datasets are less than 0.80, the aggregated result is considered as nonconvergent. The _convergentCutoff_ argument in the **miss** function can be used to change the cutoff:
+
+    miss.model <- miss(pmMCAR=0.2, ignoreCols="group", m=5, package="mice", convergentCutoff=0.6)
 
 # Function Review
 
