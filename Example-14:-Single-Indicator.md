@@ -36,7 +36,7 @@ The error correlations with trivial misspecification are specified:
 
     errorCorMis <- diag(5)
     errorCorMis[1:3, 1:3] <- "rnorm(1, 0, 0.1)"
-    errorCorMis <- diag(5)
+    diag(errorCorMis) <- 1
     RTE <- binds(diag(5), misspec=errorCorMis)
 
 Importantly, the indicator variances (not measurement error variance) are specified:
