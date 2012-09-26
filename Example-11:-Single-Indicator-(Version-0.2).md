@@ -78,7 +78,7 @@ The figure below shows the graph provided by the **plotCutoff** function:
 
 ![Example 11 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex11/ex11fit.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex5/ex5.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex11/ex11.R) is the summary of the whole script in this example.
 
 # Remarks
 
