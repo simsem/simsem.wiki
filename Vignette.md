@@ -14,6 +14,7 @@
 * [Example 10: Missing at Random and Auxiliary Variable](https://github.com/simsem/simsem/wiki/Example-10:-Missing-at-Random-and-Auxiliary-Variable)
 * [Example 11: Power Analysis in Model Evaluation](https://github.com/simsem/simsem/wiki/Example-11:-Power-Analysis-in-Model-Evaluation)
 * [Example 12: Nonnormal Distribution](https://github.com/simsem/simsem/wiki/Example-12:-Nonnormal-Distribution)
+* [Example 13: Nonnormal Factor Distribution](https://github.com/simsem/simsem/wiki/Example-13:-Nonnormal-Factor-Distribution)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## simsemClassic or simsem version 0.2-*
