@@ -71,66 +71,75 @@ Before building the third analysis model, we need to know how to orthogonalize d
 
     library(semTools)
 
+The help page of this function can be accessed:
 
+    ?residualCovariate
 
-For example, if we wish to orthogonalize the Variables 2-7 by the Variable 1 in the **attitude** dataset, the function can be specified:
+For example, the target data set is the `attitude` data set, which is provided in R by default:
 
     head(attitude)
 
 ![Example 16 head attitude](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex16headatt.png)
 
+If we wish to orthogonalize the Variables 2-7 by the Variable 1 in the **attitude** dataset, the function can be specified:
 
     dat <- residualCovariate(attitude, targetVar=2:7, covVar=1)
     head(dat)
 
-![Example 16 head dat](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex16headdat.png)
-
 The first argument of the **residualCovariate** function is the target dataset. The second argument, **targetVar**, is the variables for orthogonalization. The third argument, **covVar**, is the covariate. Note that covariate can be more than one variable. The head function is to view only a first few rows of a dataset. Note that the second to seventh variables have been orthogonalized.
 
-Next, we will introduce a function object that will hold all specifications of a function and can be used for analysis later. For example, if we would like to hold a specification that we wish to use the **residualCovariate** function that the target variables are Variables 2-7 and the covariate is Variable 1. The function object can be built be the **simFunction** function:
+The figure below shows the screen provided by the `head(dat)`: 
 
-    fun <- simFunction(residualCovariate, targetVar=2:7, covVar=1)
+![Example 16 head dat](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex16headdat.png)
+
+Next, we will introduce a wrapper function that will hold all specifications of a function and can be used for analysis later. For example, if we would like to hold a specification that we wish to use the **residualCovariate** function that the target variables are Variables 2-7 and the covariate is Variable 1. The wrapper function can be built using the **simFunction** function:
+
+    datafun <- function(data) {
+	residualCovariate(data, targetVar=2:7, covVar=1)
+    }
 
 This function object can be run on the target data as
 
-    dat <- run(fun, attitude)
-    head(dat)
+    dat2 <- datafun(attitude)
+    head(dat2)
 
 ![Example 16 head dat2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex16headdat2.png)
 
-When running the function object, the first following argument can be anything that we usually put as the first argument when we call the function. For the **residualCovariate** function, a dataset should follow the function object name.
+When running the wrapper function, the first argument must be the specification of data set. 
 
-As described above, the function object will save a specification of a function and will used for data transformation when the package builds a result object. Thus, the third analysis model, the model using orthogonalization, is specified:
+As described above, the wrapper function will save a specification of a function and will used for data transformation when the package builds a result object. Thus, the third analysis model, the model using orthogonalization, is specified:
 
-    ortho <- simFunction(residualCovariate, targetVar=1:6, covVar=7)
-    model3 <- model1
-    Output3 <- simResult(100, SimData, model3, objFunction=ortho)
-	
-The analysis model is exactly the same as the first analysis model. 
+    datafun <- function(data) {
+	residualCovariate(data, targetVar=1:6, covVar=7)
+    }
+    analysis3 <- analysis1
+    Output3 <- sim(100, n=200, analysis3, generate=datamodel, datafun=datafun)
+    summary(Output3)
+
+Note that the analysis model is exactly the same as the first analysis model. 
 
 The fourth analysis model that accounts the covariate in the factor level is specified:
 
     loading <- matrix(0, 7, 3)
     loading[1:3, 1] <- NA
     loading[4:6, 2] <- NA
-    loading[7, 3] <- NA  
-      
+    loading[7, 3] <- NA
+
     path <- matrix(0, 3, 3)
     path[2, 1] <- NA
     path[1, 3] <- NA
-    path[2, 3] <- NA  
-      
-    errorCov <- diag(NA, 7)
-    errorCov[7, 7] <- 0  
-      
-    facCov <- diag(3)  
-      
-    Fac.Cov.Model <- simParamSEM(LY=loading, BE=path, TE=errorCov, PS=facCov)
-    model4 <- simModel(Fac.Cov.Model)
-    Output4 <- simResult(100, SimData, model4)
+    path[2, 3] <- NA
 
-Note that the results from the second and the third analysis models are similar.
-If we summarize the result objects from the Analysis Model 1, 3, and 4 (which are Output1, Output3, and Output4), we will find the note that the population underlying the data generation model does not show up and we cannot find any biases in parameter estimates or standard errors. The reason is that the population parameters underlying the data generation and the analysis model are not the same (e.g., seven indicators in data generation but six indicators in analysis model). We can still view population parameters underlying the data generation process by the **summaryPopulation** function:
+    errorCov <- diag(NA, 7)
+    errorCov[7, 7] <- 0
+
+    facCov <- diag(3)
+
+    analysis4 <- estmodel(LY=loading, BE=path, TE=errorCov, PS=facCov, modelType="SEM", 
+        indLab=paste("y", 1:7, sep=""))
+    Output4 <- sim(100, n=200, analysis4, generate=datamodel)
+
+Note that the results from the second and the third analysis models are similar. If we summarize the result objects from Analyses 1, 3, and 4 (which are Output1, Output3, and Output4), we will find the note that the population underlying the data generation model does not show up and we cannot find any biases in parameter estimates or standard errors. The reason is that the population parameters underlying the data generation and the analysis model are not the same (e.g., seven indicators in data generation but six indicators in analysis model). We can still view population parameters underlying the data generation process by the **summaryPopulation** function:
 
     summaryPopulation(Output1)
 
@@ -138,77 +147,37 @@ The figure below shows the screen provided by the **summaryPopulation** function
 
 ![Example 16 sumPop](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex16summarypop.png)
 
-We can also extract the population model underlying each replication by the **getPopulation** function as
-
-    param <- getPopulation(Output1)
-
-The population underlying the data generation model includes the covariate. If we exclude the covariate from the population set, the population underlying the data generation model should be able to compare with the results from the simulation study. That is, we will exclude the population model that involves with Indicator 7 and Factor 3 and put it back into the result object. The modification of parameter model can be done with the extract function:
-
-    param <- extract(param, y=1:6, e=1:2)
-
-The y argument is the index of indictors to be kept. The e, which is stand for eta, is the index of factors to be kept. These modified parameter values can be put back in the result object with the **setPopulation** function:
-
-    Output1 <- setPopulation(Output1, param) 
-    summary(Output1)
-
-The figure below shows the screen provided by the **summary** function from **Output1**:
-
-![Example 16 summary 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex16summary1.png)
-
-The first argument of the **setPopulation** function is the target result object. The second argument is the parameter values to be input. Now, the summary function will provide bias in parameter estimates and standard errors. 
-
-The result from the second method can be summarized:
-
-    summary(Output2)
-
-The figure below shows the screen provided by the **summary** function from **Output2**:
-
-![Example 16 summary 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex16summary21.png)
-
-![Example 16 summary 22](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex16summary22.png)
-
-This procedure from the first method can also be implemented on the result object from the third analysis model:
-
-    param <- getPopulation(Output3)
-    param <- extract(param, y=1:6, e=1:2)
-    Output3 <- setPopulation(Output3, param)
-    summary(Output3)
-
-The figure below shows the screen provided by the **summary** function from **Output3**:
-
-![Example 16 summary 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex16summary3.png)
-
-The same procedure cannot implement on the fourth analysis model because the analysis model is not nested in the data generation model (we have extra parameters in controlling the covariate in the factor level). We can input the appropriate parameter model instead: 
+We can set the correct population model into the result object by the **setPopulation** function:
 
     loadingVal <- matrix(0, 7, 3)
     loadingVal[1:3, 1] <- 0.6
     loadingVal[4:6, 2] <- 0.6
     loadingVal[7, 3] <- 1
-    LY <- simMatrix(loading, loadingVal)  
-      
+    LY <- bind(loading, loadingVal)
+
     pathVal <- matrix(0, 3, 3)
     pathVal[2, 1] <- 0.4
     pathVal[1, 3] <- 0.4
     pathVal[2, 3] <- 0.4
-    BE <- simMatrix(path, pathVal)  
-      
-    PS <- symMatrix(facCov)  
-      
+    BE <- bind(path, pathVal)
+
+    PS <- binds(facCov)
+
     errorCovVal <- diag(0.64, 7)
     errorCovVal[7, 7] <- 0
-    TE <- symMatrix(errorCov, errorCovVal)  
-      
-    Fac.Cov.Model.Full <- simSetSEM(LY=LY, PS=PS, BE=BE, TE=TE)
-    Output4 <- setPopulation(Output4, Fac.Cov.Model.Full)
+    TE <- binds(errorCov, errorCovVal)
+
+    population <- model(LY=LY, PS=PS, BE=BE, TE=TE, modelType="SEM")
+    Output4 <- setPopulation(Output4, population) 
     summary(Output4)
 
-The figure below shows the screen provided by the **summary** function from **Output4**:
+The first argument of the **setPopulation** function is the target result object. The second argument is the parameter values (in model template) to be input. Now, the summary function will provide bias in parameter estimates and standard errors. 
+
+The figure below shows the screen provided by the **summary** function from **Output4** after the correct population model is put:
 
 ![Example 16 summary 41](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex16summary41.png)
 
 ![Example 16 summary 42](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex16summary42.png)
-
-We input the set of matrices object as the second argument. Then the appropriate population model is input into the result object.
 
 We may use **getCutoff** and **plotCutoff** to find the fit indices cutoff.
 
@@ -230,20 +199,8 @@ The figure below shows the graph provided by the **plotCutoff** function from **
 
 [Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version03/ex16/ex16.R) is the summary of the whole script in this example.
 
-# Remarks
-
-## Putting Data Generation Population
-
-If we run an analysis based on real data, the summary function will not return information on confidence interval coverage. We can put the data generation population into the result of an analysis of a single data by the **setPopulation** function as well:
-
-    dat <- run(SimData)
-    out <- run(model4, dat)
-    out <- setPopulation(out, Fac.Cov.Model.Full)
-
 # Function Review
 
 * **residualCovariate** Orthogonalize the target variables based on covariates
-* **simFunction** Save a specification of a function to be used after simulated data are generated.
 * **summaryPopulation** Summarize the population model underlying the data generation process
-* **getPopulation** Get the population model underlying the data generation process of each replication
 * **setPopulation** Set a new population model for a simulation study, which can be used to compute biases in parameter estimates and standard errors.
