@@ -17,6 +17,7 @@
 * [Example 13: Nonnormal Factor Distribution](https://github.com/simsem/simsem/wiki/Example-13:-Nonnormal-Factor-Distribution)
 * [Example 14: Single Indicator](https://github.com/simsem/simsem/wiki/Example-14:-Single-Indicator)
 * [Example 15: Analyzing Real Data with Multiple Imputation](https://github.com/simsem/simsem/wiki/Example-15:-Analyzing-Real-Data-with-Multiple-Imputation)
+* [Example 16: Modeling a Covariate](https://github.com/simsem/simsem/wiki/Example-16:-Modeling-a-Covariate)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## simsemClassic or simsem version 0.2-*
