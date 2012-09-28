@@ -96,8 +96,8 @@ The missing data can be handled by full information maximum likelihood (instead 
 
 and by changing Lines 23-24:
 
-misstemplate <- miss(logical=is.na(usedData), ignoreCols="group")
-output <- sim(1000, n=nrow(PoliticalDemocracy), datamodel, miss=misstemplate)
+    misstemplate <- miss(logical=is.na(usedData), ignoreCols="group")
+    output <- sim(1000, n=nrow(PoliticalDemocracy), datamodel, miss=misstemplate)
 
 That is, the **m** argument is not specified or set to 0. 
 
