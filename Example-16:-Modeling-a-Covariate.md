@@ -6,7 +6,7 @@ This example will show how to create a model with a covariate and analyze the da
 
 We will analyze the simulated data by 1) excluding the covariate from the analysis, 2) accounting for the covariate as the model described above, 3) accounting for the covariate by orthogonalization, and 4) accounting for the covariate at the factor level, as shown in the figure below.
 
-![Example 16 Model 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex15model6.png)
+![Example 16 Model 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex16/ex16model2.png)
 
 # Syntax
 
