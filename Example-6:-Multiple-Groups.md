@@ -4,8 +4,6 @@ This example will show how to specify matrix and vector objects to represent a m
 
 In this model, the factor structure between groups are different. Group 1 has only one factor whereas Group 2 has two factors. All factor-loading values are 0.7. The factor correlation in Group 2 is 0.5. The measurement error variances are 0.51. Measurement intercepts are 0. The factor means are fixed to 0. The fixed-factor approach of scale identification is used.
 
-**For the factorial noninvariance model only, the simsem 0.3-6 or higher is needed (which is available on KRAN now. There is a bug in the sim function when the factorial noninvariance is run in version 0.3-5.**
-
 ![Example 6 model A](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex6/ex6modelA.png)
 
 ## Syntax 
