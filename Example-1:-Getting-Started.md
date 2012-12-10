@@ -252,6 +252,29 @@ Many functions have been written as the useful methods of the result object. Use
 
 Most methods listed in the help file will be introduced in later examples. Currently, users may check the **summaryConverge**, **summaryPopulation**, and **summaryShort** functions.
 
+## Get Additional Outputs
+
+The result objects save model fit indices, parameter estimates, and standard errors from each replication. Sometimes, additional outputs (e.g., modification indices or factor scores) are of interest. Users may use the _outfun_ argument in the **sim** function to get extra output from lavaan object. For example, users can save the modification indices of each replication:
+
+    outfun <- function(object) {
+        inspect(object, "mi")
+    }
+    Output <- sim(1000, n=200, CFA.Model, outfun=outfun)
+
+Then, the modification indices of each replication can be extracted from the result object:
+
+    getExtraOutput(Output)
+
+The output is saved as a list. Users may use for loop, **sapply**, or **lapply** to analyze the output. For example, the average modification indices of cross-loadings are extracted:
+
+    mi <- getExtraOutput(Output)
+    crossloadmi <- rep(NA, length(mi))
+    for(i in 1:length(mi)) {
+        crossloadmi[i] <- mean(getElement(mi, i)$mi[4:9])
+    }
+
+The _crossloadmi_ object is a vector of the average modification indices of cross-loadings from all replications.
+
 # Function Review
 
 * **bind** Create matrix and vector objects
@@ -267,3 +290,4 @@ Most methods listed in the help file will be introduced in later examples. Curre
 * **plotCutoff** Plot the sampling distribution of fit indices
 * **summaryShort** Provide a brief description of all objects in the _simsem_ package
 * **model.cfa** A shortcut for the **model** function where CFA is the type of model.
+* **getExtraOutput** Get the additional outputs specified in the _outfun_ argument of the **sim** function
