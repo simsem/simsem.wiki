@@ -18,7 +18,20 @@
 * [Example 14: Single Indicator](https://github.com/simsem/simsem/wiki/Example-14:-Single-Indicator)
 * [Example 15: Analyzing Real Data with Multiple Imputation](https://github.com/simsem/simsem/wiki/Example-15:-Analyzing-Real-Data-with-Multiple-Imputation)
 * [Example 16: Modeling a Covariate](https://github.com/simsem/simsem/wiki/Example-16:-Modeling-a-Covariate)
+* [Example 17: Select a Set of Variables for Analysis](https://github.com/simsem/simsem/wiki/Example-17:-Select-a-set-of-variables-for-analysis)
+* [Example 18: Simulation with Varying Sample Size](https://github.com/simsem/simsem/wiki/Example-18:-Simulation-with-Varying-Sample-Size)
+* [Example 19: Simulation with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/wiki/Example-19:-Simulation-with-Varying-Sample-Size-and-Percent-Missing)
+* [Example 20: Simulation with Varying Sample Size and Parameters](https://github.com/simsem/simsem/wiki/Example-20:-Simulation-with-Varying-Sample-Size-and-Parameters)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
+
+** Coming Soon
+
+* [Example 21: Power of Rejecting Misspecified Models with Varying Sample Size](https://github.com/simsem/simsem/wiki/Example-20:-Power-of-Rejecting-Misspecified-Models-with-Varying-Sample-Size-%28Version-0.2%29)
+* [Example 22: Power of Rejecting Misspecified Models with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/wiki/Example-21:-Power-of-Rejecting-Misspecified-Models-with-Varying-Sample-Size-and-Percent-Missing-%28Version-0.2%29)
+* [Example 23: Specifying Trivial Misspecification](https://github.com/simsem/simsem/wiki/Example-22:-Specifying-Trivial-Misspecification-%28Version-0.2%29)
+* [Example 24: Nested Model Comparison](https://github.com/simsem/simsem/wiki/Example-23:-Nested-Model-Comparison-%28Version-0.2%29)
+* [Example 25: Nested Model Comparison with Varying Sample Size](https://github.com/simsem/simsem/wiki/Example-24:-Nested-Model-Comparison-with-Varying-Sample-Size-%28Version-0.2%29)
+* [Example 26: Nested Model Comparison with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/wiki/Example-25:-Nested-Model-Comparison-with-Varying-Sample-Size-and-Percent-Missing-%28Version-0.2%29)
 
 ## simsemClassic or simsem version 0.2-*
 
