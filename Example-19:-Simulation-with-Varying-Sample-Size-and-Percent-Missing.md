@@ -137,7 +137,7 @@ The figure below shows the screen provided by the **findPower** function for per
 
 The power graphs of the regression coefficients from the grouping variable against the sample size and percent completely missing at random can be built by the **plotPower** function:
 
-    plotPower(Output, powerParam = c("1.f2~y1", "1.f3~y1"))
+    plotPower(Output, powerParam = c("1.f2~f1", "1.f3~f1"))
 
 The figure below shows the graph provided by the **plotPower** function:
 
@@ -145,7 +145,7 @@ The figure below shows the graph provided by the **plotPower** function:
 
 The power can be plotted in a three-dimensional graph by specifying the **useContour** argument as **FALSE**:
 
-    plotPower(Output, powerParam = c("1.f2~y1", "1.f3~y1"), useContour = FALSE)
+    plotPower(Output, powerParam = c("1.f2~f1", "1.f3~f1"), useContour = FALSE)
 
 The figure below shows the graph provided by the **plotPower** function by specifying **useContour** as **FALSE**:
 
