@@ -106,41 +106,41 @@ The set of SEM object for the longitudinal mediation model is specified:
 
 The simulated data can be generated:
 
-    dat <- generate(longMed, 200, params=TRUE, createOrder =c(2, 1, 3))
+    dat <- generate(longMed, 200, params=TRUE, createOrder =c(3, 2, 1))
 
-################################################################################################
+The _createOrder_ argument represents the order of three steps in data generation: 1 = impose equality/nonequality constraints, 2 = impose misspecifiecation, and 3 = fill unspecified parameters (e.g., fill residual variance when total variance is specified). In this case, we wish to fill residual variances first and then impose equality constraints on the residual variances. Thus, the order of data generation should have 3 before 1--the position of 2 does not matter because the misspecification is not specified.
 
+The result object can be created in order to create data and analyze generated data from the longitudinal model:
 
-Specifying the **conBeforeFill** argument as **FALSE** makes the program fill the residual variances (or other population values) first, then make the equality constraints, and finally adjust other population values according to the equality constraints. See the **simEqualCon** function documentation for further details.
-	
-The data object, model object, and result object are specified:
-
-    datModel <- simData(longMed, 200, equalCon=con)
-    SimModel <- simModel(longMed, equalCon=con)
-    output <- simResult(1000, datModel, SimModel)
+    output <- sim(1000, n=200, longMed, createOrder =c(3, 2, 1))
     getCutoff(output, 0.05)
     plotCutoff(output, 0.05)
+    summary(output)
+
+The _createOrder_ argument needs to be specified here as well.
 
 The figure below shows the graph provided by the **plotCutoff** function of the first analysis model:
 
 ![Example 17 SSD 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex17/ex17fit1.png)
 
-The longitudinal mediation model has been specified. The model object used to analyze data by cross-sectional mediation model is specified:
+The model template used to analyze data by cross-sectional mediation model is specified:
 
     LY2 <- matrix(0, 9, 3)
     LY2[1:3, 1] <- NA
     LY2[4:6, 2] <- NA
     LY2[7:9, 3] <- NA
-      
+    
     BE2 <- matrix(0, 3, 3)
     BE2[2,1] <- NA
     BE2[3,2] <- NA
-      
-    crossMed <- simParamSEM(LY=LY2, BE=BE2)
-    SimModel2 <- simModel(crossMed, indLab=19:27)
-    output2 <- simResult(1000, datModel, SimModel2)
+    crossMed <- estmodel(LY=LY2, BE=BE2, indLab=paste0("y", 19:27), modelType="SEM")
+
+The result object that generates data from longitudinal model and analyzes data by cross-sectional model can be specified:
+
+    output2 <- sim(1000, n=200, crossMed, generate=longMed, createOrder = c(3, 2, 1))
     getCutoff(output2, 0.05)
     plotCutoff(output2, 0.05)
+    summary(output2)
 
 The figure below shows the graph provided by the **plotCutoff** function of the second analysis model:
 
@@ -148,20 +148,26 @@ The figure below shows the graph provided by the **plotCutoff** function of the 
 
 Note that the **indLab** argument in the **simModel** function is used to extract the variables from the third timepoint.
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex16/ex16.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version03/ex17/ex17.R) is the summary of the whole script in this example.
 
 # Remarks
 
 ## Order of Adding Model Misspecification
 
-If a model misspecification is added in this model, we can control the program order of (a) filling unspecified parameters, (b) applying the equality constraint, and (c) adding the model misspecification. For example, the direct effect from Factor 1 to Factor 3 is distributed as normal distribution with the mean of 0 and standard deviation of 0.05. The model misspecification can be specified by changing Line 174:
+If a model misspecification is added in this model, we can control the program order of 1) applying the equality constraint, 2) adding the model misspecification, and 3) filling unspecified parameters. For example, as a trivial misspecification, the direct effect from Factor 1 to Factor 3 is distributed as normal distribution with the mean of 0 and standard deviation of 0.05. The model misspecification can be specified by changing Line 15:
 
-    n05 <- simNorm(0, 0.05)
     pathMis <- matrix(0, 9, 9)
-    pathMis[6, 1] <- pathMis[9, 4] <- NA
-    BEMis <- simMatrix(pathMis, "n05")
-      
-    longMedMis <- simMisspecSEM(BE=BEMis, misBeforeFill=FALSE, misBeforeCon=FALSE)
-    datModel <- simData(longMed, 200, misspec=longMedMis, equalCon=con)
+    pathMis[6, 1] <- pathMis[9, 4] <- "rnorm(1, 0, 0.05)"
+    BE <- bind(path, pathVal, misspec = pathMis)
 
-Notice that the **simMisspecSEM** function has two new arguments: **misBeforeFill** and **misBeforeCon**. The **misBeforeFill** argument is whether to add the model misspecification before filling unspecified parameters. The **misBeforeCon** is whether to add the model misspecification before applying the equality constraint. See the all possible options of **conBeforeMis** (in the **simEqualCon** function), **misBeforeFill**, and **misBeforeCon** (in the constructors of the misspecification object: **simMisspecCFA**, **simMisspecPath**, and **simMisspecSEM**) on the help page of the **runMisspec** function (type **?runMisspec** in the R program).
+The _createOrder_ argument in the **sim** and **generate** functions can be specified. For example, c(2, 3, 1) might be desirable here because the model misspecification is added first, the residual variances are calculated, and finally the equality constraints are imposed.
+
+## See the Data Generation Parameters
+
+Users may wish to see the draws of data-generation parameters. Researchers can use **draw** function to see the parameter values:
+
+    draw(longMed, createOrder = c(3, 2, 1))
+
+In the model without misspecification, the parameters are provided only. In model with misspecification, the real parameters, the real combined with misspecified parameters, and the misspecified parameters only are provided. This set of parameters can also be requested from the **generate** function by specifying the _params_ argument as TRUE:
+
+    generate(longMed, 200, createOrder = c(3, 2, 1), params=TRUE)
