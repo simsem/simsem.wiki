@@ -5,7 +5,7 @@ All previous examples have shown how to find a cutoff in order to discriminate b
 In this example, the correct population is the one-factor model with six indicators. All factor loadings are 0.7. All error variances are calculated so that all indicator variances are 1. The trivial misspecification of the correct model includes all possible small error correlations. The other population model is a two-factor model with three indicators each. The factor correlation of the other model ranges from 0.7 to 0.8 in a uniform distribution. We assume that the two factors are not correlated enough to be considered as one factor, thus the model is misspecified and we wish to reject the null hypothesis of good model fit . Thus, we hope that a high proportion of the replications from the two-factor model are rejected (high power). 
 
 
-![Example 6 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex6/ex6model.png)
+![Example 6 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex6/ex6model.png)
 
 # Syntax
 
@@ -47,7 +47,7 @@ From here, we can find cutoffs or plot cutoffs of the correct population model:
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 6 Null SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex6/ex6fit.png)
+![Example 6 Null SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex6/ex6fit.png)
 
 Then we create the other (misspecified) model:
 
@@ -93,7 +93,7 @@ The cutoffs can be plot on a figure of overlapping histograms from the samples f
 
 The figure below shows the graph provided by the **plotPower** function:
 
-![Example 6 Power](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex6/ex6power1.png)
+![Example 6 Power](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex6/ex6power1.png)
 
 The first argument is the alternative model or the model we wish to reject. The second argument is the null model or the correct model. The third argument is the alpha level. We may set a priori cutoffs, such as RMSEA < .05, CFI > .95, TLI > .95, and SRMR < .06, and use these cutoffs to find the power:
 
@@ -103,7 +103,7 @@ The first argument is the alternative model or the model we wish to reject. The 
 
 The figure below shows the graph provided by the **plotPower** function with **cutoff2**:
 
-![Example 6 Power Cutoff2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex6/ex6power2.png)
+![Example 6 Power Cutoff2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex6/ex6power2.png)
 
 The **plotPowerFit** function will plot all fit indices. If you wish to plot only some of fit indices, you can use a **usedFit** argument:
 
@@ -111,9 +111,9 @@ The **plotPowerFit** function will plot all fit indices. If you wish to plot onl
 
 The figure below shows the graph provided by the **plotPower** function with specifying **usedFit**:
 
-![Example 6 Power Cutoff2 usedFit](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex6/ex6power2usedFit.png)
+![Example 6 Power Cutoff2 usedFit](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex6/ex6power2usedFit.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex6/ex6.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex6/ex6.R) is the summary of the whole script in this example.
 
 # Function Review
 
