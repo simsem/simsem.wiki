@@ -4,7 +4,7 @@ This example will show how to analyze data by this package. The aim of this pack
 
 This example will show how to analyze the Holzinger and Swineford (1939) data that have three factors with three indicators each. The data will be analyzed by confirmatory factor analysis with three factors with three indicators each. The fixed factor method of scale identification is used. The resulting standardized parameter estimates will be used for data generation. Then, cross-loadings with uniform distribution from -0.2 to 0.2 are added to the parameter estimates to generate trivial model misspecification. Then, the generated data (from both real parameters and trivial misspecification) is analyzed and provide the distribution of fit indices.
 
-![Example 13 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex13/ex13model.png)
+![Example 13 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex13/ex13model.png)
 
 # Syntax 
 
@@ -40,7 +40,7 @@ The result of the **runFit** function is a result object. The fit index cutoff u
 
 The figure below shows the graph provided by the **plotCutoff** function without trivial misspecification:
 
-![Example 13 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex13/ex13fitnomisspec.png)
+![Example 13 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex13/ex13fitnomisspec.png)
 
 Because we have the analysis output from the real data, we can compare the fit indices obtained by the real data analysis and the fit indices from the simulation study by the **pValue** function:
 
@@ -48,7 +48,7 @@ Because we have the analysis output from the real data, we can compare the fit i
 
 The figure below shows the screen provided by the **pValue** function without trivial misspecification:
 
-![Example 13 pValue](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex13/ex13pvaluenomisspec.png)
+![Example 13 pValue](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex13/ex13pvaluenomisspec.png)
 
 The first argument of the **pValue** function is the analysis output from the real data. The second argument is the result object from the simulation study. The **usedFit** argument can be used to select desired fit indices. The result provides two extra values: **andRule** and **orRule**. The **andRule** is based on the principle that the model is retained only when all fit indices provide good fit. The proportion is calculated from the number of replications that have all fit indices indicating a better model than the observed data. The proportion from the **andRule** is the most stringent rule in retaining a hypothesized model. The **orRule** is based on the principle that the model is retained only when at least one fit index provides good fit. The proportion is calculated from the number of replications that have at least one fit index indicating a better model than the observed data. The proportion from the **orRule** is the most lenient rule in retaining a hypothesized model. Both rules are based on only selected fit indices. The default uses seven fit indices: Chi-square, AIC, BIC, RMSEA, CFI, TLI, and SRMR.
 
@@ -64,15 +64,15 @@ The previous code does not account for trivial model misspecification yet. The s
 
 The figure below shows the graph provided by the **plotCutoff** function with trivial misspecification:
 
-![Example 13 SSD 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex13/ex13fit.png)
+![Example 13 SSD 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex13/ex13fit.png)
 
 The figure below shows the screen provided by the **pValue** function with trivial misspecification:
 
-![Example 13 pValue 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex13/ex13pvalue.png)
+![Example 13 pValue 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex13/ex13pvalue.png)
 
 From here, the **pValue** from the model with trivial misspecification will be larger than the model without trivial misspecification. Therefore, the chance to retain the hypothesized model is higher when accounting for trivial model misspecification.
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex13/ex13.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex13/ex13.R) is the summary of the whole script in this example.
 
 # Remarks
 
