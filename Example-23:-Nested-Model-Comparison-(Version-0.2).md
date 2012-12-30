@@ -6,7 +6,7 @@ In the nested model, the loadings from Indicator 1, 4, and 7 are fixed to 1 for 
 
 In this example, the datasets are generated from both nested model and parent model. Both group of datasets are fitted by both nested model and parent model. When the datasets from the nested model are fitted by both models, the fit indices obtained from both models should not have a large difference, which means the nested model is preferred. When the datasets from the parent model are fitted by both models, the fit indices from the nested model should be worse than the fit indices from the parent model, which means the parent model is preferred. We will find the cutoffs to decide whether to select the nested (weak invariance) or parent (noninvariance) models.
 
-![Example 23 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23model.png)
+![Example 23 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex23/ex23model.png)
 
 # Syntax
 
@@ -96,7 +96,7 @@ The first argument is the output using the nested model and the second argument 
 
 The figure below shows the graph provided by the **anova** function when datasets are from the nested model: 
 
-![Example 23 anova null](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23anovanull.png)
+![Example 23 anova null](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex23/ex23anovanull.png)
 
 To find the cutoff of the difference in fit indices using the Monte Carlo approach, the **getCutoffNested** function can be used:
 
@@ -106,7 +106,7 @@ This first argument is the simulation result using the nested model and the seco
 
 The figure below shows the graph provided by the **getCutoffNested** function: 
 
-![Example 23 get cutoff](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23cutoff.png)
+![Example 23 get cutoff](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex23/ex23cutoff.png)
 
 The sampling distribution of the difference between fit indices from the nested and parent models can be plotted by the **plotCutoffNested** function:
 
@@ -116,7 +116,7 @@ This first argument is the simulation result using the nested model and the seco
 
 The figure below shows the graph provided by the **plotCutoffNested** function: 
 
-![Example 23 fit](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23fit.png)
+![Example 23 fit](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex23/ex23fit.png)
 
 The previous two result objects used the data object from the nested model, which provides the sampling distribution of the difference in fit indices if the nested model is true. Alternatively, we can find the sampling distribution of the difference in fit indices if the nested model is false (the parent model is true). The data object from the parent model is used instead: 
 
@@ -131,7 +131,7 @@ Because the data object is from the parent model, the power should be high.
 
 The figure below shows the graph provided by the **anova** function when datasets are from the parent model: 
 
-![Example 23 anova null](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23anovaalt.png)
+![Example 23 anova null](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex23/ex23anovaalt.png)
 
 We can also find the statistical power of the Monte Carlo approach for the nested model comparison. That is, we will investigate the proportion of the replications from the simulation with datasets from parent models indicating worse fit than the derived cutoffs from the Monte Carlo approach. We can use the **getPowerFitNested** function to find the power: 
 
@@ -141,7 +141,7 @@ The first argument is the simulation fitting the nested model on the datasets fr
 
 The figure below shows the graph provided by the **getPowerFitNested** function when datasets from the nested model are specified: 
 
-![Example 23 get power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23getpower1.png)
+![Example 23 get power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex23/ex23getpower1.png)
 
 Instead of providing the simulation results using the datasets from the nested model, we can specify a vector of the fit indices cutoff to find the statistical power by the **getPowerFitNested** function:
 
@@ -149,7 +149,7 @@ Instead of providing the simulation results using the datasets from the nested m
 
 The figure below shows the graph provided by the **getPowerFitNested** function when the derived cutoffs are specified: 
 
-![Example 23 get power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23getpower2.png)
+![Example 23 get power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex23/ex23getpower2.png)
 
 We can plot the sampling distributions of the differences in fit indices when the datasets are from both the nested and the parent models by the **plotPowerFitNested** function:
 
@@ -159,7 +159,7 @@ The first argument is the simulation fitting the nested model on the datasets fr
 
 The figure below shows the graph provided by the **plotPowerFitNested** function when the simulation results of the datasets from both parent and nested models are specified: 
 
-![Example 23 plot power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23plotpower1.png)
+![Example 23 plot power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex23/ex23plotpower1.png)
 
 We can select only the plot of the difference in RMSEA in the **plotPowerFitNested** function:
 
@@ -167,7 +167,7 @@ We can select only the plot of the difference in RMSEA in the **plotPowerFitNest
 
 The figure below shows the graph provided by the **plotPowerFitNested** function when the simulation results of the datasets from both parent and nested models are specified and the only RMSEA plot is selected: 
 
-![Example 23 plot power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23plotpower2.png)
+![Example 23 plot power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex23/ex23plotpower2.png)
 
 We can also use our theoretical cutoffs as the cutoff to retain or reject the nested model. For example, when the chi-square value is greater than 3.84 (chi-square cutoff when df = 1 and alpha = .05) or the difference in CFI is greater than 0.1, the nested model will be rejected. This cutoff can be used to find the power in the **getPowerFitNested** function:
 
@@ -176,7 +176,7 @@ We can also use our theoretical cutoffs as the cutoff to retain or reject the ne
 
 The figure below shows the graph provided by the **getPowerFitNested** function when the a priori cutoffs are specified: 
 
-![Example 23 get power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23getpower3.png)
+![Example 23 get power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex23/ex23getpower3.png)
 
 The cutoff can be imposed in the sampling distribution of the difference in fit indices to visualize the power by the **plotPowerFitNested** function:
 
@@ -184,7 +184,7 @@ The cutoff can be imposed in the sampling distribution of the difference in fit 
 
 The figure below shows the graph provided by the **plotPowerFitNested** function when the a priori cutoff is specified: 
 
-![Example 23 plot power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23plotpower3.png)
+![Example 23 plot power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex23/ex23plotpower3.png)
 
 The cutoff can be imposed in the sampling distributions of the differences in fit indices of the datasets from both nested and parent models to visualize the power and type I error by the **plotPowerFitNested** function:
 
@@ -192,6 +192,6 @@ The cutoff can be imposed in the sampling distributions of the differences in fi
 
 The figure below shows the graph provided by the **plotPowerFitNested** function when the a priori cutoff is specified with the simulation results of the datasets from the nested model: 
 
-![Example 23 plot power 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex23/ex23plotpower4.png)
+![Example 23 plot power 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex23/ex23plotpower4.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex23/ex23.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex23/ex23.R) is the summary of the whole script in this example.
