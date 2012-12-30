@@ -2,7 +2,7 @@
 
 This example will show how to create a factor with a single indicator. We will not introduce any new syntax here; however, we will emphasize on the mean and variance vectors. We will simulate a model with three factors: two of which are single-indicator factors and the other factor has three indicators. The multiple indicator factor and one single-indicator factor predict the other single-indicator factor. The loadings of the multiple indicator factor are uniformly distribution from 0.7 to 0.9 and the error variances are set to make the indicator variance of 1. The factor loadings of the single-indicator factors are freely estimated with a population parameter of 1. The factor loading is free instead of the factor variance to set the scale of factor variance at 1 and making the latent covariance matrix equivalent to a correlation matrix. The error variances of the single-indicator factors are fixed to 0. The variances of all factors are fixed to 1. The exogenous factor correlation is uniformly distributed from -0.5 to 0.5, as well as the regression paths toward the only endogenous factor. We still have model misspecification in error correlations (normally distributed with the mean of 0 and standard deviation of 1). The misspecified error correlations are not applicable to the indicators in the single-indicator factor. The exogenous single-indicator factor is chi-squared distributed with three degrees of freedom.
 
-![Example 11 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex11/ex11model.png)
+![Example 11 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex11/ex11model.png)
 
 # Syntax
 
@@ -76,9 +76,9 @@ The data object, model object, and result object are specified:
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 11 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex11/ex11fit.png)
+![Example 11 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex11/ex11fit.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex11/ex11.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex11/ex11.R) is the summary of the whole script in this example.
 
 # Remarks
 
