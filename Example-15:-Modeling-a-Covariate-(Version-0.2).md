@@ -2,11 +2,11 @@
 
 This example will show how to create a model with a covariate and analyze the data with or without the covariate. The target model has two factors with three indicators each. The second factor is regressed on the first factor. The parameters are shown in the figure below. The variable Y7 is an indicator-level covariate. The effect of the covariate ranges from 0.3 to 0.5 in standardized metric. The trivial misspecification is also added during the data generation process as shown in the box below.
 
-![Example 15 Model 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15model.png)
+![Example 15 Model 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15model.png)
 
 We will analyze the simulated data by 1) excluding the covariate from the analysis, 2) accounting for the covariate as the model described above, 3) accounting for the covariate by orthogonalization, and 4) accounting for the covariate at the factor level, as shown in the figure below.
 
-![Example 15 Model 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex12/ex15model2.png)
+![Example 15 Model 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex12/ex15model2.png)
 
 # Syntax
 
@@ -80,12 +80,12 @@ Before building the third analysis model, we need to know how to orthogonalize d
 
     head(attitude)
 
-![Example 15 head attitude](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15headatt.png)
+![Example 15 head attitude](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15headatt.png)
 
     dat <- residualCovariate(attitude, targetVar=2:7, covVar=1)
     head(dat)
 
-![Example 15 head dat](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15headdat.png)
+![Example 15 head dat](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15headdat.png)
 
 The first argument of the **residualCovariate** function is the target dataset. The second argument, **targetVar**, is the variables for orthogonalization. The third argument, **covVar**, is the covariate. Note that covariate can be more than one variable. The head function is to view only a first few rows of a dataset. Note that the second to seventh variables have been orthogonalized.
 
@@ -98,7 +98,7 @@ This function object can be run on the target data as
     dat <- run(fun, attitude)
     head(dat)
 
-![Example 15 head dat2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15headdat2.png)
+![Example 15 head dat2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15headdat2.png)
 
 When running the function object, the first following argument can be anything that we usually put as the first argument when we call the function. For the **residualCovariate** function, a dataset should follow the function object name.
 
@@ -138,7 +138,7 @@ If we summarize the result objects from the Analysis Model 1, 3, and 4 (which ar
 
 The figure below shows the screen provided by the **summaryPopulation** function from **Output1**:
 
-![Example 15 sumPop](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summarypop.png)
+![Example 15 sumPop](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15summarypop.png)
 
 We can also extract the population model underlying each replication by the **getPopulation** function as
 
@@ -155,7 +155,7 @@ The y argument is the index of indictors to be kept. The e, which is stand for e
 
 The figure below shows the screen provided by the **summary** function from **Output1**:
 
-![Example 15 summary 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary1.png)
+![Example 15 summary 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15summary1.png)
 
 The first argument of the **setPopulation** function is the target result object. The second argument is the parameter values to be input. Now, the summary function will provide bias in parameter estimates and standard errors. 
 
@@ -165,9 +165,9 @@ The result from the second method can be summarized:
 
 The figure below shows the screen provided by the **summary** function from **Output2**:
 
-![Example 15 summary 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary21.png)
+![Example 15 summary 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15summary21.png)
 
-![Example 15 summary 22](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary22.png)
+![Example 15 summary 22](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15summary22.png)
 
 This procedure from the first method can also be implemented on the result object from the third analysis model:
 
@@ -178,7 +178,7 @@ This procedure from the first method can also be implemented on the result objec
 
 The figure below shows the screen provided by the **summary** function from **Output3**:
 
-![Example 15 summary 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary3.png)
+![Example 15 summary 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15summary3.png)
 
 The same procedure cannot implement on the fourth analysis model because the analysis model is not nested in the data generation model (we have extra parameters in controlling the covariate in the factor level). We can input the appropriate parameter model instead: 
 
@@ -206,9 +206,9 @@ The same procedure cannot implement on the fourth analysis model because the ana
 
 The figure below shows the screen provided by the **summary** function from **Output4**:
 
-![Example 15 summary 41](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary41.png)
+![Example 15 summary 41](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15summary41.png)
 
-![Example 15 summary 42](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15summary42.png)
+![Example 15 summary 42](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15summary42.png)
 
 We input the set of matrices object as the second argument. Then the appropriate population model is input into the result object.
 
@@ -216,21 +216,21 @@ We may use **getCutoff** and **plotCutoff** to find the fit indices cutoff.
 
 The figure below shows the graph provided by the **plotCutoff** function from **Output1**:
 
-![Example 15 SSD 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15fit1.png)
+![Example 15 SSD 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15fit1.png)
 
 The figure below shows the graph provided by the **plotCutoff** function from **Output2**:
 
-![Example 15 SSD 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15fit2.png)
+![Example 15 SSD 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15fit2.png)
 
 The figure below shows the graph provided by the **plotCutoff** function from **Output3**:
 
-![Example 15 SSD 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15fit3.png)
+![Example 15 SSD 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15fit3.png)
 
 The figure below shows the graph provided by the **plotCutoff** function from **Output4**:
 
-![Example 15 SSD 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex15/ex15fit4.png)
+![Example 15 SSD 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex15/ex15fit4.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex15/ex15.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex15/ex15.R) is the summary of the whole script in this example.
 
 # Remarks
 
