@@ -2,7 +2,7 @@
 
 This example will show how to make the simulation study when the sample size is not equal across replications and the model parameters are random. That is, we will find the sample size value that the power of the target parameter is equal to .8 when the target parameter is actually random. This example is a SEM model with two factors. The first factor contains six indicators. The second factor contains four indicators. The target parameter is the regression coefficient from Factor 1 to Factor 2 that is varied from 0 to 0.9 in standardized scale. 
 
-![Example 19 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19model.png)
+![Example 19 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex19/ex19model.png)
 
 # Syntax
 
@@ -35,9 +35,9 @@ The result object can be specified for the varying sample size:
 
 The figure below shows the screen provided by the **summary** function:
 
-![Example 19 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19summary1.png)
+![Example 19 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex19/ex19summary1.png)
 
-![Example 19 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19summary2.png)
+![Example 19 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex19/ex19summary2.png)
 	
 The cutoffs given the value of sample size can be plotted by the **plotCutoff** function:
 
@@ -45,7 +45,7 @@ The cutoffs given the value of sample size can be plotted by the **plotCutoff** 
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 19 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19fit.png)
+![Example 19 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex19/ex19fit.png)
 
 The cutoff given the specific value of sample size can be obtained by the **getCutoff** functions:
 
@@ -57,7 +57,7 @@ The power of each parameter when both sample size and the target parameter (regr
 
 The figure below shows the first six rows of the **Cpow** object:
 
-![Example 19 Cpow](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19Cpow.png)
+![Example 19 Cpow](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex19/ex19Cpow.png)
 
 The **contParam** argument is used to specify the desired varying parameter, which is **"BE2_1"** in this example. The power of parameters given a specific value of sample size and the target varying parameter can be obtained:
 
@@ -65,7 +65,7 @@ The **contParam** argument is used to specify the desired varying parameter, whi
 
 The figure below shows the **Cpow2** object:
 
-![Example 19 Cpow2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19Cpow2.png)
+![Example 19 Cpow2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex19/ex19Cpow2.png)
 
 The **paramVal** argument is used to provide the specific value of the target varying parameter, which is a sequence from 0.1 to 0.9 increased by 0.1 in this example. If the **contParam** argument has more than one target varying parameter, the **paramVal** argument must be specified in a list with an appropriate name of the list:
 
@@ -74,7 +74,7 @@ The **paramVal** argument is used to provide the specific value of the target va
 
 The figure below shows the **Cpow3** object:
 
-![Example 19 Cpow3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19Cpow3.png)
+![Example 19 Cpow3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex19/ex19Cpow3.png)
 
 The power table obtained from the **getPower** function can be used to find the sample size value that provides the power of 0.80 given each value of the regression coefficient by the **findPower** function:
 
@@ -82,7 +82,7 @@ The power table obtained from the **getPower** function can be used to find the 
 
 The figure below shows the screen provided by the **findPower** function for sample size:
 
-![Example 19 findpower](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19findPower1.png)
+![Example 19 findpower](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex19/ex19findPower1.png)
 
 Note that 1 is the index of the sample size column. The regression coefficient value that provides the power 0.80 given each value of sample size can be calculated:
 
@@ -90,7 +90,7 @@ Note that 1 is the index of the sample size column. The regression coefficient v
 
 The figure below shows the screen of several rows provided by the **findPower** function for regression coefficients:
 
-![Example 19 findpower2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19findPower2.png)
+![Example 19 findpower2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex19/ex19findPower2.png)
 
 Note that 2 is the index of the **"BE2_1"** column. The power graphs of the regression coefficient from Factor 1 to Factor 2 and the factor loading from Factor 2 to Indicator 10 against the sample size and the regression coefficient can be built by the **plotPower** function:
 
@@ -98,7 +98,7 @@ Note that 2 is the index of the **"BE2_1"** column. The power graphs of the regr
 
 The figure below shows the graph provided by the **plotPower** function:
 
-![Example 19 plotpower](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19plotPower1.png)
+![Example 19 plotpower](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex19/ex19plotPower1.png)
 
 The **powerParam** argument is the parameter names that we wish to find the power from. The **contParam** argument is the parameter that we use as the varying parameter in the simulation.
 
@@ -108,6 +108,6 @@ The power can be plotted in a three-dimensional graph by specifying the **useCon
 
 The figure below shows the graph provided by the **plotPower** function by specifying **useContour** as **FALSE**:
 
-![Example 19 plotpower2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex19/ex19plotPower2.png)
+![Example 19 plotpower2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex19/ex19plotPower2.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex19/ex19.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex19/ex19.R) is the summary of the whole script in this example.
