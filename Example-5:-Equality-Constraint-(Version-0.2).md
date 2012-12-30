@@ -4,7 +4,7 @@ This example will show how to specify a full SEM model with random parameters an
 
 We will have two types of trivial misspecification in this model. First, all possible cross loadings are in a uniform distribution from -0.2 to 0.2. Second, all possible error correlations parameters are in a normal distribution with mean of 0 and _SD_ of 0.1.
 
-![Example 5 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex5/ex5model.png)
+![Example 5 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex5/ex5model.png)
 
 # Syntax
 
@@ -65,7 +65,7 @@ Now, all matrices are set up. The **simSetSEM** function will be used to create 
 
 Now, we will create the equality constraint object to equate the two factor loadings. In a single group model as in this example, a matrix is needed for each equality constraint. The number of rows in this matrix is the number of constrained parameters in each equality constraint. The number of columns is two representing the row and the column of the target matrices. The row name represents the name of the target matrices. In this example, the equality constraint matrix should be
 
-![Example 5 Constraint Y](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex5/ex5constraintY.png)
+![Example 5 Constraint Y](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex5/ex5constraintY.png)
 
 This means that the element (7, 3) in **LY** matrix equals the element (8, 3) in **LY** matrix. The syntax is:
 
@@ -81,7 +81,7 @@ Now, the equality constraint object can be created from this matrix by the **sim
 
 The figure below shows the screen provided by the **summary** function:
 
-![Example 5 Summary Constraint Y](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex5/ex5summaryconstraint.png)
+![Example 5 Summary Constraint Y](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex5/ex5summaryconstraint.png)
 
 The first arguments of this function are matrices representing equality constraints and the last argument is the type of analysis in the **modelType**. The possible values of the **modelType** attribute are **"CFA"**, **"Path"**, **"Path.exo"**, **"SEM"**, and **"SEM.exo"**, for each type of analysis.
 
@@ -106,9 +106,9 @@ Finally, the result object can be created by any possible combinations of the da
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 5 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex5/ex5fit.png)
+![Example 5 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex5/ex5fit.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex5/ex5.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex5/ex5.R) is the summary of the whole script in this example.
 
 # Remark
 
@@ -116,7 +116,7 @@ The figure below shows the graph provided by the **plotCutoff** function:
 
 If users wish to constrain all factor loadings within a same factor to be equal, we need multiple constraints. All three constraints are:
 
-![Example 5 Constraint X](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex5/ex5constraintX.png)
+![Example 5 Constraint X](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex5/ex5constraintX.png)
 
 To make this change, Lines 44-48 can be changed:
 
@@ -140,7 +140,7 @@ The first three arguments of the **simEqualCon** function is each equality const
 
 The figure below shows the screen provided by the **summary** function:
 
-![Example 5 Summary Constraint X](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex5/ex5summaryconstraintX.png)
+![Example 5 Summary Constraint X](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex5/ex5summaryconstraintX.png)
 
 ## Exogenous Side
 
