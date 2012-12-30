@@ -4,11 +4,11 @@ This example model has three factor each measured over three timepoints (a cross
 
 Each factor has three indicators each. Factor loadings range from 0.5 to 0.7. The factor loadings from the same factor and the same indicator are constant across time. Measurement error variance values are set such that the indicator variances will equal 1. The measurement errors from the same indicators are the same across time. The first-order measurement error correlation from the same indicators is 0.2 and the second-order error correlation is 0.04. The relationship is shown in the figure below.
 
-![Example 16 Model 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex16/ex16modelgen.png)
+![Example 16 Model 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex16/ex16modelgen.png)
 
 Then, the data will be analyzed by two models. First, the simulated data are analyzed by longitudinal mediation model described above. Second, the only data from Time 3 are observed. We analyze it by cross-sectional mediation analysis as the model described below.
 
-![Example 16 Model 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex16/ex16modelrun.png)
+![Example 16 Model 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex16/ex16modelrun.png)
 
 # Syntax
 
@@ -215,7 +215,7 @@ The data object, model object, and result object are specified:
 
 The figure below shows the graph provided by the **plotCutoff** function of the first analysis model:
 
-![Example 16 SSD 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex16/ex16fit1.png)
+![Example 16 SSD 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex16/ex16fit1.png)
 
 The longitudinal mediation model has been specified. The model object used to analyze data by cross-sectional mediation model is specified:
 
@@ -236,11 +236,11 @@ The longitudinal mediation model has been specified. The model object used to an
 
 The figure below shows the graph provided by the **plotCutoff** function of the second analysis model:
 
-![Example 16 SSD 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex16/ex16fit2.png)
+![Example 16 SSD 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex16/ex16fit2.png)
 
 Note that the **indLab** argument in the **simModel** function is used to extract the variables from the third timepoint.
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex16/ex16.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex16/ex16.R) is the summary of the whole script in this example.
 
 # Remarks
 
