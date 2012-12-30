@@ -4,7 +4,7 @@ In this example, we will focus on a special kind of CFA: a growth curve model. T
 
 In this model, we will add a trivial misspecification. In other words, we will specify a model such that the specified model is a good (but not perfect) approximation of the desired population. For example, the changes in the population model may not exactly follow a linear trend but the specification as a linear trend is still a good approximation of the population model. As shown in the Figure shown below, we will add a minor model misspecification that the factor loadings from the slope factor to the indicators representing Time 2 and 3 deviated from 1 and 2 by ±0.1. For example, (0, 0.9, 2.05, 3) or (0, 1.05, 1.94, 3) are the examples of the population model which is well approximated by (0, 1, 2, 3).
 
-![Example 3 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex3/ex3model.png)
+![Example 3 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex3/ex3model.png)
 
 # Syntax
 
@@ -64,7 +64,7 @@ As the previous example, the data, model, and result objects are specified:
 
 The figure below shows the graph provided by the **plotCutoff** function for the result object without model misspecification:
 
-![Example 3 SSD without misspecification](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex3/ex3fit.png)
+![Example 3 SSD without misspecification](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex3/ex3fit.png)
 
 This example uses a sample size of 300 and 1000 replications. The next step is to add trivial misspecification. That is, the factor loadings from the slope factor to the indicators representing Times 2 and 3 vary ±0.1. Thus, we need to make an object representing the variation. This object is called a distribution object. For this example, the uniform distribution with lower bound of -0.1 and upper bound of 0.1 is needed. This is specified by the **simUnif** function:
 
@@ -80,7 +80,7 @@ We can also use **summary** function to see the specification of this object. We
 
 The figure below shows the graph provided by the **plotDist** function for the uniform distribution object:
 
-![Example 3 Uniform Distribution](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex3/ex3distunif.png)
+![Example 3 Uniform Distribution](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex3/ex3distunif.png)
 
 Next, we need to apply the distribution object to the desired parameters in the model. We need to apply the uniform distribution object to the factor loadings from the slope factor to the indicators representing Times 2 and 3. Therefore, we need to create a factor loading matrix and put the distribution object into the factor loading matrix. The process is similar to building the **simMatrix** object. The only difference is to use the distribution object name in the parameter/starting values matrix:
 
@@ -105,11 +105,11 @@ The parameters from the misspecification set will added on top of the population
 
 The figure below shows the graph provided by the **plotCutoff** function for the result object with trivial misspecification:
 
-![Example 3 SSD with misspecification](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex3/ex3fitmis.png)
+![Example 3 SSD with misspecification](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex3/ex3fitmis.png)
 
 The fit indices cutoffs from the simulation results without the trivial misspecification is more stringent than from the simulation result with the trivial misspecification.
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex3/ex3.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex3/ex3.R) is the summary of the whole script in this example.
 
 # Remarks
 
