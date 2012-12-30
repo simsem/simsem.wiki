@@ -4,7 +4,7 @@ This example will show the power in rejecting misspecified model when the sample
 
 For both models, the regression coefficients are 0.4, there are no residual correlations, and the residual variances are the values making the total indicator variances equal to 1. The trivial misspecification added to the datasets created by both models are the random small direct effects of normal distribution with the mean of 0 and standard deviation of 0.05. We will see the proportion of datasets created from the alternative model rejected when fitting the null model given each sample size and percent missing. 
 
-![Example 21 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex21/ex21model.png)
+![Example 21 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex21/ex21model.png)
 
 # Syntax
 
@@ -77,11 +77,11 @@ From here, we can find cutoffs or plot cutoffs of the correct population model:
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 21 Null SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex21/ex21fit1.png)
+![Example 21 Null SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex21/ex21fit1.png)
 
 The figure below shows the graph provided by the **plotCutoff** function when **useContour=FALSE**:
 
-![Example 21 Null SSD 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex21/ex21fit2.png)
+![Example 21 Null SSD 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex21/ex21fit2.png)
 
 We can find the proportion of samples from the alternative model that was rejected in a given combination of sample size and percent missing completely at random by the **getPowerFit** function as
 
@@ -91,7 +91,7 @@ The first argument is the result object based on the alternative model or the mo
 
 The figure below shows the graph provided by the **getPowerFit** function:
 
-![Example 21 Power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex21/ex21getPower1.png)
+![Example 21 Power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex21/ex21getPower1.png)
 
 If the fit indices cutoffs are known, we can find the power by
 
@@ -101,7 +101,7 @@ The **condCutoff** means whether the given cutoffs are sample size and percent m
 
 The figure below shows the graph provided by the **getPowerFit** function when the cutoffs are specified:
 
-![Example 21 Power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex21/ex21getPower2.png)
+![Example 21 Power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex21/ex21getPower2.png)
 
 The power can be plotted against the sample size and percent missing by a contour plot or a perspective plot (**useContour=TRUE**):
 
@@ -112,11 +112,11 @@ The resulting plots are logistic curves predicting the significance result by th
 
 The figure below shows the graph provided by the **plotPower** function when **useContour=TRUE**:
 
-![Example 21 Power Plot 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex21/ex21power1.png)
+![Example 21 Power Plot 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex21/ex21power1.png)
 
 The figure below shows the graph provided by the **plotPower** function when **useContour=FALSE**:
 
-![Example 21 Power Plot 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex21/ex21power2.png)
+![Example 21 Power Plot 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex21/ex21power2.png)
 
 Note that the package currently cannot plot overlapping three-dimensional scatterplots. Thus, the option **logistic=FALSE** is not applicable for two varying parameters.
 
@@ -127,7 +127,7 @@ We may set a priori cutoffs, such as RMSEA < .05, CFI > .95, TLI > .95, and SRMR
 
 The figure below shows the graph provided by the **getPowerFit** function when the a priori cutoffs are specified:
 
-![Example 21 Power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex21/ex21getPower3.png)
+![Example 21 Power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex21/ex21getPower3.png)
 
 The power using a priori cutoffs can be plotted:
 
@@ -136,10 +136,10 @@ The power using a priori cutoffs can be plotted:
 
 The figure below shows the logistic plot provided by the **plotPower** function with **cutoff2** when **useContour=TRUE**:
 
-![Example 21 Power Plot 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex21/ex21power3.png)
+![Example 21 Power Plot 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex21/ex21power3.png)
 
 The figure below shows the overlapping scatterplots provided by the **plotPower** function with **cutoff2** when **useContour=FALSE**:
 
-![Example 21 Power Plot 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex21/ex21power4.png)
+![Example 21 Power Plot 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex21/ex21power4.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex21/ex21.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex21/ex21.R) is the summary of the whole script in this example.
