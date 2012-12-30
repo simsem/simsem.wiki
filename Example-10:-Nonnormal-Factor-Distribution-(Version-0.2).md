@@ -6,7 +6,7 @@ We will consider a SEM model with four factors and three indicators each. The fi
 
 There are three types of misspecification imposed here. First, the cross loadings ranges from -0.3 to 0.3 in uniform distribution. Second, the error correlations range in normal distribution with the mean of 0 and standard deviation of 0.1. Third, the direct effects are ranged from -0.1 to 0.1 in uniform distribution. The marginal distributions of the exogenous factors are chi-squared distribution with the degree of freedom of 5. The distributions of residuals of endogenous factors are normally distributed.
 
-![Example 10 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex10/ex10model.png)
+![Example 10 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex10/ex10model.png)
 
 # Syntax
 
@@ -89,9 +89,9 @@ The result object can be specified and investigated:
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 10 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex10/ex10fit.png)
+![Example 10 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex10/ex10fit.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex10/ex10.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex10/ex10.R) is the summary of the whole script in this example.
 
 # Remarks
 
