@@ -2,7 +2,7 @@
 
 This example will show how to make the simulation study such that both sample size and percent completely missing at random are not equal across replications. That is, the sample size is increasing from 50 to 500 by 5 and the percent completely missing at random could be 0, 0.1, 0.2, 0.3, or 0.4. Then, we will find the combination of sample size and percent completely missing at random values that the power of a given parameter is equal to .8 and the fit indices cutoff of the estimated sample size value. The model in this example is the conditional growth curve model. That is, the model is the growth curve model from Example 3. The intercept and the slope factors are predicted by a grouping variable. The grouping variable has two conditions with equal probability (the average and the variance of the binary variable are 0.5 and 0.25). The effects of the grouping variables onto the intercept and slope are 0.5 and 0.1. We will find the power in detecting these two effects.
 
-![Example 18 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18model.png)
+![Example 18 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex18/ex18model.png)
 
 # Syntax
 
@@ -92,9 +92,9 @@ The **pmMCAR** argument is the values of percent completely missing at random. N
 
 The figure below shows the screen provided by the **summary** function:
 
-![Example 18 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18summary1.png)
+![Example 18 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex18/ex18summary1.png)
 
-![Example 18 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18summary2.png)
+![Example 18 summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex18/ex18summary2.png)
 	
 The cutoffs given the value of sample size and percent completely missing at random can be plotted by the **plotCutoff** function:
 
@@ -102,13 +102,13 @@ The cutoffs given the value of sample size and percent completely missing at ran
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 18 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18plotcutoff1.png)
+![Example 18 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex18/ex18plotcutoff1.png)
 
 The cutoff can be plotted in a three-dimensional graph by specifying the **useContour** argument as **FALSE**:
 
 The figure below shows the graph provided by the **plotCutoff** function by specifying **useContour** as **FALSE**:
 
-![Example 18 SSD2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18plotcutoff2.png)
+![Example 18 SSD2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex18/ex18plotcutoff2.png)
 
 We can also use the **getCutoff** functions to find the cutoff given the specific value of sample size and percent missing completely at random.
 
@@ -121,13 +121,13 @@ The power of each parameter given each combination of sample size and percent mi
 
 The figure below shows the first six rows of the **Cpow** object:
 
-![Example 18 Cpow](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18Cpow.png)
+![Example 18 Cpow](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex18/ex18Cpow.png)
 
     Cpow2 <- getPower(Output, nVal = 200, pmMCARval=0.35)
 
 The figure below shows the **Cpow2** object:
 
-![Example 18 Cpow2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18Cpow2.png)
+![Example 18 Cpow2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex18/ex18Cpow2.png)
 	
 The **nVal** and **pmMCARval** arguments are used to find the power of each parameter on the specific values of sample size and percent missing completely at random specifically.
 	
@@ -137,7 +137,7 @@ The power table obtained from the **getPower** function can be used to find the 
 
 The figure below shows the screen provided by the **findPower** function for sample size:
 
-![Example 18 findpower](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18findpower1.png)
+![Example 18 findpower](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex18/ex18findpower1.png)
 
 The percent missing completely at random value that provides the power 0.80 given each value of sample size can be calculated:
 
@@ -145,7 +145,7 @@ The percent missing completely at random value that provides the power 0.80 give
 	
 The figure below shows the screen provided by the **findPower** function for percent missing completely at random:
 
-![Example 18 findpower2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18findpower2.png)
+![Example 18 findpower2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex18/ex18findpower2.png)
 
 The power graphs of the regression coefficients from the grouping variable against the sample size and percent completely missing at random can be built by the **plotPower** function:
 
@@ -153,7 +153,7 @@ The power graphs of the regression coefficients from the grouping variable again
 
 The figure below shows the graph provided by the **plotPower** function:
 
-![Example 18 plotpower](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18plotpower1.png)
+![Example 18 plotpower](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex18/ex18plotpower1.png)
 
 The power can be plotted in a three-dimensional graph by specifying the **useContour** argument as **FALSE**:
 
@@ -161,9 +161,9 @@ The power can be plotted in a three-dimensional graph by specifying the **useCon
 
 The figure below shows the graph provided by the **plotPower** function by specifying **useContour** as **FALSE**:
 
-![Example 18 plotpower2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex18/ex18plotpower2.png)
+![Example 18 plotpower2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex18/ex18plotpower2.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex18/ex18.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex18/ex18.R) is the summary of the whole script in this example.
 
 # Remarks
 
