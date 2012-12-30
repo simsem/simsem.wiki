@@ -6,7 +6,7 @@ The hypothesized model is a full mediation model (all black paths). Users might 
 
 In the population model, the mediator does not explain all effects from the independent variables to the dependent variable. The trivial misspecification in this model is the potential direct effects from Y1 and Y2 to Y4. These effects are specified in a uniform distribution with the lower and upper bounds of -0.1 and 0.1.
 
-![Example 4 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex4/ex4model.png)
+![Example 4 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex4/ex4model.png)
 
 # Syntax
 
@@ -66,15 +66,15 @@ The data object with trivial misspecification, the model object, and the result 
 	
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 4 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex4/ex4fit.png)
+![Example 4 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex4/ex4fit.png)
 
 The figure below shows the output of the **summary** function:
 
-![Example 4 Model Output](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex4/ex4summaryresult.png)
+![Example 4 Model Output](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex4/ex4summaryresult.png)
 
 The figure below shows the output of the **summaryParam** function:
 
-![Example 4 Model Output Parameter](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex4/ex4summaryparamresult.png)
+![Example 4 Model Output Parameter](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex4/ex4summaryparamresult.png)
 
 This example uses a sample size of 500 and uses 1000 replications. 
 
@@ -88,7 +88,7 @@ Note that the printout from the **summary** and **summaryParam** functions provi
 
 This printout is shown only when random parameters are specified. 
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex4/ex4.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex4/ex4.R) is the summary of the whole script in this example.
 
 # Remarks 
 
@@ -154,11 +154,11 @@ Notice that the output has three additional columns: the parameters underlying t
 
 The figure below shows the output of the **summary** function:
 
-![Example 4 Model Output of Single Dataset](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex4/ex4summarymodelout.png)
+![Example 4 Model Output of Single Dataset](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex4/ex4summarymodelout.png)
 
 The figure below shows the output of the **summaryParam** function:
 
-![Example 4 Model Output of Single Dataset Parameter](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex4/ex4summaryparammodelout.png)
+![Example 4 Model Output of Single Dataset Parameter](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex4/ex4summaryparammodelout.png)
 
 # Functions Review
 
