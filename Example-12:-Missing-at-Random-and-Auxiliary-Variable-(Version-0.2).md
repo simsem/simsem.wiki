@@ -4,7 +4,7 @@ This example will demonstrate how to model an auxiliary variable in the data and
 
 The model in this example is two-factor confirmatory factor analysis model with three indicators each. The factor loadings are uniformly distributed from 0.5 to 0.7. The factor correlation is uniformly distributed from 0.3 to 0.5. The error covariances are set to make the indicator variance of 1. Next, an auxiliary variable with a variance of 1 is included in the model and it correlates with measurement errors ranging from -0.4 to 0.4 based on a uniform distribution. For the model misspecification, the cross loadings range from -0.2 to 0.2 based on a uniform distribution. The overall percent of missing values is 10%. However, for each case the data may be missing if and only if the auxiliary-variable value is greater than 0.5. Because the auxiliary variable has the mean of 0 and the variance of 1, the auxiliary-variable value can be interpreted as standard score.
 
-![Example 12 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex12/ex12model.png)
+![Example 12 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex12/ex12model.png)
 
 # Syntax
 
@@ -80,7 +80,7 @@ To generate a dataset, impose missing values, and analyze the generated data. Th
 
 The figure below shows the screen provided by the **summary** function:
 
-![Example 12 summary modelOut](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex12/ex12summaryModelOut.png)
+![Example 12 summary modelOut](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex12/ex12summaryModelOut.png)
 
 The first line is to create data. The **dataOnly = FALSE** provides the data, population parameter values and other setups in the data generation as well. The second line imposes missing values on the data. The third line analyzes the data with a specified missing object. The list of auxiliary variables is the **cov** argument in the missing object. The fourth line summarizes the output from data analysis. In multiple imputation, all variables are used in the multiple imputation and the auxiliary variables will be excluded from the data analysis. If full information maximum likelihood is used (not specify the **numImps** argument in the missing object), the auxiliary variables will be included in the model. See Remarks for further details. 
 
@@ -93,13 +93,13 @@ The result object is specified and investigated:
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 12 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex12/ex12fit.png)
+![Example 12 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex12/ex12fit.png)
 
 The figure below shows the screen provided by the **summary** function from the result object:
 
-![Example 12 Summary Result](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex12/ex12summaryresult.png)
+![Example 12 Summary Result](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex12/ex12summaryresult.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex12/ex12.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex12/ex12.R) is the summary of the whole script in this example.
 
 # Remarks
 
