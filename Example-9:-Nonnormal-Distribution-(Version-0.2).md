@@ -6,7 +6,7 @@ This package uses Gaussian copula. The underlying distribution among indicators 
 We will consider a CFA model with three factors and four indicators each. Factor loadings are .7. Error variances are .51. Factor correlation ranges from -0.5 to 0.5 in a uniform distribution. The model misspecification is that all cross loadings range from -0.3 to 0.3 in uniform distribution.
 We will make data have high kurtosis. Let Y1 to Y4 have _t_-distribution with degrees of freedom from 2 to 5. Let Y5 to Y8 have chi-square distribution with degrees of freedom from 3 to 6. Let Y9 to Y12 have chi-square distribution with degrees of freedom from 3 to 6 but flip them between right and left (i.e., from positively skewed to negatively skewed).  
 
-![Example 9 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex9/ex9model.png)
+![Example 9 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex9/ex9model.png)
 
 # Syntax
 
@@ -84,9 +84,9 @@ The result object can be specified and investigated:
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 9 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex9/ex9fit.png)
+![Example 9 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex9/ex9fit.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex9/ex9.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex9/ex9.R) is the summary of the whole script in this example.
 
 # Remarks
 
@@ -101,14 +101,14 @@ The data distribution object can be plotted by the **plotDist** function. Howeve
 
 The figure below shows the graph provided by the **plotDist** function with one dimension:
 
-![Example 9 Dist One Dimension](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex9/ex9plotdistgamma.png)
+![Example 9 Dist One Dimension](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex9/ex9plotdistgamma.png)
 
     object2 <- simDataDist(g21, n01)
     plotDist(object2, r=0.5)
 
 The figure below shows the graph provided by the **plotDist** function with two dimensions:
 
-![Example 9 Dist Two Dimensions](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex9/ex9plotdist1.png)
+![Example 9 Dist Two Dimensions](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex9/ex9plotdist1.png)
 
 Note that **simGamma** is the constructor of the random gamma distribution object. If we have the data object distribution with multiple variables already, we can select the variables by setting the **var** argument:
 
@@ -120,7 +120,7 @@ Note that **simGamma** is the constructor of the random gamma distribution objec
 
 The figure below shows the graph provided by the **plotDist** function with two dimensions and the **var** argument:
 
-![Example 9 Two Dimensions Var](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex9/ex9plotdist2.png)
+![Example 9 Two Dimensions Var](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex9/ex9plotdist2.png)
 
 ## Retain the Distribution Mean and Variance
 
