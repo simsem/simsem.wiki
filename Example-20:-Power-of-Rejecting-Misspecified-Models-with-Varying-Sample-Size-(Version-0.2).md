@@ -4,7 +4,7 @@ This example will show the power in rejecting misspecified model when the sample
 
 For both models, the factor loadings are 0.7, the factor correlations are 0.5, and the residual variance are the values making the total indicator variances equal to 1. The trivial misspecification added to the datasets created by both models are the random error correlation of normal distribution with the mean of 0 and standard deviation of 0.1. We will see the proportion of datasets created from the alternative model rejected when fitting the null model given each sample size. 
 
-![Example 20 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20model.png)
+![Example 20 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex20/ex20model.png)
 
 # Syntax
 
@@ -65,7 +65,7 @@ From here, we can find cutoffs or plot cutoffs of the correct population model:
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
-![Example 20 Null SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20fit.png)
+![Example 20 Null SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex20/ex20fit.png)
 
 We can find the proportion of samples from the alternative model that was rejected in a given value of sample size by the **getPowerFit** function as
 
@@ -75,7 +75,7 @@ The first argument is the result object based on the alternative model or the mo
 
 The figure below shows the graph provided by the **getPowerFit** function:
 
-![Example 20 Power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20getPower1.png)
+![Example 20 Power 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex20/ex20getPower1.png)
 
 If the fit indices cutoffs are known, we can find the power by
 
@@ -85,7 +85,7 @@ The **cutoff** argument is the vector of fit indices cutoffs. The **condCutoff**
 
 The figure below shows the graph provided by the **getPowerFit** function when the cutoffs are specified:
 
-![Example 20 Power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20getPower12.png)
+![Example 20 Power 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex20/ex20getPower12.png)
 
 The power can be plotted against the sample size, which is the only varying parameter:
 
@@ -95,7 +95,7 @@ The resulting plot is a logistic curve predicting the significance result by the
 
 The figure below shows the graph provided by the **plotPower** function:
 
-![Example 20 Power Plot 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20power1.png)
+![Example 20 Power Plot 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex20/ex20power1.png)
 
 Users may plot overlapping scatterplots to investigate the actual distributions of fit indices in both models given sample size values by specifying **logistic** argument as **FALSE** in the **plotPowerFit** function.
 
@@ -103,7 +103,7 @@ Users may plot overlapping scatterplots to investigate the actual distributions 
 
 The figure below shows the graph provided by the **plotPower** function when **logistic=FALSE**:
 
-![Example 20 Power Plot 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20power2.png)
+![Example 20 Power Plot 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex20/ex20power2.png)
 
 We may set a priori cutoffs, such as RMSEA < .05, CFI > .95, TLI > .95, and SRMR < .06, and use these cutoffs to find the power:
 
@@ -112,7 +112,7 @@ We may set a priori cutoffs, such as RMSEA < .05, CFI > .95, TLI > .95, and SRMR
 
 The figure below shows the graph provided by the **getPowerFit** function when the a priori cutoffs are specified:
 
-![Example 20 Power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20getPower2.png)
+![Example 20 Power 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex20/ex20getPower2.png)
 
 The power using a priori cutoffs can be plotted:
 
@@ -121,10 +121,10 @@ The power using a priori cutoffs can be plotted:
 
 The figure below shows the logistic plot provided by the **plotPower** function with **cutoff2**:
 
-![Example 20 Power Plot 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20power3.png)
+![Example 20 Power Plot 3](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex20/ex20power3.png)
 
 The figure below shows the overlapping scatterplots provided by the **plotPower** function with **cutoff2**:
 
-![Example 20 Power Plot 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/ex20/ex20power4.png)
+![Example 20 Power Plot 4](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version02/ex20/ex20power4.png)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/ex20/ex20.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version02/ex20/ex20.R) is the summary of the whole script in this example.
