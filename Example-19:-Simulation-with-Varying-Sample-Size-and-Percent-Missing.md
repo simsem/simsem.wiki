@@ -71,7 +71,7 @@ Binomial distribution and normal distribution are specified in the data distribu
 
 The result object can be specified:
 
-    Output <- sim(NULL, n=seq(50, 500, 5), LCA.Model, pmMCAR=seq(0, 0.4, 0.1), sequential=TRUE, 
+    Output <- sim(NULL, n=50:500, LCA.Model, pmMCAR=seq(0, 0.4, 0.1), sequential=TRUE, 
         facDist=facDist)
 
 The **facDist** argument is specified for the factor distribution. The **pmMCAR** argument is the values of percent completely missing at random. Notice that both sample size and percent completely missing at random are vectors. The total number of replications is the product of the length of both vectors. That is, the function will run the replications of all factorial combination of sample size and percent missing completely at random. The result object can be summarized:
