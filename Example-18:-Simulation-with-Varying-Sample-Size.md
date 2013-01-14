@@ -80,7 +80,7 @@ The sample size that provides power of 0.8 in detecting factor correlation is 62
 
 The first argument is the power table obtained by the **getPower** function. The second argument is the target varying parameter, which is sample size. This argument can be specified as 1 (as the index of the sample size) or **"iv.N"** (for the full first column name). The third argument is the desired power. We may plot the power of target parameters when the sample size is varying by the **plotPower** function:
 
-    plotPower(Output, powerParam=c("1.f1=~y1", "1.f2~~f1"))
+    plotPower(Output, powerParam=c("f1=~y1", "f2~~f1"))
 
 The figure below shows the graph provided by the **plotCutoff** function:
 
