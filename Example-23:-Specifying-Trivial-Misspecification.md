@@ -239,7 +239,7 @@ We can use **summaryPopulation**, **summaryMisspec**, and **summaryFit** to extr
 
 We can also use **plotMisfit** function to investigate the relationship between the value of misspecification (e.g., cross loadings) with the population fit index:
 
-    plotMisfit(simOut4, misParam = "1.f1=~x9")
+    plotMisfit(simOut4, misParam = "f1=~x9")
 
 The first argument is the parameter result object. The second argument is the target misspecified parameter.
 
