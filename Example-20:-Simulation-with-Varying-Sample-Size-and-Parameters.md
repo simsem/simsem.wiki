@@ -48,15 +48,15 @@ The cutoff given the specific value of sample size can be obtained by the **getC
 
 The power of each parameter when both sample size and the target parameter (regression coefficient from Factor 1 to Factor 2) are varying can be obtained by the **getPower** function:
 
-    Cpow <- getPower(Output, contParam = "1.f2~f1")
+    Cpow <- getPower(Output, contParam = "f2~f1")
 
 The figure below shows the first six rows of the **Cpow** object:
 
 ![Example 20 Cpow](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex20/ex20Cpow.png)
 
-The **contParam** argument is used to specify the desired varying parameter, which is **"1.f2~f1"** in this example. The power of parameters given a specific value of sample size and the target varying parameter can be obtained:
+The **contParam** argument is used to specify the desired varying parameter, which is **"f2~f1"** in this example. The power of parameters given a specific value of sample size and the target varying parameter can be obtained:
 
-    Cpow2 <- getPower(Output, contParam = "1.f2~f1", nVal = 200, paramVal = seq(0.1, 0.9, 0.1))
+    Cpow2 <- getPower(Output, contParam = "f2~f1", nVal = 200, paramVal = seq(0.1, 0.9, 0.1))
 
 The figure below shows the **Cpow2** object:
 
@@ -64,8 +64,8 @@ The figure below shows the **Cpow2** object:
 
 The **paramVal** argument is used to provide the specific value of the target varying parameter, which is a sequence from 0.1 to 0.9 increased by 0.1 in this example. If the **contParam** argument has more than one target varying parameter, the **paramVal** argument must be specified in a list with an appropriate name of the list:
 
-    targetVal <- list("1.f2~f1" = seq(0.1, 0.9, 0.1), "1.f1=~y1" = c(0.5, 0.7))
-    Cpow3 <- getPower(Output, contParam = c("1.f2~f1", "1.f1=~y1"), nVal = 200, paramVal = targetVal)
+    targetVal <- list("f2~f1" = seq(0.1, 0.9, 0.1), "f1=~y1" = c(0.5, 0.7))
+    Cpow3 <- getPower(Output, contParam = c("f2~f1", "f1=~y1"), nVal = 200, paramVal = targetVal)
 
 The figure below shows the **Cpow3** object:
 
@@ -87,9 +87,9 @@ The figure below shows the screen of several rows provided by the **findPower** 
 
 ![Example 20 findpower2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex20/ex20findPower2.png)
 
-Note that 2 is the index of the **"1.f2~f1"** column. The power graphs of the regression coefficient from Factor 1 to Factor 2 and the factor loading from Factor 2 to Indicator 10 against the sample size and the regression coefficient can be built by the **plotPower** function:
+Note that 2 is the index of the **"f2~f1"** column. The power graphs of the regression coefficient from Factor 1 to Factor 2 and the factor loading from Factor 2 to Indicator 10 against the sample size and the regression coefficient can be built by the **plotPower** function:
 
-    plotPower(Output, powerParam = c("1.f2~f1", "1.f2=~y10"), contParam = "1.f2~f1")
+    plotPower(Output, powerParam = c("f2~f1", "f2=~y10"), contParam = "f2~f1")
 
 The figure below shows the graph provided by the **plotPower** function:
 
@@ -99,7 +99,7 @@ The **powerParam** argument is the parameter names that we wish to find the powe
 
 The power can be plotted in a three-dimensional graph by specifying the **useContour** argument as **FALSE**:
 
-    plotPower(Output, powerParam = c("1.f2~f1", "1.f2=~y10"), contParam = "1.f2~f1", useContour=FALSE)
+    plotPower(Output, powerParam = c("f2~f1", "f2=~y10"), contParam = "f2~f1", useContour=FALSE)
 
 The figure below shows the graph provided by the **plotPower** function by specifying **useContour** as **FALSE**:
 
