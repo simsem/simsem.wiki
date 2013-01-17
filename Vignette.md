@@ -1,12 +1,20 @@
 # Contents
 
-## simsem version 0.3 or higher
+## Introduction
 
-* [Example 1: Getting Started](https://github.com/simsem/simsem/wiki/Example-1:-Getting-Started)
-* [Example 2: Covariance Matrix Specification](https://github.com/simsem/simsem/wiki/Example-2:-Covariance-Matrix-Specification)
-* [Example 3: Model Misspecification](https://github.com/simsem/simsem/wiki/Example-3:-Model-Misspecification)
-* [Example 4: Random Parameters](https://github.com/simsem/simsem/wiki/Example-4:-Random-Parameters)
-* [Example 5: Equality Constraint](https://github.com/simsem/simsem/wiki/Example-5:-Equality-Constraint)
+simsem provides two methods for running a simulation. First, simsem provides a model specification framework by matrices. The framework is designed to have additional features that current SEM packages do not have (e.g., random parameters, sophisticated model misspecification, nonnormal factor distribution, and fixed covariate data). Second, simsem can take lavaan syntax in data generation and data analysis in running a simulation. This approach is easier for those who are familiar with lavaan. The following document will show the advantages and disadvantages of both approaches.
+
+* [Two styles of running simulation in simsem]
+
+This vignette is organized in examples. New users are recommended to read (or skim) at the starred examples. The first part is the list of examples using matrix specification. The second part is the list of examples using lavaan syntax. The third part is the list of examples for simsem version 0.2 (or lower).
+
+## simsem matrix specification (version 0.3 or higher)
+
+* [Example 1: Getting Started*](https://github.com/simsem/simsem/wiki/Example-1:-Getting-Started)
+* [Example 2: Covariance Matrix Specification*](https://github.com/simsem/simsem/wiki/Example-2:-Covariance-Matrix-Specification)
+* [Example 3: Model Misspecification*](https://github.com/simsem/simsem/wiki/Example-3:-Model-Misspecification)
+* [Example 4: Random Parameters*](https://github.com/simsem/simsem/wiki/Example-4:-Random-Parameters)
+* [Example 5: Equality Constraint*](https://github.com/simsem/simsem/wiki/Example-5:-Equality-Constraint)
 * [Example 6: Multiple Groups](https://github.com/simsem/simsem/wiki/Example-6:-Multiple-Groups)
 * [Example 7: Analyzing Real Data and then Run Monte Carlo Simulation](https://github.com/simsem/simsem/wiki/Example-7:-Analyzing-Real-Data-and-then-Run-Monte-Carlo-Simulation)
 * [Example 8: Missing Data Handling](https://github.com/simsem/simsem/wiki/Example-8:-Missing-Data-Handling)
@@ -28,6 +36,34 @@
 * [Example 24: Nested Model Comparison](https://github.com/simsem/simsem/wiki/Example-24:-Nested-Model-Comparison)
 * [Example 25: Nested Model Comparison with Varying Sample Size](https://github.com/simsem/simsem/wiki/Example-25:-Nested-Model-Comparison-with-Varying-Sample-Size)
 * [Example 26: Nested Model Comparison with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/wiki/Example-26:-Nested-Model-Comparison-with-Varying-Sample-Size-and-Percent-Missing)
+* [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
+
+## lavaan syntax specification (version 0.5 or higher)
+
+(The number listed follows the order of examples in the simsem matrix specification)
+
+* [Example 2: Getting Started*]
+* [Example 5: Equality Constraint*]
+* [Example 6: Multiple Groups]
+* [Example 7: Analyzing Real Data and then Run Monte Carlo Simulation]
+* [Example 8 Missing Data Handling]
+* [Example 9 Planned Missing Design]
+* [Example 10: Missing at Random and Auxiliary Variable]
+* [Example 11: Power Analysis in Model Evaluation]
+* [Example 12: Nonnormal Distribution]
+* [Example 14: Single Indicator]
+* [Example 15: Analyzing Real Data with Multiple Imputation]
+* [Example 16: Modeling a Covariate]
+* [Example 17: Select a Set of Variables for Analysis]
+* [Example 18: Simulation with Varying Sample Size]
+* [Example 19: Simulation with Varying Sample Size and Percent Missing]
+* [Example 20: Simulation with Varying Sample Size and Parameters]
+* [Example 21: Power of Rejecting Misspecified Models with Varying Sample Size]
+* [Example 22: Power of Rejecting Misspecified Models with Varying Sample Size and Percent Missing]
+* [Example 23: Specifying Trivial Misspecification]
+* [Example 24: Nested Model Comparison]
+* [Example 25: Nested Model Comparison with Varying Sample Size]
+* [Example 26: Nested Model Comparison with Varying Sample Size and Percent Missing]
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## simsemClassic or simsem version 0.2-*
