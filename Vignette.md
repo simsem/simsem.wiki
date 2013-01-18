@@ -59,7 +59,6 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example 19: Simulation with Varying Sample Size and Percent Missing]
 * [Example 21: Power of Rejecting Misspecified Models with Varying Sample Size]
 * [Example 22: Power of Rejecting Misspecified Models with Varying Sample Size and Percent Missing]
-* [Example 23: Specifying Trivial Misspecification]
 * [Example 24: Nested Model Comparison]
 * [Example 25: Nested Model Comparison with Varying Sample Size]
 * [Example 26: Nested Model Comparison with Varying Sample Size and Percent Missing]
