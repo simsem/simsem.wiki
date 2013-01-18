@@ -42,18 +42,18 @@ This vignette is organized in examples. New users are recommended to read (or sk
 
 (The number listed follows the order of examples in the simsem matrix specification)
 
-* [Example 2: Getting Started*]
-* [Example 5: Equality Constraint*]
-* [Example 6: Multiple Groups]
-* [Example 7: Analyzing Real Data and then Run Monte Carlo Simulation]
-* [Example 8 Missing Data Handling]
-* [Example 9 Planned Missing Design]
-* [Example 10: Missing at Random and Auxiliary Variable]
-* [Example 11: Power Analysis in Model Evaluation]
-* [Example 12: Nonnormal Distribution]
-* [Example 14: Single Indicator]
-* [Example 15: Analyzing Real Data with Multiple Imputation]
-* [Example 16: Modeling a Covariate]
+* [Example 2: Getting Started*](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex2/ex2.R)
+* [Example 5: Equality Constraint*](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex5/ex5.R)
+* [Example 6: Multiple Groups](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex6/ex6.R)
+* [Example 7: Analyzing Real Data and then Run Monte Carlo Simulation](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex7/ex7.R)
+* [Example 8 Missing Data Handling](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex8/ex8.R)
+* [Example 9 Planned Missing Design](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex9/ex9.R)
+* [Example 10: Missing at Random and Auxiliary Variable](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex10/ex10.R)
+* [Example 11: Power Analysis in Model Evaluation](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex11/ex11.R)
+* [Example 12: Nonnormal Distribution](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex12/ex12.R)
+* [Example 14: Single Indicator](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex14/ex14.R)
+* [Example 15: Analyzing Real Data with Multiple Imputation](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex15/ex15.R)
+* [Example 16: Modeling a Covariate](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex16/ex16.R)
 * [Example 17: Select a Set of Variables for Analysis]
 * [Example 18: Simulation with Varying Sample Size]
 * [Example 19: Simulation with Varying Sample Size and Percent Missing]
