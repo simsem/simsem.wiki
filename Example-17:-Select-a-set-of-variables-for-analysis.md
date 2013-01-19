@@ -98,7 +98,7 @@ The measurement error correlation matrix is specified:
 
 Here is a tricky part. For data generation, the residual factor variances at Time 2 and Time 3 are equally constrained and the the total factor variances at Time 2 are 1. Therefore, the _VE_ object is used to set the total factor variance and equality constraints are applied here as well. In the default setting, the equality constraints will be applied to the total variance. We will show later that the residual variances can be equally constrained instead.
 
-    VE <- bind(c(NA, NA, NA, "con15", "con16", "con17", "con15", "con16", "con17"), 1)
+    VE <- bind(c(1, 1, 1, "con15", "con16", "con17", "con15", "con16", "con17"), 1)
 	
 The set of SEM object for the longitudinal mediation model is specified:
 
