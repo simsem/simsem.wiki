@@ -54,14 +54,14 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example 14: Single Indicator](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex14/ex14.R)
 * [Example 15: Analyzing Real Data with Multiple Imputation](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex15/ex15.R)
 * [Example 16: Modeling a Covariate](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex16/ex16.R)
-* [Example 17: Select a Set of Variables for Analysis]
-* [Example 18: Simulation with Varying Sample Size]
-* [Example 19: Simulation with Varying Sample Size and Percent Missing]
-* [Example 21: Power of Rejecting Misspecified Models with Varying Sample Size]
-* [Example 22: Power of Rejecting Misspecified Models with Varying Sample Size and Percent Missing]
-* [Example 24: Nested Model Comparison]
-* [Example 25: Nested Model Comparison with Varying Sample Size]
-* [Example 26: Nested Model Comparison with Varying Sample Size and Percent Missing]
+* [Example 17: Select a Set of Variables for Analysis](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex17/ex17.R)
+* [Example 18: Simulation with Varying Sample Size](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex18/ex18.R)
+* [Example 19: Simulation with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex19/ex19.R)
+* [Example 21: Power of Rejecting Misspecified Models with Varying Sample Size](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex21/ex21.R)
+* [Example 22: Power of Rejecting Misspecified Models with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex22/ex22.R)
+* [Example 24: Nested Model Comparison](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex24/ex24.R)
+* [Example 25: Nested Model Comparison with Varying Sample Size](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex25/ex25.R)
+* [Example 26: Nested Model Comparison with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex26/ex26.R)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## simsemClassic or simsem version 0.2-*
