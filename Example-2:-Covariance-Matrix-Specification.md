@@ -148,6 +148,6 @@ The variable names must be specified in the model template by changing Line 23:
 
 The population data set should be provided in the _rawData_ argument in the **sim** function by changing Line 25:
 
-    Output <- sim(20, model = HS.Model, n = 200, rawData = popData)
+    Output <- sim(1000, model = HS.Model, n = 200, rawData = popData)
 
 Note that the _nRep_ and _n_ arguments must be specified and the _generate_ argument must not be specified. 
