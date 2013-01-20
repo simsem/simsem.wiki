@@ -54,7 +54,7 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example 13: Nonnormal Factor Distribution](https://github.com/simsem/simsem/wiki/Example-13:-Nonnormal-Factor-Distribution)
 * [Example 14: Single Indicator](https://github.com/simsem/simsem/wiki/Example-14:-Single-Indicator)
 * [Example 15: Analyzing Real Data with Multiple Imputation](https://github.com/simsem/simsem/wiki/Example-15:-Analyzing-Real-Data-with-Multiple-Imputation)
-* [Example 16: Modeling a Covariate](https://github.com/simsem/simsem/wiki/Example-16:-Modeling-a-Covariate)
+* [Example 16: Modeling an Endogenous Covariate](https://github.com/simsem/simsem/wiki/Example-16:-Modeling-an-Endogenous-Covariate)
 * [Example 17: Select a Set of Variables for Analysis](https://github.com/simsem/simsem/wiki/Example-17:-Select-a-set-of-variables-for-analysis)
 * [Example 18: Simulation with Varying Sample Size](https://github.com/simsem/simsem/wiki/Example-18:-Simulation-with-Varying-Sample-Size)
 * [Example 19: Simulation with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/wiki/Example-19:-Simulation-with-Varying-Sample-Size-and-Percent-Missing)
@@ -65,6 +65,9 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example 24: Nested Model Comparison](https://github.com/simsem/simsem/wiki/Example-24:-Nested-Model-Comparison)
 * [Example 25: Nested Model Comparison with Varying Sample Size](https://github.com/simsem/simsem/wiki/Example-25:-Nested-Model-Comparison-with-Varying-Sample-Size)
 * [Example 26: Nested Model Comparison with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/wiki/Example-26:-Nested-Model-Comparison-with-Varying-Sample-Size-and-Percent-Missing)
+* [Example 27: Analyzing Real Data for Nested Model Comparison](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version03/ex27/ex27.R)
+* [Example 28: Nonnested Model Comparison](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version03/ex28/ex28.R)
+* [Example XX: Modeling an Exogenous Covariate](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/covData.R)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## lavaan syntax specification (version 0.5 or higher)
@@ -82,7 +85,7 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example 12: Nonnormal Distribution](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex12/ex12.R)
 * [Example 14: Single Indicator](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex14/ex14.R)
 * [Example 15: Analyzing Real Data with Multiple Imputation](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex15/ex15.R)
-* [Example 16: Modeling a Covariate](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex16/ex16.R)
+* [Example 16: Modeling an Endogenous Covariate](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex16/ex16.R)
 * [Example 17: Select a Set of Variables for Analysis](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex17/ex17.R)
 * [Example 18: Simulation with Varying Sample Size](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex18/ex18.R)
 * [Example 19: Simulation with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex19/ex19.R)
@@ -91,6 +94,9 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example 24: Nested Model Comparison](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex24/ex24.R)
 * [Example 25: Nested Model Comparison with Varying Sample Size](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex25/ex25.R)
 * [Example 26: Nested Model Comparison with Varying Sample Size and Percent Missing](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex26/ex26.R)
+* [Example 27: Analyzing Real Data for Nested Model Comparison](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version05/ex27/ex27.R)
+* [Example 28: Nonnested Model Comparison](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version05/ex28/ex28.R)
+* [Example XX: Ordered Categorical Indicators](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/ordered.R)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## simsemClassic or simsem version 0.2-*
