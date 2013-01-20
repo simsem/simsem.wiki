@@ -57,7 +57,9 @@ After submitting this command, the program will simulate 1000 datasets and analy
 
 The figure below shows the output of the **summary** function:
 
-![Example 2 Result Object Summary](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version05/ex2/ex2result.png)
+![Example 2 Result Object Summary 1](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version05/ex2/ex2result1.png)
+
+![Example 2 Result Object Summary 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version05/ex2/ex2result2.png)
 
 The summary on the screen has mainly three sections: the fit indices cutoffs based on each alpha level, the summary of parameter estimates and standard errors, and the correlation among fit indices. For the cutoffs, note that the larger the alpha level, the more lenient the cutoffs are. For the parameter estimates and the standard errors, there are seven columns provided:
 
@@ -90,7 +92,13 @@ The result object are ready for creating the sampling distribution of fit indice
 
     getCutoff(Output, 0.05)
 
-The first argument is the result object. The second argument is the alpha level. You can see the sampling distribution of fit indices with the cutoffs in a set of figures:
+The first argument is the result object. The second argument is the alpha level. 
+
+The figure below shows the output of the **summaryParam** function:
+
+![Example 2 Get Cutoff](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version05/ex2/ex2getcutoff.png)
+
+You can see the sampling distribution of fit indices with the cutoffs in a set of figures:
 
     plotCutoff(Output, 0.05)
 
