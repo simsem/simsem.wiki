@@ -75,7 +75,7 @@ This vignette is organized in examples. New users are recommended to read (or sk
 (The number listed follows the order of examples in the simsem matrix specification)
 
 * [Example 2: Getting Started*](https://github.com/simsem/simsem/wiki/Example-2:-Getting-Started-%28lavaan-input%29)
-* [Example 5: Equality Constraint*](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex5/ex5.R)
+* [Example 5: Equality Constraint*](https://github.com/simsem/simsem/wiki/Example-5:-Equality-Constraint-%28lavaan-input%29)
 * [Example 6: Multiple Groups](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex6/ex6.R)
 * [Example 7: Analyzing Real Data and then Run Monte Carlo Simulation](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex7/ex7.R)
 * [Example 8 Missing Data Handling](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex8/ex8.R)
