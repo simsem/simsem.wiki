@@ -106,10 +106,12 @@ The summary on the screen has mainly three sections: the fit indices cutoffs bas
 2. _Estimate.SD_: Standard deviation of parameter estimates (the empirical standard errors)
 3. _Average.SE_: Average of standard errors of each parameter estimate
 4. _Power_: The proportion of significant parameter estimates
-5. _Average.Param_: Population parameter values underlying simulated data
-6. _Average.Bias_: Average relative bias of parameter estimates 
+5. _Std.Est_: Average of standardized parameter estimates
+6. _Std.SD_: Standard deviation of standardized parameter estimates (the empirical standard errors) 
+7. _Average.Param_: Population parameter values underlying simulated data
+8. _Average.Bias_: Average relative bias of parameter estimates 
 (relative bias = (population parameter - average parameter estimate)/ population parameter
-7. _Coverage_: Proportion replication with confidence intervals containing the population parameter values.
+9. _Coverage_: Proportion replication with confidence intervals containing the population parameter values.
 
 Those values in columns 5-7 have different meanings when parameters are treated as random, which are shown in the [Example 4](https://github.com/simsem/simsem/wiki/Example-4:-Random-Parameters). Note that we use the _lavaan_-style parameter names: `=~` is loading, `~~` is covariance, `~` is regression, and `~1` is intercept. By default, the indicator names are _y1_, _y2_, ... and the factor names are _f1_, _f2_, ... . Please see the remark below for how to change the indicator and factor labels. The number preceding all parameter names are the group numbers.
 
