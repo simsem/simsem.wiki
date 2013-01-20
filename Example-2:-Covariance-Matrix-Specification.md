@@ -110,3 +110,44 @@ Note that, in the script, four operators are allowed: `:=`, `==`, `>`, and `<`, 
 
     HS.Model <- model(LY=LY, PS=PS, TE=TE, AL=AL, TY=TY, modelType="CFA", con=con)
     Output <- sim(1000, HS.Model, n=200)
+
+## Use a list of sample data sets
+
+Instead of using the model template to generate data, users may provide a list of sample data sets across replications to run a simulation. For example, a list of sample data sets is created:
+
+    varnames <- c("x1", "x2", "x3", "x4", "x5", "x6", "x7", "x8", "x9")
+    cm <- cov(HolzingerSwineford1939[,varnames])
+    library(MASS)
+    dataList <- list()
+    for(i in 1:1000) {
+        dataList[[i]] <- mvrnorm(200, rep(0, 9), cm) 
+    }
+
+The variable names must be specified in the model template by changing Line 23:
+
+    HS.Model <- model(LY=LY, PS=PS, TE=TE, modelType="CFA", indLab=varnames)
+
+The list of sample data sets should be provided in the _rawData_ argument in the **sim** function by changing Line 25:
+
+    Output <- sim(NULL, model = HS.Model, rawData = dataList)
+
+Note that the _nRep_ argument must be specified as NULL, the _n_ argument must be not specified, and the _generate_ argument must not be specified. 
+
+## Use population data to run a simulation
+
+Instead of using the model template to generate data, users may provide a population data set. The simulation will be run by randomly drawing a sample with a specified sample size. For example, a population data set with 200,000 cases is created:
+
+    varnames <- c("x1", "x2", "x3", "x4", "x5", "x6", "x7", "x8", "x9")
+    cm <- cov(HolzingerSwineford1939[,varnames])
+    library(MASS)
+    popData <- mvrnorm(200000, rep(0, 9), cm) 
+
+The variable names must be specified in the model template by changing Line 23:
+
+    HS.Model <- model(LY=LY, PS=PS, TE=TE, modelType="CFA", indLab=varnames)
+
+The population data set should be provided in the _rawData_ argument in the **sim** function by changing Line 25:
+
+    Output <- sim(20, model = HS.Model, n = 200, rawData = popData)
+
+Note that the _nRep_ and _n_ arguments must be specified and the _generate_ argument must not be specified. 
