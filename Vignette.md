@@ -4,7 +4,36 @@
 
 simsem provides two methods for running a simulation. First, simsem provides a model specification framework by matrices. The framework is designed to have additional features that current SEM packages do not have (e.g., random parameters, sophisticated model misspecification, nonnormal factor distribution, and fixed covariate data). Second, simsem can take lavaan syntax in data generation and data analysis in running a simulation. This approach is easier for those who are familiar with lavaan. The following document will show the advantages and disadvantages of both approaches.
 
-* [Two styles of running simulation in simsem]
+### The advantages of simsem matrix style
+
+* Generate data based on standardized parameters
+* Data generation with random parameters
+* Data generation with model misspecification
+* Control the order of 1) finding unspecified parameters (e.g., find residual variances when total variances are specified), 2) imposing equality/nonlinear constraints, and 3) imposing model misspecification
+* Sequential method for data generation (generate data at the factor level and use them to create indicator data)
+* Nonnormal factor distribution and nonnormal error distribution
+* Create data based on exogenous covariates
+* Bollen-Stine bootstrap
+* Slightly faster
+
+### The advantages of the lavaan syntax style
+
+* Syntax-based input for both data generation and data analysis
+* Create endogenous ordered categorical variables
+
+### Common features for both styles
+
+* Parallel processing
+* Nonnormal indicator distribution (by copula or Vale and Maurelli's method)
+* Impose missing data (MCAR, MAR, or planned missing data)
+* Simulation with different samples or percent missing across replications
+* Nonlinear constraints and defined parameters
+* Generate data from lavaan output
+* Multiple imputation
+* Modeling auxiliary variables
+* Power analysis of the significance of parameter estimates and power analysis in rejecting bad models using absolute model fit, nested model comparison, or nonnested model comparison
+* Transform generated data and extract additional outputs
+* Run a simulation based on a population data set or a list of sample data sets
 
 This vignette is organized in examples. New users are recommended to read (or skim) at the starred examples. The first part is the list of examples using matrix specification. The second part is the list of examples using lavaan syntax. The third part is the list of examples for simsem version 0.2 (or lower).
 
