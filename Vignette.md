@@ -2,7 +2,7 @@
 
 ## Introduction
 
-simsem provides two methods for running a simulation. First, simsem provides a model specification framework by matrices. The framework is designed to have additional features that current SEM packages do not have (e.g., random parameters, sophisticated model misspecification, nonnormal factor distribution, and fixed covariate data). Second, simsem can take lavaan syntax in data generation and data analysis in running a simulation. This approach is easier for those who are familiar with lavaan. The following document will show the advantages and disadvantages of both approaches.
+simsem provides two methods for running a simulation. First, simsem provides a model specification framework by matrices. The framework is designed to have additional features that current SEM packages do not have (e.g., random parameters, sophisticated model misspecification, nonnormal factor distribution, and fixed covariate data). Second, simsem can take lavaan syntax in data generation and data analysis in running a simulation. This approach is easier for those who are familiar with lavaan. Here are the advantages and disadvantages of both approaches:
 
 ### The advantages of simsem matrix style
 
