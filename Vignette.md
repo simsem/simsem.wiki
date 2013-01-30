@@ -26,7 +26,7 @@ simsem provides three methods for running a simulation. First, simsem provides a
 * Create endogenous ordered categorical variables
 * Simulate data based on definition variables
 
-### Common features for both styles
+### Common features for all styles
 
 * Parallel processing
 * Nonnormal indicator distribution (by copula or Vale and Maurelli's method)
@@ -39,6 +39,7 @@ simsem provides three methods for running a simulation. First, simsem provides a
 * Power analysis of the significance of parameter estimates and power analysis in rejecting bad models using absolute model fit, nested model comparison, or nonnested model comparison
 * Transform generated data and extract additional outputs
 * Run a simulation based on a population data set or a list of sample data sets
+* Run a simulation until the specified number of convergent replications is obtained
 
 This vignette is organized in examples. New users are recommended to read (or skim) at the starred examples. The first part is the list of examples using matrix specification. The second part is the list of examples using lavaan syntax. The third part is the list of examples using OpenMx. The last part is the list of examples for simsem version 0.2 (or lower).
 
