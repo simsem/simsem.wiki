@@ -95,7 +95,7 @@ The figure below shows the screen provided by the **summary** function from the 
 
 To use the multiple imputation, the syntax in Line 24 can be specified as:
 
-    missmodel <- miss(pmMAR=0.1, cov=7, ignoreCols=8, threshold = 0.5, m=5)
+    missmodel <- miss(pmMAR=0.1, cov=7, threshold = 0.5, m=5)
 
 ## Methods to account for auxiliary variables
 
@@ -105,7 +105,7 @@ The techniques used to account for auxiliary variables in the full information m
 
 If we want to create data that the missingness depends on the value of an auxiliary variable but analyze the data by not accounting for the auxiliary variable, the syntax in Lines 33-35 can be changed to:
 
-    missmodel <- miss(pmMAR=0.1, cov=7, ignoreCols="group", threshold = 0.5, covAsAux=FALSE)
+    missmodel <- miss(pmMAR=0.1, cov=7, threshold = 0.5, covAsAux=FALSE)
     out <- analyze(CFA.Model, dat, miss=missmodel)
 
 The **covAsAux** argument in the **simMissing** function means to not include the specified covariate as auxiliary variable but treat as the real variable in data analysis. In other words, all seven variables are used in data analysis. Therefore, the **indLab** argument in the **model** function is used to extract only the first six variables in data analysis. By this way, the auxiliary variable will not be accounted, as well as analyzed, by model object.
