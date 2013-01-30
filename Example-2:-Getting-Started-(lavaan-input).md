@@ -1,6 +1,6 @@
 # Model Description
 
-This example is also a confirmatory factor analysis (CFA) model with three factors and three indicators each. All parameter estimates listed here are similar to the values obtained from the classic Holzinger and Swineford (1939) example (for further details see the lavaan package). All parameter estimates are provided in the Figure below.
+This example is a confirmatory factor analysis (CFA) model with three factors and three indicators each. All parameter estimates listed here are similar to the values obtained from the classic Holzinger and Swineford (1939) example (for further details see the lavaan package). All parameter estimates are provided in the Figure below.
 
 ![Example 2 Model](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version03/ex2/ex2model.png)
 
