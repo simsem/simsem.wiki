@@ -43,7 +43,7 @@ A Monte Carlo simulation can be implemented by the `sim` function:
 
     Output <- sim(1000, analyzeModel, n=200, generate=popModel, lavaanfun = "cfa")
 
-The first argument, `nRep`, is the number of replications. The second argument, `model`, is the data-analysis model. The `n` argument is a target sample size, The `generate` argument is the data-generation model. The `lavaanfun` argument is the function used in data analysis, which can be "cfa", "sem", "growth", or "lavaan". The default is the "lavaan" function.
+The first argument, `nRep`, is the number of replications. The second argument, `model`, is the data-analysis model. The `n` argument is a target sample size. The `generate` argument is the data-generation model. The `lavaanfun` argument is the function used in data analysis, which can be "cfa", "sem", "growth", or "lavaan". The default is the "lavaan" function.
 
 If researchers have additional arguments in the "cfa" function to be added, the researchers can simply list them in the `sim` function, such as
 
@@ -61,7 +61,7 @@ The figure below shows the output of the **summary** function:
 
 ![Example 2 Result Object Summary 2](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version05/ex2/ex2result2.png)
 
-The summary on the screen has mainly three sections: the fit indices cutoffs based on each alpha level, the summary of parameter estimates and standard errors, and the correlation among fit indices. For the cutoffs, note that the larger the alpha level, the more lenient the cutoffs are. For the parameter estimates and the standard errors, there are seven columns provided:
+The summary on the screen has mainly three sections: the fit indices cutoffs based on each alpha level, the summary of parameter estimates and standard errors, and the correlation among fit indices. For the cutoffs, note that the larger the alpha level, the more lenient the cutoffs are. For the parameter estimates and the standard errors, there are nine columns provided:
 
 1. _Estimate.Average_: Average of parameter estimates
 2. _Estimate.SD_: Standard deviation of parameter estimates (the empirical standard errors)
