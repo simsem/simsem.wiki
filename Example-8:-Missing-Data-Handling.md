@@ -56,14 +56,14 @@ Thus, the MTMM model is set up:
 
 Next, we need to specify a missing object. This object will indicate both the amount of missingness imposed in the simulated data and the method to handle missing data. The missing object can be made by the **miss** function:
 
-    miss.model <- miss(pmMCAR=0.2, ignoreCols="group", m=5)
+    miss.model <- miss(pmMCAR=0.2, m=5)
 
-The **pmMCAR** argument indicates the proportion of values in each variable that will be missing completely at random. The **ignoreCols** argument is the column which missing values are not imposed. When the **analyze** or **sim** function is used, the grouping variable is automatically put in the ignored variable list. The **m** argument is the number of imputations run on each simulated data set, which implies using the multiple imputation method in missing data handling. If the **m** argument is not specified (or set to 0), the missing data handling method will be full information maximum likelihood. Note that users may check the **runMI** function in the [semTools](https://github.com/simsem/semTools/wiki) package to analyze data with missing values by multiple imputation.
+The **pmMCAR** argument indicates the proportion of values in each variable that will be missing completely at random. The **m** argument is the number of imputations run on each simulated data set, which implies using the multiple imputation method in missing data handling. If the **m** argument is not specified (or set to 0), the missing data handling method will be full information maximum likelihood. Note that users may check the **runMI** function in the [semTools](https://github.com/simsem/semTools/wiki) package to analyze data with missing values by multiple imputation.
 
 We can create only one dataset, impose missing values, and analyze the data:
 
     dat <- generate(mtmm.model, 500)
-    dat <- impose(miss.model, dat) # Users may try not to put ignoreCols="group".
+    dat <- impose(miss.model, dat) 
     out <- analyze(mtmm.model, dat, miss=miss.model) 
 
 The **impose** function on the missing object with a dataset as the second argument will impose missing values on the data. The result is provided in **lavaan** format. Users may use `inspect(out, "impute")` to check the fraction missing information and others.
