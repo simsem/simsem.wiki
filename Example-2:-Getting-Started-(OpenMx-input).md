@@ -173,7 +173,7 @@ The default is to use the maximum numbers of the processors in the machine. The 
 
     Output <- sim(1000, popModel, n = 200, mxFit = TRUE, multicore=TRUE, numProc=2)
 
-[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/ex2/ex2.R) is the summary of the whole script in this example.
+[Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05mx/ex2/ex2.R) is the summary of the whole script in this example.
 
 # Remarks
 
