@@ -41,6 +41,8 @@ simsem provides three methods for running a simulation. First, simsem provides a
 * Run a simulation based on a population data set or a list of sample data sets
 * Run a simulation until the specified number of convergent replications is obtained
 
+User can generate data using one format and analyze data by a different format. See examples for [single group analysis](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/singleGroup.R) and [multiple group analysis](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/multipleGroup.R).
+
 This vignette is organized in examples. New users are recommended to read (or skim) at the starred examples. The first part is the list of examples using matrix specification. The second part is the list of examples using lavaan syntax. The third part is the list of examples using OpenMx. The last part is the list of examples for simsem version 0.2 (or lower).
 
 ## simsem matrix specification (version 0.3 or higher)
