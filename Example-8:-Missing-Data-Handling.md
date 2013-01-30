@@ -97,7 +97,7 @@ The summary of the **simResult** object will provide four new columns: the means
 
 The default multiple imputation package is _Amelia_. The _mice_ package is also supported in the current package. The package argument can be used to specify a desired multiple-imputation package:
 
-    miss.model <- miss(pmMCAR=0.2, ignoreCols="group", m=5, package="mice")
+    miss.model <- miss(pmMCAR=0.2, m=5, package="mice")
 
 ## Additional arguments in multiple imputation
 
@@ -116,13 +116,13 @@ The _noms_ argument will be saved in the missing object and pass to the _amelia_
 
 There are three available methods to combine chi-square values, which can be specified in the _chi_ argument in the **miss** function: "MR" for the method proposed for Meng & Rubin (1992), "Mplus" for the method used in Mplus (Asparouhov & Muthen, 2010), and "LMRR" for the method proposed by Li, Meng, Raghunathan, & Rubin (1991). The default is "all" in order to calculate all three methods in the output. The fit indices in the result object is based on the Mplus method. Here is the example of setting chi-square values to the Li, Meng, Raghunathan, & Rubin's method:
 
-    miss.model <- miss(pmMCAR=0.2, ignoreCols="group", m=5, package="mice", chi="LMRR")
+    miss.model <- miss(pmMCAR=0.2, m=5, package="mice", chi="LMRR")
 
 ## Multiple-imputation convergence cutoff
 
 Sometimes, all data analyses on multiply-imputed datasets are not converged. Users need to decide how large the convergence rate is to determine that the overall analysis is converged. The default of this package is that if the convergence rate of the data analyses on the multiply-imputed datasets are less than 0.80, the aggregated result is considered as nonconvergent. The _convergentCutoff_ argument in the **miss** function can be used to change the cutoff:
 
-    miss.model <- miss(pmMCAR=0.2, ignoreCols="group", m=5, package="mice", convergentCutoff=0.6)
+    miss.model <- miss(pmMCAR=0.2, m=5, package="mice", convergentCutoff=0.6)
 
 # Function Review
 
