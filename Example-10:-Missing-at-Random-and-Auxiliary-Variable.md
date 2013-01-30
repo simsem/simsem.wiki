@@ -35,9 +35,9 @@ There are two new things here. First, the correlations between the auxiliary var
  
 Next, Variable 7 is a covariate and predict the missing pattern of Variables 1-6. The missing object can be specified to handle missing at random process:
 
-    missmodel <- miss(pmMAR=0.1, cov=7, ignoreCols="group", threshold = 0.5)
+    missmodel <- miss(pmMAR=0.1, cov=7, threshold = 0.5)
 
-The **pmMAR** argument is the percentage of overall missing values. The **cov** argument is the index of covariate in a dataset (a variable that will not have missing values). The **ignoreCols** is the variable that does not have any missing values and does not involve in predicting missing pattern. The **threshold** argument is the value that dividse between the area to impose missing and the area not to impose missing (the area with missing values is always above the threshold). Note that the **m** argument for the number of imputations is not specified so the full-information maximum likelihood is used. The default threshold is the mean of the covariate. Currently, in any cases with Y7 > 0.5, the missing values will be imposed so that the overall missing is 10%.
+The **pmMAR** argument is the percentage of overall missing values. The **cov** argument is the index of covariate in a dataset (a variable that will not have missing values). The **threshold** argument is the value that divide between the area to impose missing and the area not to impose missing (the area with missing values is always above the threshold). Note that the **m** argument for the number of imputations is not specified so the full-information maximum likelihood is used. The default threshold is the mean of the covariate. Currently, in any cases with Y7 > 0.5, the missing values will be imposed so that the overall missing is 10%.
 
 In details, the proportion of the auxiliary variable over 0.5 is approximately 31%. Therefore, there is a 32% (overall missing / proportion of auxiliary variable = .1 / .31 = .32) chance that the other variables corresponding to the case which the value of auxiliary variable is over 0.5 will be missing. 
 
