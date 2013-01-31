@@ -64,4 +64,8 @@ The figure below shows the graph provided by the **plotCutoff** function:
 
 ![Example 5 SSD](https://github.com/simsem/simsem/raw/master/SupportingDocs/Examples/Version05mx/ex5/ex5fit.png)
 
+Note that the AIC and BIC are provided only because the `mxFit` argument was not specified. To get more information for practical fit indices, the `mxFit` argument should be specified as TRUE:
+
+    Output <- sim(1000, popModel, n=200, mxFit=TRUE)
+
 [Here](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05mx/ex5/ex5.R) is the summary of the whole script in this example.
