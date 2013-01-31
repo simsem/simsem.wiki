@@ -189,17 +189,9 @@ Instead of using the model template to generate data, users may provide a list o
         dataList$i <- mvrnorm(200, rep(0, 9), cm) 
     }
 
-The variable names must be correctly specified in the lavaan script for data analysis by changing Lines 24-28:
-
-    analyzeModel <- "
-        f1 =~ x1 + x2 + x3
-        f2 =~ x4 + x5 + x6
-        f3 =~ x7 + x8 + x9
-    "
-
 The list of sample data sets should be provided in the _rawData_ argument in the **sim** function by changing Line 30:
 
-    Output <- sim(NULL, model = analyzeModel, rawData = dataList, lavaanfun = "cfa")
+    Output <- sim(NULL, model = popModel, rawData = dataList)
 
 Note that the _nRep_ argument must be specified as NULL, the _n_ argument must be not specified, and the _generate_ argument must not be specified. 
 
@@ -212,16 +204,8 @@ Instead of using the model template to generate data, users may provide a popula
     library(MASS)
     popData <- mvrnorm(200000, rep(0, 9), cm) 
 
-The variable names must be correctly specified in the lavaan script for data analysis by changing Lines 24-28:
-
-    analyzeModel <- "
-        f1 =~ x1 + x2 + x3
-        f2 =~ x4 + x5 + x6
-        f3 =~ x7 + x8 + x9
-    "
-
 The list of sample data sets should be provided in the _rawData_ argument in the **sim** function by changing Line 30:
 
-    Output <- sim(1000, model = analyzeModel, n = 200, rawData = popData, lavaanfun = "cfa")
+    Output <- sim(1000, model = popModel, n = 200, rawData = popData)
 
 Note that the _nRep_ and _n_ arguments must be specified and the _generate_ argument must not be specified. 
