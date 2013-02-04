@@ -25,6 +25,7 @@ simsem provides three methods for running a simulation. First, simsem provides a
 
 * Create endogenous ordered categorical variables
 * Simulate data based on definition variables
+* Mixture model
 
 ### Common features for all styles
 
@@ -135,6 +136,7 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example 28: Nonnested Model Comparison](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version05mx/ex28/ex28.R)
 * [Example XX: Ordered Categorical Indicators](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05mx/exMisc/orderedMx.R)
 * [Example XX: Definition Variables](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05mx/exMisc/definitionVarMx.R)
+* [Example XX: Growth Mixture Model](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05mx/exMisc/mixtureMx.R)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## simsemClassic or simsem version 0.2-*
