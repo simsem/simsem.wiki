@@ -18,6 +18,7 @@ simsem provides three methods for running a simulation. First, simsem provides a
 
 ### The advantages of the lavaan syntax style
 
+* Generate data based on standardized parameters (see version 0.5-13 for the full support)
 * Syntax-based input for both data generation and data analysis
 * Create endogenous ordered categorical variables
 
@@ -41,6 +42,7 @@ simsem provides three methods for running a simulation. First, simsem provides a
 * Transform generated data and extract additional outputs
 * Run a simulation based on a population data set or a list of sample data sets
 * Run a simulation until the specified number of convergent replications is obtained
+* Users can write a function that returns a vector of parameter estimates, standard errors, fit indices, and convergence status and use the function in analyzing generated data, which will be automatically saved in the simulation result.
 
 User can generate data using one format and analyze data by a different format. See examples for [single group analysis](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/singleGroup.R) and [multiple group analysis](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/multipleGroup.R).
 
