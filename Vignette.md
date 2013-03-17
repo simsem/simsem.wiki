@@ -38,7 +38,7 @@ simsem provides three methods for running a simulation. First, simsem provides a
 * Generate data from lavaan output
 * Multiple imputation
 * Modeling auxiliary variables
-* Power analysis of the significance of parameter estimates and power analysis in rejecting bad models using absolute model fit, nested model comparison, or nonnested model comparison
+* Power analysis of the significance of parameter estimates and power analysis in rejecting bad models using absolute model fit, nested model comparison, or nonnested model comparison, accuracy in parameter estimation, coverage rate of confidence intervals.
 * Transform generated data and extract additional outputs
 * Run a simulation based on a population data set or a list of sample data sets
 * Run a simulation until the specified number of convergent replications is obtained
@@ -79,6 +79,7 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example 27: Analyzing Real Data for Nested Model Comparison](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version03/ex27/ex27.R)
 * [Example 28: Nonnested Model Comparison](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version03/ex28/ex28.R)
 * [Example XX: Modeling an Exogenous Covariate](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/covData.R)
+* [Example XX: Helpful Methods for Examining Simulation Result](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/simResultMethods.R)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## lavaan syntax specification (version 0.5 or higher)
@@ -108,6 +109,7 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example 27: Analyzing Real Data for Nested Model Comparison](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version05/ex27/ex27.R)
 * [Example 28: Nonnested Model Comparison](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version05/ex28/ex28.R)
 * [Example XX: Ordered Categorical Indicators](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/ordered.R)
+* [Example XX: Bootstrap Confidence Interval](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/bootci.R)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## OpenMx model specification (version 0.5 or higher)
@@ -139,6 +141,7 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example XX: Ordered Categorical Indicators](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05mx/exMisc/orderedMx.R)
 * [Example XX: Definition Variables](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05mx/exMisc/definitionVarMx.R)
 * [Example XX: Growth Mixture Model](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05mx/exMisc/mixtureMx.R)
+* [Example XX: Profile-Likelihood Confidence Interval](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05mx/exMisc/mxci.R)
 * [Running a Simulation with simsem for Almost All OpenMx Demo Examples](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version05mx/exDemo)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
