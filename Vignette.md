@@ -82,6 +82,7 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example XX: Helpful Methods for Examining Simulation Result](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/simResultMethods.R)
 * [Example XX: Latent Variable Scores](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/latentScores.R)
 * [Example XX: Confidence Interval Width](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/ciWidth.R)
+* [Example XX: Higher-order Factor Models](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/higherOrderSimsem.R)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## lavaan syntax specification (version 0.5 or higher)
@@ -112,6 +113,7 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example 28: Nonnested Model Comparison](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version05/ex28/ex28.R)
 * [Example XX: Ordered Categorical Indicators](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/ordered.R)
 * [Example XX: Bootstrap Confidence Interval](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/bootci.R)
+* [Example XX: Higher-order Factor Models](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/higherOrderLavaan.R)
 * [Accessing Help Files](https://github.com/simsem/simsem/wiki/Accessing-Help-Files)
 
 ## OpenMx model specification (version 0.5 or higher)
