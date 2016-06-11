@@ -133,7 +133,7 @@ Instead of using the model template to generate data, users may provide a list o
     library(MASS)
     dataList <- list()
     for(i in 1:1000) {
-        dataList$i <- mvrnorm(200, rep(0, 9), cm) 
+        dataList[[i]] <- mvrnorm(200, rep(0, 9), cm) 
     }
 
 The variable names must be correctly specified in the lavaan script for data analysis by changing Lines 24-28:
