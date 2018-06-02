@@ -259,7 +259,7 @@ Most methods listed in the help file will be introduced in later examples. Curre
 The result objects save model fit indices, parameter estimates, and standard errors from each replication. Sometimes, additional outputs (e.g., modification indices or factor scores) are of interest. Users may use the _outfun_ argument in the **sim** function to get extra output from lavaan object. For example, users can save the modification indices of each replication:
 
     outfun <- function(object) {
-        inspect(object, "mi")
+        lavInspect(object, "mi")
     }
     Output <- sim(1000, n=200, CFA.Model, outfun=outfun)
 
