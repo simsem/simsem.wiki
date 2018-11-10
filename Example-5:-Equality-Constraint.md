@@ -17,7 +17,7 @@ For a full SEM model, four matrices are required: the factor loading matrix, the
     loading.start <- matrix("", 8, 3)
     loading.start[1:3, 1] <- 0.7
     loading.start[4:6, 2] <- 0.7
-    loading.start[7:8, 3] <- "rnorm(1, 0.6, 0.05)"
+    loading.start[7:8, 3] <- "runif(1, 0.6, 0.8)"
     loading.trivial <- matrix("runif(1, -0.2, 0.2)", 8, 3)
     loading.trivial[is.na(loading)] <- 0
     LY <- bind(loading, loading.start, misspec=loading.trivial)
