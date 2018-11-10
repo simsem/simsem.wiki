@@ -8,7 +8,7 @@ We will have two types of trivial misspecification in this model. First, all pos
 
 # Syntax
 
-For a full SEM model, four matrices are required: the factor loading matrix, the error covariance matrix, the factor regression coefficient matrix, and the factor residual covariance matrix. The factor loading matrix is specified:
+For a full SEM model, four matrices are required: the factor loading matrix, the error correlation matrix, the factor regression coefficient matrix, and the factor residual covariance matrix. The factor loading matrix is specified:
 
     loading <- matrix(0, 8, 3)
     loading[1:3, 1] <- NA
