@@ -79,6 +79,7 @@ This vignette is organized in examples. New users are recommended to read (or sk
 * [Example 27: Analyzing Real Data for Nested Model Comparison](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version03/ex27/ex27.R)
 * [Example 28: Nonnested Model Comparison](https://github.com/simsem/simsem/tree/master/SupportingDocs/Examples/Version03/ex28/ex28.R)
 * [Example XX: Modeling an Exogenous Covariate](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/covData.R)
+* [Example XX: Simulating Moderated Mediation with Exogenous Covariates](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/moderatedMediation.R)
 * [Example XX: Helpful Methods for Examining Simulation Result](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/simResultMethods.R)
 * [Example XX: Latent Variable Scores](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/latentScores.R)
 * [Example XX: Confidence Interval Width](https://github.com/simsem/simsem/blob/master/SupportingDocs/Examples/Version05/exMultipleFormat/ciWidth.R)
